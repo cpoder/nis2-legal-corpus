@@ -120,6 +120,13 @@ Two accepted debts to date: telling a verbatim quote from a credible paraphrase
 without the source text at hand (no machine does it), and cross-checking every §
 cited in the product against the index (possible but heavy).
 
+The first debt holds only while the source text is not at hand. Record it, and
+quote it instead of paraphrasing, and a machine can check every quotation: the
+DORA crosswalk quotes the provisions it cites, `eu.md` records those provisions
+word for word, and `packages/regulatory-data/test/dora-crosswalk-quotes.test.ts`
+finds each quoted passage in its provision (2026-11-14, after a quarter of the
+crosswalk's paraphrases turned out to describe another paragraph).
+
 ## Mutation-test your own guards
 
 A green test proves nothing until it has been seen to fail. Re-injecting the

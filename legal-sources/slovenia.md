@@ -519,3 +519,65 @@ What the course leaves out, and why:
 
 The review blocks of the four modules are unticked: the course ships
 `review_status='unreviewed'` until a sl-SI native reviewer signs it off.
+
+## The reference line gave the bands of Arts. 52(1) and 53(1) without their closing words (corrected 2026-11-18)
+
+<!-- meta: theme=sanctions; type=law-misread; date=2026-11-18; surfaces=data,ui,doc-gen; guard=packages/regulatory-data/test/fines-gr-si-nl-hu-follow-the-texts.test.ts -->
+
+"Penalties" quotes Arts. 52(1) and 53(1) with their closing words, "odvisno
+od tega, kateri znesek je višji", and says to print them as quoted. The line on
+fines of `transposition-references.ts` gave, in its six languages, the floor
+and the ceiling of each band and stopped there, and did not say which breaches
+the bands fine. It now quotes the closing words after each ceiling, each
+language with its own gloss and the English with the Slovenian, and names the
+breaches the two paragraphs list. It still computes no single maximum: how the
+words combine with the ceiling is not explained in the act ("Penalties").
+
+Text read: the PISRS base text (NPB0) of the act,
+https://pisrs.si/api/datoteke/integracije/358410411 (sha256
+`17305a30d107171cfdcbc4da45addae2151cccd636cd706671ec69025ca9ba49`, retrieved
+2026-11-18), extracted with `pdftotext -enc UTF-8` (poppler 24.02) to
+`docs/research/eur-lex/si-zinfv-1-2025.txt`.
+
+| Fact | Article | Verbatim (Slovenian) | Status |
+|---|---|---|---|
+| Both bands end on the same words | Art. 52(1), Art. 53(1) | "vendar ne manj kot 10.000 eurov in ne več kot 10.000.000 eurov, odvisno od tega, kateri znesek je višji, se kaznuje pravna oseba, če:"; "vendar ne manj kot 7.000 eurov in ne več kot 7.000.000 eurov, odvisno od tega, kateri znesek je višji, se kaznuje pravna oseba, če:" | verified |
+| They fine a breach of Arts. 21, 22, 24, 29 and 30, the paragraphs each indent names | Art. 52(1), Art. 53(1), first and last indents | "– ne izpolni obveznosti iz prvega, drugega, tretjega, četrtega ali petega odstavka 21. člena tega zakona,"; "– ne izpolni obveznosti iz prvega ali drugega odstavka 30. člena tega zakona." | verified |
+| What those articles are | Arts. 21, 22, 24, 29, 30, headings | "(varnostna dokumentacija)", "(ukrepi za obvladovanje tveganj)", "(dnevniški zapisi)", "(obveznost priglašanja in obveščanja)", "(postopek priglasitve pomembnih incidentov)" | verified |
+
+| Surface | Said | Now |
+|---|---|---|
+| `transposition-references.ts`, the Slovenian line on fines, en, fr, it, de, pt, sl | "not less than EUR 10,000 and not more than EUR 10,000,000 (Art. 52(1))", and the same for EUR 7,000,000 (Art. 53(1)) | the closing words after each ceiling: "depending on which amount is higher" with the Slovenian, « selon le montant le plus élevé », «a seconda di quale importo sia più elevato», „je nachdem, welcher Betrag höher ist“, «consoante o montante que for mais elevado», "odvisno od tega, kateri znesek je višji"; and the breaches of Arts. 21, 22, 24, 29 and 30 |
+
+The line is shown in the national requirements panel, and its English version
+is printed in the fallback documents, whose guard
+(`apps/core-api/test/document-fallback-sanctions.test.ts`) still finds the
+range.
+
+Not done: `countries/si.yaml` and the Slovenian fiche give the same bands in
+their own words; they are fixed in a separate change.
+
+## Art. 46(3): the ban comes after ineffective measures and a missed deadline (read 2026-11-19)
+
+<!-- meta: theme=sanctions; type=law-misread,overclaim; date=2026-11-19; surfaces=data,marketing; guard=apps/web/test/management-ban-keeps-its-conditions.test.ts,packages/regulatory-data/test/nis2-mappings-loader.test.ts -->
+
+Read in the archived act, `docs/research/eur-lex/si-zinfv-1-2025.txt`, Art. 46
+whole. The row on Art. 46(3) point 2 above quotes the ban without the two
+sentences that open paragraph 3.
+
+| Fact | Where | Verbatim (official) | Status |
+|---|---|---|---|
+| The condition: the measures ordered were not effective, a deadline, the deadline missed | Art. 46(3), first and second sentences | "Če inšpektor ugotovi, da odrejeni ukrepi za odpravo nepravilnosti ali pomanjkljivosti niso bili učinkoviti, bistvenemu subjektu, ki ga takšni ukrepi zadevajo, določi rok, v katerem mora sprejeti potrebne ukrepe za odpravo nepravilnosti ali pomanjkljivosti ali izpolnitev zahtev inšpektorja. Če bistveni subjekt ukrepov ne sprejme v določenem roku, lahko inšpektor z odločbo:" | ✅ |
+
+What changed the same day:
+
+- **`si.yaml`** quotes the two sentences in an entry of their own, and the
+  summary of point 2 starts from them.
+- **The English page** said three times that inspectors « can request a
+  temporary ban on management functions at an essential entity (Art. 46(3)) ».
+  Each sentence now says that the measures ordered did not work and the entity
+  did not act by the deadline then set.
+- **The Foundations course, module 2** (slide on the inspector's powers, and
+  the explanation of quiz question 5) gave the ban with no condition. Both now
+  give the two sentences' sequence and paragraph 4's limit. The module is
+  published in production; its quiz is reseeded after the deploy.

@@ -183,8 +183,8 @@ with the directive's Danish text in the Language section below.
 | Fact | Where | Verbatim (official) | English gloss | Status |
 |---|---|---|---|---|
 | Recipients: the competent authority and the CSIRT | § 12, stk. 1 | "Væsentlige og vigtige enheder skal underrette den relevante kompetente myndighed og Computer Security Incident Response Team (CSIRT) om enhver væsentlig hændelse." | | ✅ |
-| Early warning: 24 hours from awareness | § 13, stk. 1, nr. 1 | "sendes uden unødigt ophold, og senest inden for 24 timer efter at enheden har fået kendskab til den væsentlige hændelse." | within 24 hours of becoming aware | ✅ |
-| Incident notification: 72 hours | § 13, stk. 1, nr. 2 | "under alle omstændigheder inden for 72 timer efter at enheden har fået kendskab til den væsentlige hændelse" | | ✅ |
+| Early warning: 24 hours from awareness | § 13, stk. 1, nr. 1 | "sendes uden unødigt ophold, og senest inden for 24 timer efter at enheden har fået kendskab til den væsentlige hændelse." | without undue delay, and at the latest within 24 hours of becoming aware | ✅ |
+| Incident notification: 72 hours from awareness | § 13, stk. 1, nr. 2 | "sendes uden unødigt ophold, og under alle omstændigheder inden for 72 timer efter at enheden har fået kendskab til den væsentlige hændelse, jf. dog stk. 2." | without undue delay, and in any event within 72 hours of becoming aware. Until 2026-11-22 the quote began at « under alle omstændigheder »; completed from the act on retsinformation.dk that day | ✅ |
 | Interim report on request | § 13, stk. 1, nr. 3 | "En foreløbig rapport med relevante statusopdateringer sendes efter anmodning fra CSIRT’en." | | ✅ |
 | Final report: one month after the notification | § 13, stk. 1, nr. 4 | "En endelig rapport sendes senest 1 måned efter fremsendelsen af den hændelsesunderretning, der er omhandlet i nr. 2." | | ✅ |
 | Still ongoing: a status report, then one month after handling | § 13, stk. 1, nr. 5 | "skal den underrettende enhed indsende en statusrapport på det pågældende tidspunkt og en endelig rapport, senest 1 måned efter at hændelsen er håndteret." | | ✅ |
@@ -355,6 +355,27 @@ source. It carries six requirements in English, French, Italian, German,
 Portuguese and Danish: the sectors under their own acts, registration, incidents,
 public administration, the absence of a national catalogue, the management body.
 By house rule it states no fine amount.
+
+## § 23: when the ban opens, and how long it lasts (read 2026-11-19)
+
+<!-- meta: theme=sanctions; type=law-misread,overclaim; date=2026-11-19; surfaces=data,prompt,ui,doc-gen,marketing,docs; guard=apps/web/test/management-ban-keeps-its-conditions.test.ts,apps/web/test/country-denmark-fiche.test.tsx -->
+
+Read in LOV nr 434 af 06/05/2025 as published in Lovtidende A on 7 May 2025 (`https://www.retsinformation.dk/eli/lta/2025/434/pdf`, retrieved 2026-11-19), §§ 22 and 23 whole. The row of 2026-10-30 under « Governance and training » quotes point 2 of § 23, stk. 1, without the two sentences that open the paragraph. The Danish fiche and the English page gave the ban from that row alone, as a power with no condition.
+
+| Fact | Where | Verbatim (official) | English gloss | Status |
+|---|---|---|---|---|
+| The measures whose failure opens § 23 | § 22, nr. 1 to 4 | "§ 22. Den kompetente myndighed kan anvende følgende håndhævelsesforanstaltninger over for en væsentlig enhed:" ; "1) Udstede advarsler om enhedens overtrædelse af denne lov." ; "2) Udstede bindende instrukser, herunder vedrørende foranstaltninger, der er nødvendige for at forhindre eller afhjælpe en hændelse" ; "Påbyde enheden at træffe foranstaltninger, der er nødvendige for at forhindre eller afhjælpe en hændelse." ; "Meddele enheden påbud og forbud for at sikre overholdelsen af de krav, der er fastsat i loven eller regler udstedt i medfør af loven." | warnings, binding instructions, an order to take measures against an incident, orders and prohibitions to secure compliance (points 3 and 4 are quoted without their numbers, which the two-column print sets apart from their text) | ✅ |
+| Insufficient measures, a deadline, the deadline missed | § 23, stk. 1 | "Har en eller flere af de håndhævelsesforanstaltninger, der er pålagt i medfør af § 22, nr. 1-4, vist sig at være utilstrækkelige, kan den kompetente myndighed fastsætte en frist, inden for hvilken den væsentlige enhed skal foretage de nødvendige tiltag for at afhjælpe manglerne eller opfylde den kompetente myndigheds krav. Er tiltagene ikke foretaget inden for den fastsatte frist, kan den kompetente myndighed træffe afgørelse om følgende, jf. dog stk. 4:" | where one or more of the measures of § 22, nos. 1 to 4 have proved insufficient, the authority may set a deadline for the essential entity; if the action is not taken by then, it may decide the suspension of point 1 or the ban of point 2 | ✅ |
+| The ban, to the end of its sentence | § 23, stk. 1, nr. 2 | "2) Midlertidigt at forbyde enhver fysisk person med ledelsesansvar på niveau med administrerende direktør eller den juridiske repræsentant hos enheden at udøve ledelsesfunktioner i den pågældende enhed." | | ✅ |
+| Only until the entity acts | § 23, stk. 2 | "Suspensioner eller forbud, som er pålagt i medfør af stk. 1, kan kun anvendes, indtil enheden træffer de nødvendige tiltag for at afhjælpe de mangler eller opfylde de krav, som gav anledning til, at foranstaltningerne blev anvendt." | | ✅ |
+
+What changed the same day:
+
+- **The Danish fiche** said « I en væsentlig enhed kan enhver fysisk person med ledelsesansvar på niveau med administrerende direktør eller den juridiske repræsentant hos enheden midlertidigt forbydes at udøve ledelsesfunktioner (§ 23, stk. 1, nr. 2). ». It now gives the measures of § 22, nr. 1-4 that proved insufficient, the deadline the authority then sets, the deadline missed, and stk. 2's limit, in the act's words.
+- **The English page** said twice « In an essential entity, a person with management responsibility at chief executive or legal-representative level can be temporarily banned from management functions, never in a public administration entity (§ 23). ». Both sentences now give the same sequence.
+- **The document context of `dk.yaml`**, which every Danish document prompt reads, said « A person with management responsibility at chief executive or legal-representative level can be temporarily banned from management functions in an essential entity (§ 23, stk. 1, nr. 2), never in a public administration entity (§ 23, stk. 4). ». It now opens on the same condition and ends the ban when the entity acts (§ 23, stk. 2).
+- **The national reference** (`transposition-references.ts`, the management requirement, in its six languages) said « A temporary ban from management functions reaches essential entities, never a public administration entity (§ 23). ». It now gives the condition and the limit. The line is shown in the national requirements panel, and its English version is printed in the fallback documents.
+- **The mapping of `dk.yaml`** quoted point 2 alone, cut before « i den pågældende enhed », with the summary « A temporary management ban, in essential entities. ». The two sentences that open stk. 1 are now an entry of their own, the quote of point 2 runs to its end, and both summaries say the condition. No runtime code reads a quote or a summary of the mapping; the tests and the next reader do.
 
 ## The Danish country page and signup: /da/eu/denmark and /da/opret-konto (2026-11-06)
 

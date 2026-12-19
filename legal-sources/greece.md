@@ -25,6 +25,12 @@
 > and its two report forms. The "Still to pin" list carries the result of the
 > check of each open item.
 
+> **Refresh pass 2026-12-01.** The date set by ΚΥΑ 2267/2025 for first-tier
+> local authorities, 27.11.2026, has passed. The legislation index, the
+> Authority's press office and the national gazette were read again for a
+> further postponement; none was published. Greek municipalities are in scope
+> since 27.11.2026. Detail in the last section of this file.
+
 ## Ν. 5160/2024 — transposition of NIS2
 
 <!-- meta: theme=statute,governance; type=reference; date=2026-10-29; surfaces=docs; guard=none -->
@@ -115,9 +121,9 @@ directive arts 34 and 36).
 | Fact | Where | Verbatim (official) | Status |
 |---|---|---|---|
 | **βασικές**: breach of arts 15 or 16 → **max €10,000,000 or 2 % of worldwide annual turnover, whichever is higher** | Άρθρο 26 §4 | "επιβάλλεται στις βασικές οντότητες πρόστιμο ύψους κατ' ανώτατο όριο **δέκα εκατομμυρίων (10.000.000) ευρώ** ή κατ' ανώτατο όριο **δύο τοις εκατό (2%)** του κατά το προηγούμενο οικονομικό έτος συνολικού παγκόσμιου ετήσιου κύκλου εργασιών … ανάλογα με το ποιο είναι υψηλότερο." | ✅ |
-| **σημαντικές**: → **max €7,000,000 or 1.4 %**, whichever is higher | Άρθρο 26 §5 | "επιβάλλεται στις σημαντικές οντότητες πρόστιμο ύψους κατ' ανώτατο όριο **επτά εκατομμυρίων (7.000.000) ευρώ** ή κατ' ανώτατο όριο **ένα κόμμα τέσσερα τοις εκατό (1,4%)** …" | ✅ |
+| **σημαντικές**: breach of arts 15 or 16 → **max €7,000,000 or 1.4 %**, whichever is higher | Άρθρο 26 §5 | "επιβάλλεται στις σημαντικές οντότητες πρόστιμο ύψους κατ' ανώτατο όριο **επτά εκατομμυρίων (7.000.000) ευρώ** ή κατ' ανώτατο όριο **ένα κόμμα τέσσερα τοις εκατό (1,4%)** του κατά το προηγούμενο οικονομικό έτος συνολικού παγκόσμιου ετήσιου κύκλου εργασιών … ανάλογα με το ποιο είναι υψηλότερο." | ✅ |
 | **Public-sector entities have a fine FLOOR** — €20,000 minimum, €500,000 maximum. No directive equivalent. | Άρθρο 26 §8 | "επιβάλλονται διοικητικά πρόστιμα στις οντότητες της περ. στ) της παρ. 2 του άρθρου 3 … Τα πρόστιμα αυτά **δεν μπορεί να είναι κατώτερα των είκοσι χιλιάδων (20.000) ευρώ και ανώτερα των πεντακοσίων χιλιάδων (500.000) ευρώ**." | ✅ |
-| **A national per-obligation tariff** — this has no directive counterpart at all | Άρθρο 26 §9 | α) art. 14 §1 → "**διακοσίων χιλιάδων (200.000)**"; β) art. 14 §2 → "**εκατό χιλιάδων (100.000)**"; γ) art. 19 → "**διακοσίων χιλιάδων (200.000)**"; δ) art. 20 → "**οκτακοσίων χιλιάδων (800.000)**"; ε) art. 21 §3 → "**εκατό χιλιάδων (100.000)**"; στ) art. 24 §§2,4 → "**πεντακοσίων χιλιάδων (500.000)**"; ζ) art. 25 §2 → "**τριακοσίων πενήντα (350.000)**"; η) art. 15 §6 → "**τριακοσίων χιλιάδων (300.000)**" | ✅ |
+| **National per-obligation maxima**, each "κατ' ανώτατο όριο" (read in full on 2026-11-18, section «Άρθρο 26 read in full, and as ν. 5256/2025 corrected it» below); no directive counterpart | Άρθρο 26 §9 | α) art. 14 §1 → "**διακοσίων χιλιάδων (200.000)**"; β) art. 14 §2 → "**εκατό χιλιάδων (100.000)**"; γ) art. 19 → "**διακοσίων χιλιάδων (200.000)**"; δ) art. 20 → "**οκτακοσίων χιλιάδων (800.000)**"; ε) art. 21 §3 → "**εκατό χιλιάδων (100.000)**"; στ) art. 24 §§2,4 in the 2024 text, §2 only since ν. 5256/2025, Άρθρο 31 §3 → "**πεντακοσίων χιλιάδων (500.000)**"; ζ) art. 25 §2 → "**τριακοσίων πενήντα (350.000)**"; η) art. 15 §6 → "**τριακοσίων χιλιάδων (300.000)**" | ✅ |
 | Fines are decided by the **Administrator** of the Authority after a hearing, and are **published on the Authority's website** | Άρθρο 26 §§2-3 | "με ειδικώς αιτιολογημένη απόφαση του Διοικητή … αφού προηγηθεί ακρόασή τους"; "αναρτώνται, αμελλητί, στον επίσημο ιστότοπο της Εθνικής Αρχής Κυβερνοασφάλειας" | ✅ |
 
 ⚠️ **Drafting quirk, quoted as-is, do not "fix" it:** Άρθρο 26 §4 governs
@@ -125,6 +131,10 @@ directive arts 34 and 36).
 ανήκει η **σημαντική** οντότητα". The same wording appears in §5. This looks
 like a copy-paste in the official text. Flag to a Greek lawyer before any
 customer-facing fine copy is written; do not silently reword it.
+
+**Corrected by statute on 08.12.2025:** ν. 5256/2025, Άρθρο 31 §2, replaces
+«σημαντική» by «βασική» in §4 (section «Άρθρο 26 read in full, and as ν. 5256/2025 corrected it» below). §5
+rightly says «σημαντική».
 
 ⚠️ **House rule:** fines are recorded here because they are a legal fact. That
 does **not** license fine-led marketing copy — see the standing "jamais
@@ -239,7 +249,9 @@ The window was extended three times, last to 30/09/2025 (ΚΥΑ 1990/2025): see
 | **Any size:** critical entities | Άρθρο 3 §3 | "Το παρόν Μέρος εφαρμόζεται σε οντότητες που χαρακτηρίζονται ως κρίσιμες οντότητες σύμφωνα με την Οδηγία (ΕΕ) 2022/2557 του Ευρωπαϊκού Κοινοβουλίου και του Συμβουλίου, της 14ης Δεκεμβρίου 2022, για την ανθεκτικότητα των κρίσιμων οντοτήτων και την κατάργηση της Οδηγίας 2008/114/ΕΚ του Συμβουλίου (L 333), ανεξάρτητα από το μέγεθός τους." | Critical entities under Directive (EU) 2022/2557, regardless of size. | ✅ |
 | **Any size:** domain name registration services | Άρθρο 3 §4 | "Το παρόν Μέρος εφαρμόζεται σε οντότητες που παρέχουν υπηρεσίες καταχώρισης ονομάτων τομέα, ανεξάρτητα από το μέγεθός τους." | Entities providing domain name registration services, regardless of size. | ✅ |
 
-The public sector of art. 3 §2 στ) is quoted in P0.2 above.
+The public sector of art. 3 §2 στ) is quoted in P0.2 above. Points β) to ε)
+of art. 3 §2 are quoted in "The Greek surfaces keep the conditions of the law
+and its decisions" below.
 
 ### Who is βασική besides the size test
 
@@ -247,6 +259,9 @@ The public sector of art. 3 §2 στ) is quoted in P0.2 above.
 |---|---|---|---|---|
 | Central-government bodies are βασικές | Άρθρο 4 §1 δ) | "δ) οντότητες που αναφέρονται στην υποπερ. στα) της περ. στ) της παρ. 2 του άρθρου 3 του παρόντος," | Entities referred to in art. 3(2)(f)(fa) (central government). | ✅ |
 | Operators of essential services identified under the NIS1 law before 16.01.2023 are βασικές | Άρθρο 4 §1 ζ) | "ζ) οντότητες που αναγνωρίστηκαν, σύμφωνα με το άρθρο 4 του ν. 4577/2018 (Α’ 199) και το άρθρο 16 της υπ’ αρ. 1027/4.10.2019 απόφασης του Υπουργού Επικρατείας (Β’ 3739), πριν από τις 16 Ιανουαρίου 2023, ως φορείς εκμετάλλευσης βασικών υπηρεσιών." | Entities identified before 16 January 2023 as operators of essential services under art. 4 of Law 4577/2018 and art. 16 of Decision 1027/4.10.2019. | ✅ |
+
+Points ε) and στ) of art. 4 §1, and the second sentence of art. 4 §2, are quoted
+in "The Greek surfaces keep the conditions of the law and its decisions" below.
 
 ### The incident acts, all of art. 16 §§1, 3 and 4
 
@@ -349,7 +364,8 @@ stale.** Cite the gazette, not the circular.
 - ΦΕΚ **Β΄ 5472/14.10.2025**, signed 02.10.2025.
 - **Consequence: Greek municipalities are out of scope until 27.11.2026.** Any
   Greek public-sector go-to-market must exclude δήμοι today, and 27.11.2026 is a
-  real, dated pipeline event.
+  real, dated pipeline event. *(2026-12-01: the date passed with no further
+  postponement; see the last section of this file.)*
 
 ## ΚΥΑ 1689/2025 — Εθνικό Πλαίσιο Απαιτήσεων Κυβερνοασφάλειας
 
@@ -940,7 +956,9 @@ absent from those; et.gr and Diavgeia were not searched systematically.
    περιστατικό σημαντικό"; neither sets a threshold. What counts as a
    reportable incident is still the statutory test only.
 5. **Ν. 5305/2026 art. 33**: needs OCR or an et.gr text copy. Not attempted on
-   2026-10-29.
+   2026-10-29. *(2026-12-01: the gazette's own copy,
+   https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2026/20260100085.pdf,
+   has a text layer; ν. 5160/2024 appears in it once, citing art. 43.)*
 6. **A registration extension later than ΚΥΑ 1990/2025:** none on the index or
    in the media library on 2026-10-29. The public-sector circular of
    08.06.2026 asks public essential entities not yet registered to register
@@ -965,7 +983,65 @@ absent from those; et.gr and Diavgeia were not searched systematically.
    first section), and its Άρθρο 31, « Διόρθωση παροραμάτων », rewrites
    Άρθρο 24 §9, Άρθρο 26 §4 ("η λέξη «σημαντική» αντικαθίσταται από τη λέξη
    «βασική»") and Άρθρο 26 §9 στ). The scope and sanctions sections of this
-   file read the 2024 text and do not carry it.
+   file read the 2024 text and do not carry it. Άρθρο 26 is now read with it
+   (2026-11-18, section «Άρθρο 26 read in full, and as ν. 5256/2025 corrected it»).
+
+## Άρθρο 26 read in full, and as ν. 5256/2025 corrected it (2026-11-18)
+
+<!-- meta: theme=sanctions; type=law-misread,stale-statute; date=2026-11-18; surfaces=data,ui,doc-gen; guard=packages/regulatory-data/test/fines-gr-si-nl-hu-follow-the-texts.test.ts -->
+
+P0.3 quoted the amounts of Άρθρο 26 and left two questions open: whether the
+amounts of §9 are ceilings or fixed sums, and what ν. 5256/2025 changed. Both
+texts were read in full on 2026-11-18 and archived:
+
+- ν. 5160/2024, the Authority's copy of ΦΕΚ Α΄ 195/27.11.2024 (sha256
+  `76dcd319264145e0365f90f8f8dc70da00bab17f060a1fbc796baeeac161f879`, the
+  copy of the first section), extracted with `pdftotext -enc UTF-8` (poppler
+  24.02) to `docs/research/eur-lex/gr-n-5160-2024.txt`.
+- ν. 5256/2025, ΦΕΚ Α΄ 223/08.12.2025, from the store of the first section,
+  https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2025/20250100223.pdf
+  (sha256 `2c7999571f9548985eb3b965b31c1a6913c683ac869c68d023d5e0232d3b7425`,
+  `pdfsig`: "Signature is Valid."), extracted the same way to
+  `docs/research/eur-lex/gr-n-5256-2025.txt`. Its Άρθρο 31 is in Μέρος Β΄,
+  in force on publication: Άρθρο 49 §1, "η ισχύς του παρόντος αρχίζει από τη
+  δημοσίευσή του στην Εφημερίδα της Κυβερνήσεως"; §2 defers only Κεφάλαιο Δ΄
+  of Μέρος Α΄.
+
+| Fact | Where | Verbatim (official) | Status |
+|---|---|---|---|
+| §§4 and 5 fine a breach of Άρθρο 15 (risk-management measures) or 16 (incident reporting), and nothing else | Άρθρο 26 §4 and §5 | "Αν διαπιστωθεί παραβίαση των άρθρων 15 ή 16," | verified |
+| Essential entities: at most €10,000,000 or at most 2 %, whichever is higher; since 08.12.2025 the turnover is that of the undertaking the essential entity belongs to | Άρθρο 26 §4, as ν. 5256/2025, Άρθρο 31 §2, rewrote it | "επιβάλλεται στις βασικές οντότητες πρόστιμο ύψους κατ’ ανώτατο όριο δέκα εκατομμυρίων (10.000.000) ευρώ" [...] "ετήσιου κύκλου εργασιών της επιχείρησης στην οποία ανήκει η βασική οντότητα, ανάλογα με το ποιο είναι υψηλότερο" | verified |
+| Important entities: at most €7,000,000 or at most 1.4 %, whichever is higher | Άρθρο 26 §5 | "επιβάλλεται στις σημαντικές οντότητες πρόστιμο ύψους κατ’ ανώτατο όριο επτά εκατομμυρίων (7.000.000) ευρώ ή κατ’ ανώτατο όριο ένα κόμμα τέσσερα τοις εκατό (1,4%) του κατά το προηγούμενο οικονομικό έτος συνολικού παγκόσμιου ετήσιου κύκλου εργασιών της επιχείρησης στην οποία ανήκει η σημαντική οντότητα, ανάλογα με το ποιο είναι υψηλότερο." | verified |
+| A breach of the enforcement measures: at most €1,000,000 (Άρθρο 24, essential entities) or €700,000 (Άρθρο 25, important entities), on top of the measures | Άρθρο 26 §6 | "Διοικητικά πρόστιμα επιβάλλονται, επιπλέον των μέτρων που αναφέρονται στις περ. α) έως η) της παρ. 4 και την παρ. 5 του άρθρου 24, καθώς και στις περ. α) έως ζ) της παρ. 4 του άρθρου 25, για την παράβαση των περ. α) έως η) της παρ. 4 και της παρ. 5 του άρθρου 24, ύψους κατ’ ανώτατο όριο ενός εκατομμυρίου (1.000.000) ευρώ, και για την παράβαση των περ. α) έως ζ) της παρ. 4 του άρθρου 25, ύψους κατ’ ανώτατο όριο επτακοσίων χιλιάδων (700.000) ευρώ." | verified |
+| Each of the eight amounts of §9 is a maximum | Άρθρο 26 §9 α) to η) | each point: "επιβάλλεται πρόστιμο ύψους κατ’ ανώτατο όριο", eight times | verified |
+| §9 στ) covers Άρθρο 24 §2 only, since 08.12.2025 | ν. 5256/2025, Άρθρο 31 §3 | "Στην περ. στ) της παρ. 9 του άρθρου 26 του ν. 5160/2024, οι λέξεις «των παρ. 2 και 4» αντικαθίστανται από τις λέξεις «της παρ. 2»"; the paragraph as it now reads: "στ) της παρ. 2 του άρθρου 24, επιβάλλεται πρόστιμο ύψους κατ’ ανώτατο όριο πεντακοσίων χιλιάδων (500.000) ευρώ," | verified |
+
+The ΦΕΚ of 2025 prints the second "κατ’" of the new §4 with a grave accent
+instead of an apostrophe; the quote above leaves that stretch out.
+
+What the data said, and says now:
+
+| Surface | Said | Now |
+|---|---|---|
+| `transposition-references.ts`, the Greek line on sanctions, en, fr, el | the ceilings of §§4 and 5 as "€10m/2% essential, €7m/1.4% important", without the breaches they fine or the higher of the two; §9 a "PER-OBLIGATION tariff", « un tarif national », « εθνικό τιμολόγιο »; στ) "art. 24 §§2/4"; nothing on §6 | the breaches (Άρθρα 15 and 16) and the amounts with "whichever is higher in each case", « le montant le plus élevé étant retenu dans les deux cas », "ανάλογα με το ποιο είναι υψηλότερο"; §6; the amounts of §9 as maxima, each "κατ' ανώτατο όριο"; στ) "art. 24 §2", naming the correction |
+| the same line, it, de, pt | « un tariffario nazionale PER OBBLIGO », « einen nationalen Tarif JE PFLICHT », « um tarifário nacional POR OBRIGAÇÃO » | a national maximum per obligation, and the breaches of Άρθρα 15 and 16 for the ceilings of §§4 and 5. These three give no amount, as before. |
+| `countries/gr.yaml`, art. 34, Άρθρο 26 §5 `text_local` | stopped at "(1,4%)", before the rule | runs to "ανάλογα με το ποιο είναι υψηλότερο.", as the §4 quote does |
+| `countries/gr.yaml`, national extension `gr-per-obligation-fine-tariff` | « Barème national par obligation »; « 500 000 € (art. 24 §§2 et 4) » | « Plafonds nationaux par obligation », each "κατ' ανώτατο όριο"; « 500 000 € (art. 24 §2, depuis la correction du ν. 5256/2025, art. 31) ». The id is a key and keeps its name. |
+
+The reference line is shown in the national requirements panel
+(`apps/web/src/components/national-requirements-panel.tsx`), and its English
+version is printed in the fallback documents
+(`apps/core-api/src/lib/document-generator.ts`).
+
+Not done:
+
+- **Whose turnover.** The reference line does not say it. Now that §4 reads
+  «βασική», the fiches and the course, which left the clause out for the
+  quirk of P0.3, can state it; that is their call.
+- **Άρθρο 24 §9**, corrected the same day («ασκούν» to «ασκεί»), is about the
+  authorities of Directive (EU) 2022/2557 and was not read against the data.
+- The amounts of §9 are not given in the Italian, German and Portuguese lines,
+  which never gave them.
 
 ## Extraction notes (for whoever reads these PDFs next)
 
@@ -1120,3 +1196,216 @@ local authority of either tier is now said to be in scope with no size test, as
 an important entity (art. 3 § 2 στ) and art. 4 § 2), and the sentence for a
 first-tier authority names the date of ΚΥΑ 2267/2025. The engine does not read
 the date: before 27.11.2026 its verdict for a municipality overstates.
+
+## The Greek surfaces keep the conditions of the law and its decisions (found and fixed 2026-11-17)
+
+<!-- meta: theme=scoping,registration,incident,supply-chain; type=law-misread,scope-error,overclaim,surface-inconsistency; date=2026-11-17; surfaces=data,ui,marketing,test; guard=apps/web/test/greece-surfaces-keep-the-conditions-of-the-law.test.ts -->
+
+The Greek course was read in full on 2026-11-17 against the signed ΦΕΚ copies
+of ν. 5160/2024 (Α΄ 195/27.11.2024), ΚΥΑ 1381/2025 (Β΄ 463/10.02.2025) and
+ΚΥΑ 1689/2025 (Β΄ 2186), taken from the National Printing Office's file store
+(`fek/01/2024/20240100195.pdf`, whose sha256 is the one this file records,
+`fek/02/2025/20250200463.pdf`, `fek/02/2025/20250202186.pdf`). Module 3 and
+every quiz held. Modules 1, 2 and 4, and the surfaces that say the same
+things (the fiche in Greek and in English, the Greek diagnostic, the English
+page on Greece and the document context of `gr.yaml`), dropped conditions
+that the texts state.
+
+| A surface said | The text says | Where |
+|---|---|---|
+| A trust service provider notifies within 24 hours: course module 4 (summary slide), the fiche (twice), the English page (twice); the diagnostic said « τις υπηρεσίες σας » | Only for the significant incidents that affect the provision of its trust services (row "Trust service providers: 24 h instead of 72 h" above) | ν. 5160/2024, Άρθρο 16 §4, last subparagraph |
+| ΚΥΑ 1381/2025 « also » provides an e-mail route: course module 1, the fiche, the English page, the document context | The e-mail route served until the platform went into production; since then it serves an entity that cannot register through the platform, and the Authority's circular of 10.09.2025 sends entities to the platform (P0.1) | ΚΥΑ 1381/2025, Άρθρο 8 §§1 and 2 |
+| Changes within two weeks: course module 1 (twice), the fiche (three times), the English page (three times), the diagnostic (twice), the document context | Two weeks "με την επιφύλαξη της παρ. 2 του άρθρου 19" (row "Changes to registered data: 2 weeks" above): the entities of Άρθρο 19 §1 notify changes to the information they submitted under it within three months. The course never named Άρθρο 19 | ν. 5160/2024, Άρθρο 4 §4, Άρθρο 19 §§1 and 2 |
+| In scope whatever the size: « ορισμένες υπηρεσίες », those of Άρθρο 3 §2 α), §3 and §4 (course module 1) | Άρθρο 3 §2 β) to ε) also bring in, whatever the size, the sole national provider of an essential service, an entity whose disruption could hit public safety, order or health or cause a significant systemic risk, and an entity critical at national or regional level | ν. 5160/2024, Άρθρο 3 §2 β) to ε) |
+| The table of the two categories gave the βασικές of Άρθρο 4 §1 α) to δ) and ζ), and the σημαντικές without the second sentence of Άρθρο 4 §2 (course module 1): a critical entity reading it would class itself σημαντική | ε): the entities identified as βασικές under Άρθρο 3 §2 β) to ε); στ): the critical entities of Άρθρο 3 §3; §2: the entities identified as σημαντικές under the same points. The fiche and the English page already listed ε) and στ) | ν. 5160/2024, Άρθρο 4 §§1 and 2 |
+| « Όλες οι υποχρεώσεις του νόμου χωρούν σε τέσσερις ομάδες » (course module 1) | The register of Άρθρο 19 is a duty none of the four groups named. The slide now says « Οι κύριες υποχρεώσεις », and its first row cites Άρθρο 19 | overclaim |
+| Supplier policies are reviewed « σε περιοδική βάση και μετά από περιστατικό » (course module 2) | The review also takes account of changes in the suppliers' practices | ΚΥΑ 1689/2025, Άρθρο 12 §1 ε. |
+
+### Verbatim, read 2026-11-17
+
+| Where | Verbatim (official) |
+|---|---|
+| ν. 5160/2024, Άρθρο 3 §2, lead-in | "Το παρόν Μέρος εφαρμόζεται, επίσης, στις οντότητες, στους τομείς και υποτομείς που αναφέρονται στα Παραρτήματα Ι ή ΙΙ, ανεξάρτητα από το μέγεθός τους, εφόσον:" |
+| Άρθρο 3 §2 β) to ε) | "β) η οντότητα είναι ο μοναδικός πάροχος στη χώρα υπηρεσίας που είναι ουσιώδης για τη διατήρηση κρίσιμων κοινωνικών ή οικονομικών δραστηριοτήτων, γ) η διατάραξη της υπηρεσίας που παρέχει η οντότητα θα μπορούσε να έχει σημαντικό αντίκτυπο στη δημόσια ασφάλεια, στη δημόσια τάξη ή στη δημόσια υγεία, δ) η διατάραξη της υπηρεσίας που παρέχεται από την οντότητα θα μπορούσε να προκαλέσει σημαντικό συστημικό κίνδυνο, συμπεριλαμβανομένων των τομέων στους οποίους η διατάραξη αυτή θα μπορούσε να έχει διασυνοριακό αντίκτυπο, ε) η οντότητα είναι κρίσιμη λόγω της ιδιαίτερης σημασίας της σε εθνικό ή περιφερειακό επίπεδο για τον συγκεκριμένο τομέα ή είδος υπηρεσίας ή για άλλους αλληλοεξαρτώμενους τομείς στη χώρα," |
+| Άρθρο 4 §1 ε) | "ε) οποιεσδήποτε άλλες οντότητες των τομέων και υποτομέων που αναφέρονται στα Παραρτήματα Ι ή ΙΙ, οι οποίες προσδιορίζονται ως βασικές οντότητες σύμφωνα με τις περ. β) έως ε) της παρ. 2 του άρθρου 3 του παρόντος," |
+| Άρθρο 4 §1 στ) | "στ) οντότητες της παρ. 3 του άρθρου 3 του παρόντος, που προσδιορίζονται ως κρίσιμες οντότητες σύμφωνα με την Οδηγία (ΕΕ) 2022/2557 του Ευρωπαϊκού Κοινοβουλίου και του Συμβουλίου, της 14ης Δεκεμβρίου 2022, για την ανθεκτικότητα των κρίσιμων οντοτήτων και την κατάργηση της Οδηγίας 2008/114/ΕΚ του Συμβουλίου (L 333)," |
+| Άρθρο 4 §2, second sentence | "Σε αυτές περιλαμβάνονται οντότητες που προσδιορίζονται ως σημαντικές οντότητες σύμφωνα με τις περ. β) έως ε) της παρ. 2 του άρθρου 3." |
+| Άρθρο 4 §3, first sentence | "Η Εθνική Αρχή Κυβερνοασφάλειας, σε συνεργασία με τις ανά τομέα αρμόδιες ρυθμιστικές/εποπτικές αρχές και λοιπούς εμπλεκόμενους εθνικούς φορείς, προσδιορίζει, τις βασικές ή σημαντικές οντότητες των περ. γ) έως ε) της παρ. 2 του άρθρου 3 που εμπίπτουν στο πεδίο εφαρμογής του παρόντος." |
+| Άρθρο 19 §1, the entities | "Οι πάροχοι υπηρεσιών Domain Name System (DNS), τα μητρώα ονομάτων top-level domain (TLD), οι οντότητες που παρέχουν υπηρεσίες καταχώρισης ονομάτων τομέα, οι πάροχοι υπηρεσιών υπολογιστικού νέφους, οι πάροχοι υπηρεσιών κέντρων δεδομένων, οι πάροχοι δικτύων διανομής περιεχομένου, οι πάροχοι διαχειριζομένων υπηρεσιών, οι πάροχοι διαχειριζομένων υπηρεσιών ασφάλειας, καθώς και οι πάροχοι επιγραμμικών αγορών, επιγραμμικών μηχανών αναζήτησης ή πλατφορμών υπηρεσιών κοινωνικής δικτύωσης, υποβάλλουν υποχρεωτικώς στην Εθνική Αρχή Κυβερνοασφάλειας, το αργότερο έως τις 17 Ιανουαρίου 2025, τις ακόλουθες πληροφορίες:" |
+| Άρθρο 19 §1 γ) | "γ) τη διεύθυνση της κύριας εγκατάστασης της οντότητας και των άλλων νόμιμων εγκαταστάσεών της στην Ευρωπαϊκή Ένωση ή, αν δεν είναι εγκατεστημένη σε αυτή, τη διεύθυνση του εκπροσώπου της, ο οποίος έχει οριστεί σύμφωνα με την παρ. 3 του άρθρου 18," |
+| Άρθρο 19 §2 | "Οι οντότητες που αναφέρονται στην παρ. 1 κοινοποιούν στην Εθνική Αρχή Κυβερνοασφάλειας, αμελλητί και, σε κάθε περίπτωση, εντός τριών (3) μηνών από την ημερομηνία επέλευσης της μεταβολής, μεταβολές στις πληροφορίες που υπέβαλαν." |
+| ΚΥΑ 1381/2025, Άρθρο 8 §1 | "1. Μέχρι την έναρξη της παραγωγικής λειτουργίας της Πλατφόρμας σύμφωνα με το άρθρο 7, οι Οντότητες μπορούν να υποβάλουν τα αναφερόμενα στις παρ. 2, 4 και 5 του άρθρου 4 στοιχεία, μέσω μηνύματος ηλεκτρονικού ταχυδρομείου, στην ηλεκτρονική διεύθυνση register.ncsa@cyber.gov.gr." |
+| ΚΥΑ 1381/2025, Άρθρο 8 §2 | "2. Η διαδικασία εγγραφής της παρ. 1 δύναται να ακολουθείται και εφόσον η Οντότητα δεν δύναται, για οποιονδήποτε τεχνικό ή άλλο λόγο, να εγγραφεί μέσω της Πλατφόρμας." |
+| ΚΥΑ 1689/2025, Άρθρο 12 §1 ε. | "ε. Η οντότητα αξιολογεί και επικαιροποιεί σε περιοδική βάση το σύνολο των πολιτικών και διαδικασιών που αφορούν στις σχέσεις της με προμηθευτές και παρόχους υπηρεσιών Τ.Π.Ε., λαμβάνοντας υπόψη αλλαγές στις πρακτικές των προμηθευτών ή μετά από περιστατικό κυβερνοασφάλειας που σχετίζεται με παροχή προϊόντων και υπηρεσιών Τ.Π.Ε.." |
+
+The ΦΕΚ of ΚΥΑ 1381/2025 breaks the address after "register." at a line end;
+`pdftotext` prints "register. ncsa@cyber.gov.gr". It is one address. ΚΥΑ
+1645/2025 and ΚΥΑ 1990/2025 replace Άρθρο 9 of ΚΥΑ 1381/2025 and leave
+Άρθρο 8 as it stands.
+
+**What changed.** The course: modules 1, 2 and 4 and the README of module 4
+(`marketing/training/foundations-epak/`). The fiche
+(`apps/web/src/lib/countries/greece.ts`), the Greek block of the English page
+(`apps/web/src/lib/countries-seo.ts`) and the Greek diagnostic
+(`apps/web/src/components/diagnostic/el-config.ts`). In `gr.yaml`, the
+document context (the e-mail route and the two weeks) and three quotes under
+`directive_to_law`: Άρθρο 4 §4 with its reservation, ΚΥΑ 1381/2025 Άρθρο 8 §2
+and Άρθρο 19 §2. The surfaces state the reservation of Άρθρο 4 §4 as the law
+does and do not say which deadline prevails for a change that both articles
+reach.
+
+**Left as they are in this change** (files of another lane, reported the same
+day):
+
+- `packages/regulatory-data/src/country-configs/transposition-references.ts`,
+  the Greek registration entry in six languages: the e-mail route and the two
+  weeks, without their conditions;
+- `apps/ai-service/src/lib/native-doc-prompts.ts`, the Greek prompt of the
+  incident response plan: « Οι πάροχοι υπηρεσιών εμπιστοσύνης κοινοποιούν
+  εντός 24 ωρών. »;
+- `apps/core-api/scripts/seed-foundations-native-course.ts`, the summary of
+  module 1: « οι μεταβολές κοινοποιούνται εντός δύο εβδομάδων », the general
+  rule, as the quiz asks it.
+
+The strings of `apps/web/src/lib/i18n/translations.ts` that give trust service
+providers 24 hours state the directive for every country, in every language:
+they are a sweep of their own.
+
+**Production.** The Greek course has never been seeded in production (no row
+on 2026-11-17): there is nothing to reseed. The fiche, the page and the
+diagnostic ship with the deploy, and the document context reaches the next
+Greek document generated.
+
+## 2026-11-19: the registration entry of the transposition references keeps the conditions of ΚΥΑ 1381/2025 and of Άρθρο 4 §4
+
+<!-- meta: theme=registration; type=law-misread,surface-inconsistency; date=2026-11-19; surfaces=data,ui,doc-gen; guard=packages/regulatory-data/test/gr-registration-route-and-changes.test.ts -->
+
+The section of 2026-11-17 on the conditions the Greek surfaces had dropped
+(« The Greek surfaces keep the conditions of the law and its decisions »)
+left two files of the regulatory-data and API lane as they were. The Greek
+registration entry of `transposition-references.ts` gave the e-mail route as
+an equal alternative in all six languages, and its Italian, German and
+Portuguese versions gave the two weeks of Άρθρο 4 §4 with no reservation; the
+national requirements panel shows the entry, and the fallback documents print
+its English version. The summary of the Greek course's first module, in
+`apps/core-api/scripts/seed-foundations-native-course.ts`, gave the two weeks
+alone. The texts were read again on 2026-11-19 from the ΦΕΚ copies below, in
+full for ΚΥΑ 1381/2025 and ΚΥΑ 1990/2025, and are now archived as text in
+`docs/research/eur-lex/`.
+
+### Sources
+
+| Text | ΦΕΚ | URL | Retrieved | sha256 of the file read | Archived as |
+|---|---|---|---|---|---|
+| ν. 5160/2024 | Α΄ 195/27.11.2024 | https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2024/20240100195.pdf | 2026-11-19 | `4ca9de617393773ee50b4c275f38ea4d11b33bb2dff3bfa68b9ca3b66aa929b7` (the copy this file records above) | `gr-n-5160-2024.txt` |
+| ΚΥΑ 1381/2025 | Β΄ 463/10.02.2025 | https://cyber.gov.gr/wp-content/uploads/2025/03/KYA_APOFASI_10-Feb-2025_FEK-463_DEFTERO-TEFHOS.pdf | 2026-11-19 | `e185304ccf34497b48a5f862a0eb980df56df5d11b82d1ec078fdb4df0054247` | `gr-kya-1381-2025.txt` |
+| ΚΥΑ 1990/2025 | Β΄ 4241/04.08.2025 | https://cyber.gov.gr/wp-content/uploads/2025/08/Β-4241.pdf | 2026-11-19 | `82149c7822fe95c086a08bd8abcd85fc2af4dfb602350dc3d8ae16ff3224c704` | `gr-kya-1990-2025.txt` |
+| ΚΥΑ 1645/2025 | Β΄ 1882/15.04.2025 | https://cyber.gov.gr/wp-content/uploads/2025/04/FEK_KYA_1645_2025_paratasi_ypvolis_stoixeiwn_ontotitwn.pdf | 2026-11-19 | `c04e687ddb9824198e38475efac795c077e11412174135ece1cef0673aa4c9d2` | not archived: the issue carries other decisions, and its Άρθρο 1 replaces Άρθρο 9 of ΚΥΑ 1381/2025 and nothing else |
+
+Each archive is the output of `pdftotext` without `-layout`, which keeps the
+reading order of the two columns. The ΦΕΚ of ΚΥΑ 1381/2025 breaks the address
+after « register. » at a line end; the guard joins it.
+
+### Verbatim
+
+| Where | Verbatim (official) |
+|---|---|
+| ΚΥΑ 1381/2025, Άρθρο 8 §1 | "1. Μέχρι την έναρξη της παραγωγικής λειτουργίας της Πλατφόρμας σύμφωνα με το άρθρο 7, οι Οντότητες μπορούν να υποβάλουν τα αναφερόμενα στις παρ. 2, 4 και 5 του άρθρου 4 στοιχεία, μέσω μηνύματος ηλεκτρονικού ταχυδρομείου, στην ηλεκτρονική διεύθυνση register.ncsa@cyber.gov.gr." |
+| ΚΥΑ 1381/2025, Άρθρο 8 §2 | "2. Η διαδικασία εγγραφής της παρ. 1 δύναται να ακολουθείται και εφόσον η Οντότητα δεν δύναται, για οποιονδήποτε τεχνικό ή άλλο λόγο, να εγγραφεί μέσω της Πλατφόρμας." |
+| ΚΥΑ 1381/2025, Άρθρο 4 §6 | "6. Σε περίπτωση μεταβολής των καταχωρισθέντων στοιχείων, οι Οντότητες υποχρεούνται να καταχωρίσουν τα επικαιροποιημένα στοιχεία στην Πλατφόρμα αμελλητί και σε κάθε περίπτωση εντός δύο (2) εβδομάδων από την ημερομηνία επέλευσης της μεταβολής, σύμφωνα με τα οριζόμενα στην παρ. 4 του άρθρου 4 του ν. 5160/2024. Ειδικά στην περίπτωση όπου η Οντότητα παρέχει, περαιτέρω, μία ή περισσότερες από τις υπηρεσίες της περ. β’ της παρ. 3, η καταχώριση των επικαιροποιημένων στοιχείων λαμβάνει χώρα αμελλητί και σε κάθε περίπτωση εντός τριών (3) μηνών από την ημερομηνία επέλευσης της μεταβολής, σύμφωνα με τα οριζόμενα στην παρ. 2 του άρθρου 19 του ν. 5160/2024." |
+| ΚΥΑ 1990/2025, Άρθρο 1 §1 and §4 | "1. Αντικαθίσταται το άρθρο 9 της υπ’ αρ. 1381/23.01.2025 (Β’ 463) κοινής απόφασης [...]"; "4. Κατά τα λοιπά, ισχύει η υπ’ αρ. 1381/23.01.2025 (Β’ 463) κοινή υπουργική απόφαση." (§§2 and 3 replace the two templates) |
+| ν. 5160/2024, Άρθρο 4 §4 | "4. Οι οντότητες της παρ. 3 κοινοποιούν στην Εθνική Αρχή Κυβερνοασφάλειας τις μεταβολές στα στοιχεία που υποβάλλονται μέσω της ψηφιακής πλατφόρμας της παρ. 4 του άρθρου 30, αμελλητί και σε κάθε περίπτωση εντός δύο (2) εβδομάδων από την ημερομηνία επέλευσης της μεταβολής, με την επιφύλαξη της παρ. 2 του άρθρου 19." |
+| ν. 5160/2024, Άρθρο 19 §2 | "2. Οι οντότητες που αναφέρονται στην παρ. 1 κοινοποιούν στην Εθνική Αρχή Κυβερνοασφάλειας, αμελλητί και, σε κάθε περίπτωση, εντός τριών (3) μηνών από την ημερομηνία επέλευσης της μεταβολής, μεταβολές στις πληροφορίες που υπέβαλαν." |
+| ν. 5160/2024, Άρθρο 26 §9 γ) | "γ) του άρθρου 19, επιβάλλεται πρόστιμο ύψους κατ’ ανώτατο όριο διακοσίων χιλιάδων (200.000) ευρώ," |
+
+So, since the platform went into production, the e-mail route serves an
+entity that cannot register through it, for any technical or other reason.
+The two weeks of Άρθρο 4 §4 run without prejudice to Άρθρο 19 §2, which gives
+three months for changes to the information submitted under Άρθρο 19 §1. As
+in the section of 2026-11-17, the surfaces state the reservation as the law
+does and do not say which deadline prevails for a change that both articles
+reach. ΚΥΑ 1381/2025, Άρθρο 4 §6, reads the reservation as three months for
+an entity that also provides a service of Άρθρο 19 §1.
+
+### What changed
+
+| Surface | Said | Says now |
+|---|---|---|
+| `transposition-references.ts`, the Greek registration entry, six languages | "Registration goes through the platform at nis2register.cyber.gov.gr, reached via gov.gr with the entity's TAXISNET credentials, or by e-mail to register.ncsa@cyber.gov.gr." | "[...] reached via gov.gr with the entity's TAXISNET credentials; an entity that cannot register through the platform, for any technical or other reason, may send its data by e-mail to register.ncsa@cyber.gov.gr (ΚΥΑ 1381/2025, art. 8 §2)." The same in French, Italian, German, Portuguese and Greek |
+| the same entry, the changes | English, French and Greek: "except for the art. 19 §1 subset which has 3 months (art. 19 §2)"; Italian, German and Portuguese: the two weeks alone | "within 2 WEEKS (art. 4 §4), without prejudice to art. 19 §2, which gives 3 months for changes to the information submitted under art. 19 §1", in the six languages |
+| `seed-foundations-native-course.ts`, the summary of module 1 | « οι μεταβολές κοινοποιούνται εντός δύο εβδομάδων » | « οι μεταβολές κοινοποιούνται εντός δύο εβδομάδων, με την επιφύλαξη των τριών μηνών του άρθρου 19 παρ. 2 », as module 1's last slide now says |
+
+Read on the way and already right: the fine of Άρθρο 26 §9 γ) in the same
+entry (up to 200 000 € for a breach of Άρθρο 19).
+
+### Guard
+
+`packages/regulatory-data/test/gr-registration-route-and-changes.test.ts`
+reads the three archives (Άρθρο 8 and Άρθρο 4 §6 of ΚΥΑ 1381/2025, Άρθρο 1 of
+ΚΥΑ 1990/2025, Άρθρα 4 §4, 19 §2 and 26 §9 γ) of the law), then every Greek
+national requirement in the six languages: each sentence that names the
+address gives the condition and Άρθρο 8 §2, and each sentence that gives the
+two weeks gives the reservation and the three months. It also reads the
+summary of module 1 in the seed script. Each of the six languages, put back
+alone, fails the guard, and so does the old summary: 7 of 7.
+
+### Left open
+
+- The Greek prompt of the incident response plan
+  (`apps/ai-service/src/lib/native-doc-prompts.ts`, the 24 hours of a trust
+  service provider), which the section of 2026-11-17 also left to this lane,
+  is fixed in #1278.
+- The Greek course has never been seeded in production: the new summary
+  reaches the database with the first seed.
+
+## 2026-12-01: first-tier local authorities in scope since 27.11.2026, no further postponement
+
+<!-- meta: theme=scoping; type=reference; date=2026-12-01; surfaces=data,prompt,ui,test; guard=packages/regulatory-data/test/nis2-transposition-status.test.ts -->
+
+The calendar guards failed from 2026-11-28: the tracker row and the Greek fiche
+both carried 27.11.2026, the day ΚΥΑ 2267/2025 set for art. 3 §2 στ) στβ) of
+ν. 5160/2024, and asked for a re-reading once it had passed. Art. 30 §1 of the
+law lets a joint decision of the Ministers of Digital Governance and of the
+Interior move that date again (e-nomothesia.gr text, a secondary source):
+« Με κοινή απόφαση των Υπουργών Ψηφιακής Διακυβέρνησης και Εσωτερικών, είναι
+δυνατόν να μετατίθεται ο χρόνος έναρξης ισχύος της υποπερ. στβ) της περ. στ)
+της παρ. 2 του άρθρου 3. » Such a decision, or a law, would be published in the
+ΦΕΚ.
+
+### What was read on 2026-12-01
+
+- The gazette's copy of ΚΥΑ 2267/2025, ΦΕΚ Β΄ 5472/14.10.2025,
+  https://ia37rg02wpsa01.blob.core.windows.net/fek/02/2025/20250205472.pdf :
+  « Η ισχύς της υποπερ. στβ) της περ. στ) της παρ. 2 του άρθρου 3 του ν.
+  5160/2024 (Α’ 195) αρχίζει την 27η Νοεμβρίου 2026. »
+- The Authority's legislation index,
+  https://cyber.gov.gr/nomothesia/elliniki-nomothesia-gia-tin-kyvernoasfaleia/ :
+  its newest entries are Εγκύκλιος 28427/30-07-2026, Εγκύκλιος 20718/08-06-2026
+  and Ν. 5305/2026 art. 33, all already in this file. ΚΥΑ 2267/2025 is still
+  its only entry on local authorities.
+- The Authority's press office and its media library since 2026-09-01: alerts,
+  tenders, newsletters, a handbook, two circulars; no decision on local
+  authorities.
+- The national gazette search (search.et.gr), whose index ran to ΦΕΚ Β΄ 7166
+  and Α΄ 205 of 30.11.2026. « Μετάθεση χρόνου έναρξης ισχύος » finds ΚΥΑ
+  2267/2025 and nothing in 2026; each of the 13 issues of 2026 that cite
+  « 5160/2024 » was opened, and none moves the date.
+- Ν. 5363/2026, ΦΕΚ Α΄ 205/27.11.2026, the Digital Governance law published on
+  the day itself: its table of contents has no provision on ν. 5160/2024.
+
+Not read: the Interior Ministry's site (refused automated access), and the
+parliament's amendments. An amendment passed and not yet published in the
+ΦΕΚ would not appear above; it would not be in force either.
+
+### Result
+
+**Greek municipalities are in scope since 27.11.2026.** A δήμος is an
+important entity with no size test (art. 3 §2 στ) στβ), art. 4 §2). The
+surfaces that said « out of scope until 27.11.2026 » now say « in scope since
+27.11.2026 », in the six languages of the transposition references and of the
+incident note, in the scope engine's reason, in the AI scoping prompt, in the
+Greek mapping, in the Greek diagnostic and in both fiches. The tracker row and
+the Greek fiche carry lastVerified 2026-12-01; the fiche is re-read after
+2027-03-01.
+
+

@@ -614,7 +614,7 @@ entities).
 | Important entities: ex post only | Art. 36Β(1), inserted by Ν. 60(Ι)/2025 art. 36 | "σε περίπτωση που της παρέχονται αποδεικτικά στοιχεία, ενδείξεις ή πληροφορίες ότι μια σημαντική οντότητα εικάζεται ότι δεν συμμορφώνεται με τις υποχρεώσεις" | Directive Art. 33(1). | verified |
 | Serious infringements | Art. 36Α(7)(α), inserted by Ν. 60(Ι)/2025 art. 36 | "Η ύπαρξη επανειλημμένων παραβάσεων·" … "η μη κοινοποίηση ή η μη αποκατάσταση σημαντικών περιστατικών·" … "η παρεμπόδιση των ελέγχων ή των δραστηριοτήτων παρακολούθησης που διατάσσονται από την Αρχή μετά τη διαπίστωση παράβασης· και" | Also not remedying deficiencies under binding instructions, and false or grossly inaccurate information. | verified |
 | **Essential entities: at least EUR 10,000,000 or at least 2 %, whichever is higher** | Art. 43Α(4), inserted by Ν. 60(Ι)/2025 art. 51 | "οι βασικές οντότητες υπόκεινται, σύμφωνα με τα εδάφια (2) και (3), σε διοικητικά πρόστιμα ύψους κατ’ ανώτατο όριο τουλάχιστον δέκα εκατομμύριων ευρώ (€10.000.000) ή κατ’ ανώτατο όριο τουλάχιστον 2% του κατά το προηγούμενο οικονομικό έτος συνολικού παγκόσμιου ετήσιου κύκλου εργασιών της επιχείρησης στην οποία ανήκει η βασική οντότητα, ανάλογα με το ποιο είναι υψηλότερο." | For breaches of arts. 35 and 35Β: a maximum of at least EUR 10 M or 2 % of the worldwide turnover of the undertaking the essential entity belongs to. | verified |
-| **Important entities: at least EUR 7,000,000 or at least 1.4 %** | Art. 43Α(5), inserted by Ν. 60(Ι)/2025 art. 51 | "οι σημαντικές οντότητες υπόκεινται, σύμφωνα με τα εδάφια (2) και (3), σε διοικητικά πρόστιμα ύψους κατ’ ανώτατο όριο τουλάχιστον επτά εκατομμύριων ευρώ (€7.000.000) ή κατ’ ανώτατο όριο τουλάχιστον 1,4% του κατά το προηγούμενο οικονομικό έτος συνολικού παγκόσμιου ετήσιου κύκλου εργασιών της επιχείρησης στην οποία ανήκει η σημαντική οντότητα" | | verified |
+| **Important entities: at least EUR 7,000,000 or at least 1.4 %, whichever is higher** | Art. 43Α(5), inserted by Ν. 60(Ι)/2025 art. 51 | "οι σημαντικές οντότητες υπόκεινται, σύμφωνα με τα εδάφια (2) και (3), σε διοικητικά πρόστιμα ύψους κατ’ ανώτατο όριο τουλάχιστον επτά εκατομμύριων ευρώ (€7.000.000) ή κατ’ ανώτατο όριο τουλάχιστον 1,4% του κατά το προηγούμενο οικονομικό έτος συνολικού παγκόσμιου ετήσιου κύκλου εργασιών της επιχείρησης στην οποία ανήκει η σημαντική οντότητα, ανάλογα με το ποιο είναι υψηλότερο." | For breaches of arts. 35 and 35Β: a maximum of at least EUR 7 M or 1.4 % of the worldwide turnover of the undertaking the important entity belongs to, whichever is higher. Until 2026-11-19 this row stopped before the last words (section « Art. 43Α(5): the important entity's fine ends on the same rule »). | verified |
 | Fines come on top of the other measures | Art. 43Α(2), inserted by Ν. 60(Ι)/2025 art. 51 | "Διοικητικά πρόστιμα επιβάλλονται επιπρόσθετα από οποιαδήποτε από τα μέτρα" | | verified |
 | The 2020 law's general fine stays, for other breaches: EUR 200,000, and EUR 10,000 a day | Ν. 89(Ι)/2020 art. 43(1), opened by Ν. 60(Ι)/2025 art. 50(α) with "Με την επιφύλαξη του άρθρου 43Α" | "δύναται να επιβάλει σε αυτό διοικητικό πρόστιμο που δεν υπερβαίνει τις διακόσιες χιλιάδες ευρώ (€200.000), ανάλογα με τη βαρύτητα της παράβασης, και, σε περίπτωση επανάληψης της παράβασης, χρηματική ποινή που δεν υπερβαίνει τις δέκα χιλιάδες ευρώ (€10.000) για κάθε ημέρα συνέχισης της παράβασης" | For any act or omission contrary to the law, subject to art. 43Α. | verified |
 | Breaching EU decisions or regulations: EUR 300,400 | Ν. 89(Ι)/2020 art. 43(2) | "το οποίο δεν υπερβαίνει τις τριακόσιες χιλιάδες τετρακόσια ευρώ (€300.400)" | EUR 200,000 on repetition. | verified |
@@ -875,3 +875,33 @@ Found while writing the page, and corrected the same day after it:
   whether they bind an entity before its Decision is served is the first open
   item below. Each now says the deferred provision binds no entity, and the
   English page says the point is open, as the Greek page does.
+
+## Art. 43Α(5): the important entity's fine ends on the same rule (read 2026-11-19)
+
+<!-- meta: theme=sanctions; type=wrong-citation,law-misread; date=2026-11-19; surfaces=data,prompt,docs; guard=apps/web/test/fines-say-which-amount-applies.test.tsx -->
+
+- **Defect.** This file's row and `cy.yaml` quoted art. 43Α(5) up to "η
+  σημαντική οντότητα" and stopped there. The paragraph goes on: ", ανάλογα με το ποιο είναι υψηλότερο."
+  The summary gave the important entity « a maximum of at least EUR 7 M or
+  1.4 % ». The `document_context` line, which goes into every generated
+  Cypriot document, gave the rule to essential entities only. Read as two
+  ceilings of which the lower applies, the pair caps an important entity with
+  EUR 100 million of turnover at EUR 1.4 million instead of EUR 7 million.
+- **Source.** Art. 51 of Ν. 60(Ι)/2025, which inserts art. 43Α, read in full
+  (paragraphs (1) to (6)) on 2026-11-19 in the Printing Office's PDF of issue
+  5036, pages 320 and 321. It is the file read on 2026-10-30: same SHA-256,
+  signature valid. Paragraphs (4) and (5) both end on "ανάλογα με το ποιο
+  είναι υψηλότερο." The correction of issue 5043 concerns art. 57 only.
+- **What changed.**
+  - The row of this file and `cy.yaml` quote (5) to its end.
+  - The summary and the `document_context` line give the rule to both
+    classes.
+- **Not affected.** The Cypriot fiche and pages cite no fine (the house rule
+  of 2026-10-30), and no course is about Cyprus.
+- **Archive.** `docs/research/eur-lex/cy-n-60-2025-art-43a.txt` keeps art. 51
+  as printed, with its provenance, and nothing else of the issue. The Printing
+  Office's terms-of-use page has no text.
+- **Guard.** `apps/web/test/fines-say-which-amount-applies.test.tsx` cuts (4)
+  and (5) out of the archive, from "οι βασικές οντότητες" and "οι σημαντικές
+  οντότητες" to the rule, and requires `cy.yaml` to quote each whole. It also
+  pins the two summaries and the `document_context` line.

@@ -101,7 +101,7 @@ law's.
 | Who the management is | § 10(2) | "Johdolla tarkoitetaan toimijan hallitusta, hallintoneuvostoa ja toimitusjohtajaa" | the board, the supervisory board and the managing director | ✅ |
 | Seven supervising authorities by annex point | § 26(1) | "1) Liikenne- ja viestintävirasto siltä osin kuin kyse on liitteen I kohdissa 1–7 ja liitteen II kohdissa 1–5 tarkoitetuista toimijoista;" | (and Energiavirasto, Tukes, Lupa- ja valvontavirasto, Elinvoimakeskus, Ruokavirasto, Fimea) | ✅ |
 | Management ban, essential entities only, never public bodies | § 32 | "Valvova viranomainen voi kieltää määräajaksi henkilöä toimimasta keskeisen toimijan hallituksen jäsenenä" | | ✅ |
-| Fines: EUR 10 million or 2 %, EUR 7 million or 1.4 % | § 38 | "Keskeiselle toimijalle määrättävän hallinnollisen seuraamusmaksun enimmäismäärä on 10 000 000 euroa tai kaksi prosenttia toimijan edellisen tilikauden maailmanlaajuisesta vuotuisesta kokonaisliikevaihdosta sen mukaan, kumpi näistä määristä on suurempi." | (recorded as a fact; marketing never cites fines) | ✅ |
+| Fines: EUR 10 million or 2 % (essential entities), EUR 7 million or 1.4 % (the others), whichever is higher in each case | § 38(1) and (2) | "Keskeiselle toimijalle määrättävän hallinnollisen seuraamusmaksun enimmäismäärä on 10 000 000 euroa tai kaksi prosenttia toimijan edellisen tilikauden maailmanlaajuisesta vuotuisesta kokonaisliikevaihdosta sen mukaan, kumpi näistä määristä on suurempi." … "Muulle kuin keskeiselle toimijalle määrättävän hallinnollisen seuraamusmaksun enimmäismäärä on 7 000 000 euroa tai 1,4 prosenttia toimijan edellisen tilikauden maailmanlaajuisesta vuotuisesta kokonaisliikevaihdosta sen mukaan, kumpi näistä määristä on suurempi." | (recorded as a fact; marketing never cites fines) | ✅ |
 | The register: what each entity reports | § 41(2) | "tieto siitä, onko se keskeinen toimija;" | (with name, contacts, IP ranges, sector, Member States, information-sharing) | ✅ |
 | Changes: two weeks, three months for the digital types | § 41(4) | "Muutoksesta 2 momentissa tarkoitettuihin tietoihin on ilmoitettava valvovalle viranomaiselle kahden viikon kuluessa ja 3 momentissa tarkoitettuihin tietoihin kolmen kuukauden kuluessa muutoshetkestä." | | ✅ |
 
@@ -251,6 +251,24 @@ no fine amount. `managementBodyTrainingDuty` is false: the act does not word a
 training duty, so the training page names no duty in its name. It has no Swedish
 text: the Swedish version of the act is not read, and its terms are not guessed.
 
+## § 32: the ban's condition, its warning, its limit and its exceptions (read 2026-11-19)
+
+<!-- meta: theme=sanctions; type=law-misread,overclaim; date=2026-11-19; surfaces=data,marketing,docs; guard=apps/web/test/management-ban-keeps-its-conditions.test.ts,apps/web/test/country-finland-fiche.test.tsx -->
+
+Read whole on Finlex on 2026-11-19, in the Statute Book (`https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/2025/124`) and in the consolidated text (`https://www.finlex.fi/fi/lainsaadanto/2025/124`, section `chp_4__sec_32`, « Johdon toiminnan rajoittaminen »), identical for this section. Archived: `docs/research/eur-lex/fi-124-2025-section-32.txt`. The row of 2026-10-30 above quotes its first sentence up to « hallituksen jäsenenä ». The mapping, the Finnish fiche and the English page stopped at the same word, and so gave the ban as a power free of any condition.
+
+| Fact | Where | Verbatim (official) | English gloss | Status |
+|---|---|---|---|---|
+| The ban needs a repeated and serious breach of the duties of § 10 | § 32(1) | "Valvova viranomainen voi kieltää määräajaksi henkilöä toimimasta keskeisen toimijan hallituksen jäsenenä tai varajäsenenä, hallintoneuvoston jäsenenä tai varajäsenenä, toimitusjohtajana tai muussa siihen rinnastettavassa asemassa, jos tämä on toistuvasti ja vakavasti rikkonut 10 §:ssä säädettyjä velvollisuuksia." | a fixed-term ban on a member or deputy member of the board or of the supervisory board, the managing director or a comparable officer of an essential entity, who has repeatedly and seriously breached the duties of § 10 | ✅ |
+| A warning and a reasonable time first; five years at most | § 32(1) | "Valvovan viranomaisen on ennen päätöksen tekemistä annettava keskeiselle toimijalle varoitus, jossa yksilöidään puute tai laiminlyönti, jonka korjaamatta jättäminen voi johtaa päätökseen johdon toiminnan rajoittamisesta, sekä varattava toimijalle kohtuullinen määräaika puutteen tai laiminlyönnin korjaamiseksi. Päätös saa olla voimassa enintään niin kauan, kuin sen perusteena oleva puute tai laiminlyönti on korjaamatta, kuitenkin enintään viisi vuotta." | before deciding, a warning that names the deficiency, and a reasonable time to correct it; the ban lasts while the deficiency does, five years at most | ✅ |
+| Never a sole trader, a partnership, a public body or the two churches | § 32(2) | "Edellä 1 momentissa säädetystä poiketen johdon toimintaa ei saa rajoittaa, jos kyse on yksityisestä elinkeinonharjoittajasta, avoimesta yhtiöstä, kommandiittiyhtiöstä, valtion viranomaisesta, valtion liikelaitoksesta, hyvinvointialueesta tai -yhtymästä, kunnallisesta viranomaisesta, itsenäisestä julkisoikeudellisesta laitoksesta, eduskunnan virastosta, tasavallan presidentin kansliasta, Suomen evankelis-luterilaisesta kirkosta, Suomen ortodoksisesta kirkosta tai niiden seurakunnista, seurakuntayhtymistä taikka muista elimistä." | | ✅ |
+
+What changed the same day:
+
+- **The mapping** (`fi.yaml`, Art. 32) quotes the three sentences of § 32(1) and § 32(2) in three entries, and its summaries give the condition, the warning, the five years and the exceptions. Before, one entry quoted the first sentence up to « hallituksen jäsenenä », with the summary « A fixed-term ban, essential entities only, never public bodies. ». No runtime code reads a quote or a summary of the mapping: the citation line reads only the article numbers, and it is unchanged. The tests and the next reader do.
+- **The Finnish fiche** said « Valvova viranomainen voi kieltää määräajaksi henkilöä toimimasta keskeisen toimijan hallituksen jäsenenä (32 §), mutta ei julkishallinnossa. ». It now gives the breach of the duties of § 10, the warning and the time to correct, the five years, and the exceptions of § 32(2), in the act's words.
+- **The English page** gave the ban twice as « can ban a person for a fixed period from sitting on the board of an essential entity ». Both sentences now give the breach, the warning and the five years.
+
 ## The Finnish country page and signup: /fi/eu/finland and /fi/luo-tili (2026-11-06)
 
 <!-- meta: theme=statute,scoping,registration,incident,governance; type=delivery; date=2026-11-06; surfaces=marketing,i18n; guard=apps/web/test/country-finland-fiche.test.tsx,apps/web/test/register-funnel-guard.test.ts,apps/web/test/register-redirect-keeps-query.test.ts -->
@@ -318,3 +336,34 @@ text: the Swedish version of the act is not read, and its terms are not guessed.
   wider than its column and broke inside the word, so the title carries a soft
   hyphen at the seam of the compound, and a no-break space in "NIS 2".
 - **No native Finnish speaker has read the page yet.**
+
+## § 38(2): the others' fine closes on the same rule (read 2026-11-19)
+
+<!-- meta: theme=sanctions; type=law-misread; date=2026-11-19; surfaces=data,prompt,docs; guard=apps/web/test/fines-say-which-amount-applies.test.tsx -->
+
+- **What was left open.** The fines section of `eu.md` (2026-11-19) quoted
+  only the essential entity's sentence of § 38. `fi.yaml` said so in its
+  summary (« that sentence is not quoted here »). Its `document_context` line,
+  which goes into every generated Finnish document, gave the others « EUR
+  7,000,000 or 1.4 % » with no rule between the two amounts.
+- **What § 38 says.** Two subsections, each closing on the same words. Read
+  on 2026-11-19 in the Statute Book's original (Finlex, säädöskokoelma
+  2025/124) and in the consolidated text (lainsäädäntö 2025/124), identical
+  for this section:
+  - § 38(1): "Keskeiselle toimijalle määrättävän hallinnollisen seuraamusmaksun enimmäismäärä on 10 000 000 euroa tai kaksi prosenttia toimijan edellisen tilikauden maailmanlaajuisesta vuotuisesta kokonaisliikevaihdosta sen mukaan, kumpi näistä määristä on suurempi."
+  - § 38(2): "Muulle kuin keskeiselle toimijalle määrättävän hallinnollisen seuraamusmaksun enimmäismäärä on 7 000 000 euroa tai 1,4 prosenttia toimijan edellisen tilikauden maailmanlaajuisesta vuotuisesta kokonaisliikevaihdosta sen mukaan, kumpi näistä määristä on suurempi."
+- **What changed.**
+  - `fi.yaml` quotes § 38(2) as its own entry, with its own summary. The
+    summary of § 38(1) now speaks for the essential entity only.
+  - Its `document_context` line gives the rule to both classes.
+  - The fines row of this file quotes both subsections.
+- **Not affected.** The Finnish fiche cites no fine (`fines: []`, the house
+  rule since 2026-10-30), and no course is about Finland.
+- **Archive.** `docs/research/eur-lex/fi-124-2025-section-38.txt` keeps § 38
+  as published. Laws carry no copyright in Finland: "Tekijänoikeutta ei ole:
+  1) lakeihin ja asetuksiin;" (tekijänoikeuslaki 404/1961, 9 §, read on Finlex
+  on 2026-11-19).
+- **Guard.** `apps/web/test/fines-say-which-amount-applies.test.tsx` cuts
+  each subsection out of the archive, from its first words to the rule, and
+  requires `fi.yaml` to quote it whole. It also pins the two summaries and the
+  `document_context` line.

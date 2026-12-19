@@ -916,3 +916,42 @@ What the product does with it (2026-11-05):
   not read. The scope check classes a regional administration as an
   administrative body on a reading of Arts 142 and 143 of the Constitution
   (the defect section on the scope check, above).
+
+## Time-limited facts re-checked on 2026-11-17: none of the four § 47 acts is published
+
+<!-- meta: theme=statute,registration,framework; type=reference; date=2026-11-17; surfaces=docs,ui; guard=apps/web/test/country-bulgaria-fiche.test.tsx -->
+
+The fiche was dated to be read again once the last of the four time limits
+of § 47 had run: nine months from the entry into force, 17 November 2026 on
+this file's count, for the National Cybersecurity Strategy (§ 47, т. 4).
+Read on 2026-11-17 between 14:00 and 14:20 UTC, by the method of "Sources
+read in full on 2026-11-05" above:
+
+| Source | What was read | Result |
+|---|---|---|
+| State Gazette, issue search from 05.11.2026 to 17.11.2026 | the four issues it returns, бр. 101 (6.11.2026), 102 (10.11.2026), 103 (13.11.2026) and 104 (17.11.2026): the table of contents of each official section, then each of the 55 acts listed there, in its own online publication | none of the 55 contains "Закона за киберсигурност", the name of the 2019 ordinance ("минималните изисквания за мрежова и информационна сигурност") or the stem "кибер" |
+| gov.bg, the Council of Ministers' sessions of 4, 11 and 16 November 2026 | the whole page of each session, agenda and decisions | one item on cybersecurity, on 4 November: a decision naming the administrations to be included in the "Национална система за киберсигурност" that the Ministry of Innovation and Digital Transformation is building, a technical system, not an act under § 47 |
+| The ministry's news, midt.gov.bg/bg/news | items 1604 to 1612, 4 to 17 November 2026 | the same decision of 4 November (item 1604); nothing on the competent authorities, the methodology, the ordinances or the strategy |
+| EUR-Lex, national measures for Directive (EU) 2022/2555 | the row of Bulgaria | one measure, the act of ДВ бр. 17/2026 (NIM:202601186), as on 2026-11-05 |
+| PRIS, pris.government.bg | the home page and the quick search | the quick search answers HTTP 500, as on 2026-11-05 |
+
+For the strategy, the 47 session pages of 2026 on gov.bg, 9 January to 16
+November, were read again the same day: none mentions a national
+cybersecurity strategy. The one strategy "за киберсигурност" they name, on 9
+July, is the European Union's ("стратегията на ЕС за киберсигурност").
+
+| Fact | Status on 2026-11-17 |
+|---|---|
+| The Council of Ministers' decision naming the competent authorities and adopting the designation methodology (§ 47, т. 1; due by 17 August 2026) | not found |
+| The ordinance under Art. 3(3) (due by 17 October 2026) | not in the State Gazette |
+| The 2019 ordinance brought into line with the act (due by 17 October 2026) | not in the State Gazette |
+| The National Cybersecurity Strategy (§ 47, т. 4; due by 17 November 2026) | not found: on no session page of 2026, not in the ministry's news |
+
+Nothing the fiche states changed: its three sentences on what is not on
+Reglyze's record stand as written. The four sources it cites (the two acts
+in the State Gazette, the EUR-Lex measure and the ministry's news of 1
+October 2026) were opened again and compared with the texts saved on
+2026-11-05: the same text, apart from the gazette's page header and the
+ministry's list of latest news. The fiche is dated 2026-11-17, with a next
+reading on 2027-01-17. As before, a decision under § 47, т. 1 adopted with
+no mention on a session page cannot be excluded while PRIS cannot be read.

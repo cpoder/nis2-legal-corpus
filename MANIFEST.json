@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-13",
-  "sourceCommit": "affad834",
+  "generatedAt": "2026-12-19",
+  "sourceCommit": "321e8223c",
   "legalSourceFiles": [
     "austria.md",
     "belgium.md",
@@ -31,8 +31,8 @@
     "spain.md",
     "sweden.md"
   ],
-  "annotatedSections": 434,
-  "defectSections": 108,
+  "annotatedSections": 625,
+  "defectSections": 286,
   "trackerCountries": 30,
-  "scopingCases": 147
+  "scopingCases": 156
 }

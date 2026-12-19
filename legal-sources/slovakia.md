@@ -51,7 +51,7 @@ engine: § 2(3)(d) switches the duties off where a DORA-type sector regime appli
 | … except the sectors whose central body does the CSIRT's tasks | § 6(1) | "okrem tých sektorov a podsektorov, pre ktoré plní úlohy jednotky CSIRT ústredný orgán" | ✅ |
 | Early warning within 24 hours of "zistenie" | § 24(3)(a) | "bez zbytočného odkladu, avšak najneskôr do 24 hodín od jeho zistenia sa hlási včasné varovanie" | ✅ |
 | Notification within 72 hours of "zistenie" | § 24(3)(b) | "bez zbytočného odkladu, avšak najneskôr do 72 hodín od jeho zistenia sa hlási oznámenie o závažnom kybernetickom bezpečnostnom incidente" | ✅ |
-| Trust services: 24 hours | § 24(3)(b) | "ktorý je poskytovateľom dôveryhodných služieb bez zbytočného odkladu, avšak najneskôr do 24 hodín od jeho zistenia" | ✅ |
+| Trust services: 24 hours for the notification, for every incident it must report: no condition on the provision of their trust services (read again on 2026-11-17, same consolidated text) | § 24(3)(b) | "ak ide o prevádzkovateľa základnej služby, ktorý je poskytovateľom dôveryhodných služieb bez zbytočného odkladu, avšak najneskôr do 24 hodín od jeho zistenia" | ✅ |
 | Updates at the CSIRT's request, within the period it sets | § 24(3)(c) | "na žiadosť toho, kto prevádzkuje jednotku CSIRT, sa v určenej lehote hlásia aktualizované alebo iné vyžiadané informácie o priebehu závažného kybernetického bezpečnostného incidentu" | ✅ |
 | Final report a month after the notification | § 24(3)(d) | "najneskôr jeden mesiac po nahlásení oznámenia podľa písmena b) sa hlási záverečná správa" | ✅ |
 | Cross-border and still ongoing: an updated final report 30 days after restoration | § 24(3)(e) | "hlási sa do 30 dní odo dňa obnovy riadnej prevádzky siete a informačného systému aktualizovaná záverečná správa" | ✅ |
@@ -607,3 +607,55 @@ from that file, and none of them is on the page.
   bezpečnostnú službu, službu online trhu, službu internetového vyhľadávača
   alebo platformu služieb sociálnej siete". So the page cannot say which
   services follow Implementing Regulation (EU) 2024/2690, and does not.
+
+## The document context gave the critical operator's band without its rule or its breaches (corrected 2026-11-18)
+
+<!-- meta: theme=sanctions; type=law-misread; date=2026-11-18; surfaces=data,prompt; guard=packages/regulatory-data/test/fines-gr-si-nl-hu-follow-the-texts.test.ts -->
+
+The fines line of `countries/sk.yaml`'s `document_context`, which goes into
+the prompt of every Slovak document, gave the rule after the band of § 31(2)
+and not after the band of § 31(3): "from EUR 500 up to EUR 10,000,000 or 2 %
+for an operator of a critical essential service". It did not say that
+§ 31(3) fines the breaches of § 31(2), and the repeat of § 31(13) was "within
+a year" without the date the year runs from.
+
+**Source.** The consolidated zákon č. 69/2018 Z. z. in force from 30 April
+2026, the slov-lex PDF cited at the top of this file ("Obsah dokumentu je
+právne záväzný"), the same file as on 2026-11-05 (SHA-256
+`3d4e83a73bcdabe8276374c52089bf148f389c759856ba6df29837798f86f058`), read
+again on 2026-11-18. Its text is archived as
+`docs/research/eur-lex/sk-zakon-69-2018-20260430.txt`.
+
+| Paragraph | Verbatim (official) | Reading |
+|---|---|---|
+| § 31(2) | "(2) Úrad môže uložiť pokutu od 300 eur do 7 000 000 eur alebo do výšky 1,4 % celkového celosvetového ročného obratu za predchádzajúce účtovné obdobie, podľa toho, ktorá suma je vyššia, prevádzkovateľovi základnej služby, ktorý sa dopustí správneho deliktu tým, že poruší povinnosť" | then the breaches a) to f): § 19 ods. 1 (the security measures) or ods. 6 písm. a) to e) and g) to i) (among them handling and reporting incidents), the security documentation of § 20 ods. 3, the reports of § 24 ods. 1 or 3, the system information of § 24a ods. 1, NBÚ's decisions under § 27 ods. 3, 5, 6 and 8 |
+| § 31(3) | "(3) Úrad môže uložiť pokutu od 500 eur do 10 000 000 eur alebo do výšky 2 % celkového celosvetového ročného obratu za predchádzajúce účtovné obdobie, podľa toho, ktorá suma je vyššia, prevádzkovateľovi základnej služby, ktorý prevádzkuje kritickú základnú službu, ktorý sa dopustí správneho deliktu tým, že poruší niektorú z povinností uvedenú v odseku 2." | the same rule, for the same breaches, by an operator of a critical essential service |
+| § 31(13) | "(13) Ak do jedného roka odo dňa nadobudnutia právoplatnosti rozhodnutia o uložení pokuty dôjde k opätovnému porušeniu povinností, za ktoré bola pokuta uložená, úrad môže uložiť pokutu až do dvojnásobku výšky súm uvedených alebo vypočítaných podľa odsekov 1 až 11." | the year runs from the day the decision imposing the fine becomes final |
+
+| Surface | Before | Now |
+|---|---|---|
+| `countries/sk.yaml`, `document_context`, fines | "from EUR 500 up to EUR 10,000,000 or 2 % for an operator of a critical essential service; …; up to double for a repeat within a year;" | "for the same breaches by an operator of a critical essential service, from EUR 500 up to EUR 10,000,000 or 2 %, whichever is higher (§ 31(3)); …; up to double for a repeat within a year of the fine becoming final (§ 31(13));", and each band with its paragraph |
+| `countries/sk.yaml`, art. 34, § 31 ods. 3 `text_summary` | "Operators of a critical essential service." | "Operators of a critical essential service, for the breaches of ods. 2." |
+
+The `text_local` quotes of § 31(2) and (3) already ran to "podľa toho, ktorá
+suma je vyššia,". The Slovak reference lines and the Slovak page give no fine
+amount.
+
+## § 29j ods. 4: the ban follows an unmet audit or remedy order (read 2026-11-19)
+
+<!-- meta: theme=sanctions; type=law-misread; date=2026-11-19; surfaces=data; guard=apps/web/test/management-ban-keeps-its-conditions.test.ts,packages/regulatory-data/test/nis2-mappings-loader.test.ts -->
+
+Read in the archived consolidated act, `docs/research/eur-lex/sk-zakon-69-2018-20260430.txt`
+(Slov-Lex, the version in effect from 30 April 2026), § 29j whole.
+
+| Fact | Where | Verbatim (official) | Status |
+|---|---|---|---|
+| The ban, its condition, its length and its exception | § 29j ods. 4 | "Ak prevádzkovateľ základnej služby, ktorý prevádzkuje kritickú základnú službu, nesplní povinnosť podľa odseku 1 písm. a) alebo písm. b), ani v dodatočnej lehote určenej vo výzve úradu, môže úrad podľa závažnosti, rozsahu, dĺžky trvania, následkov a povahy zistených nedostatkov zakázať štatutárnemu orgánu prevádzkovateľa základnej služby alebo členovi štatutárneho orgánu prevádzkovateľa základnej služby, jeho vedúcemu zamestnancovi na najvyššej úrovni riadenia zodpovednému za príslušnú činnosť alebo výkonom tejto činnosti poverenému splnomocnencovi vykonávať ich funkciu, zamestnanie alebo činnosť u prevádzkovateľa základnej služby, a to až do doby splnenia týchto povinností. Ustanovenie prvej vety sa nepoužije, ak ide o prevádzkovateľa základnej služby, ktorý je orgánom verejnej moci, na ktorý sa vzťahuje tento zákon." | ✅ |
+
+What changed the same day: `sk.yaml` quoted the paragraph from « zakázať
+štatutárnemu orgánu » to the first comma after it, and summarised it as « A ban
+at a critical operator, never at a public authority. ». It quotes the paragraph
+whole now, and its summary says the condition. The document context already
+said « after an unheeded audit or remedy order », and the national reference
+gives the same condition in its own words (« even within the additional
+period »).

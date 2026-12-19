@@ -1467,3 +1467,16 @@ less than the record in a fourth.
   and the Hungarian page still say, in passing and once the exception is
   stated, that the national centre receives every report.
 
+
+## The document context gave the important organisation's ceiling without « ha ez magasabb » (corrected 2026-11-18)
+
+<!-- meta: theme=sanctions; type=law-misread; date=2026-11-18; surfaces=data,prompt; guard=packages/regulatory-data/test/fines-gr-si-nl-hu-follow-the-texts.test.ts -->
+
+The line "Supervision and fines" of `countries/hu.yaml`, which goes into the
+prompt of every Hungarian document, gave the essential organisation's ceiling
+"or, if higher, 2 %" and the important one's as "EUR 7 million or 1.4 %".
+§ 42(2) of Government Decree 418/2024 says it of both: the rows "The ceiling
+for an essential organisation" and "and for an important one" quote points a)
+and b), each with "vagy, ha ez magasabb", from the official text archived in
+`docs/research/national/hu/korm-rendelet-418-2024.txt`. The line now reads
+"EUR 7 million or, if higher, 1.4 %".

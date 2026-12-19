@@ -191,9 +191,20 @@ partner or linked enterprises.
 | Fact | Where | Verbatim (official) | English gloss | Status |
 |---|---|---|---|---|
 | Essential: six cases | Act 1 kap. 9 § first paragraph | "Som väsentlig verksamhetsutövare räknas" … "1. en verksamhetsutövare som är en statlig myndighet," … "2. en verksamhetsutövare som är större än ett medelstort företag och som" … "a) är en kommun eller en region," … "b) i övrigt omfattas av bilaga 1 till NIS 2-direktivet i den ursprungliga lydelsen men inte av 7 § 2 eller 3, eller" … "c) är en enskild utbildningsanordnare med tillstånd att utfärda examina enligt lagen (1993:792) om tillstånd att utfärda vissa examina," … "3. en verksamhetsutövare som avses i 6 § och som storleksmässigt motsvarar eller är större än ett medelstort företag," … "4. en verksamhetsutövare som avses i 7 § 2 eller 3," … "5. en verksamhetsutövare som är en kvalificerad tillhandahållare av betrodda tjänster, och" … "6. en verksamhetsutövare som räknas som väsentlig enligt föreskrifter som har meddelats med stöd av 15 § andra stycket." | Every state agency in scope; a large municipality, region, Annex 1 entity or private education provider; a public e-communications provider from medium size; every TLD registry and DNS provider; every qualified trust service provider; and those the föreskrifter make essential. | verified |
-| Important: everyone else | Act 1 kap. 9 § second paragraph | "Verksamhetsutövare som inte är väsentliga är viktiga verksamhetsutövare." | Including, by this rule, every kommunalförbund that is not a large Annex 1 entity, every domain name registration service provider, and every Annex 2 entity whatever its size. | verified |
+| Important: everyone else | Act 1 kap. 9 § second paragraph | "Verksamhetsutövare som inte är väsentliga är viktiga verksamhetsutövare." | Including, by this rule, every kommunalförbund that is not a large Annex 1 entity, every domain name registration service provider, and every Annex 2 entity in scope (from the medium size, 1 kap. 4 § 3), however large. | verified |
 | One service that makes the operator essential decides | Bill, 5.3.5 (p. 67); NCSC registration form | "Om verksamhetsutövaren tillhandahåller någon tjänst som gör att denne är att betrakta som väsentlig så blir det avgörande för vilka tillsynsåtgärder och ingripande som kan bli aktuella i förhållande till denne." … "Tillhör ni båda kategorier ange endast väsentlig." | | verified (bill; authority guidance) |
 | The classes differ in supervision and fines, not in duties | NCSC, "Omfattas verksamheten av cybersäkerhetslagen" | "Kraven som ställs på verksamheten är i stort sett desamma, men reglerna för tillsyn och sanktioner skiljer sig åt." | See 3 kap. 2 § (important: supervision only on indication) and 4 kap. 10 §. | verified (authority guidance) |
+
+Corrected on 2026-11-17: the gloss of the row « Important: everyone else » said
+« every Annex 2 entity whatever its size ». An Annex 2 entity is in scope from
+the medium size (1 kap. 4 § 3: "storleksmässigt motsvarar eller är större än
+ett medelstort företag"), unless the föreskrifter designate it (MCFFS 2026:1,
+4 kap. 3 §, chemicals), and is then important however large. The fiche's
+important tier said the same as the gloss (« varje verksamhetsutövare enligt
+bilaga 2 till NIS 2-direktivet, oavsett storlek ») and now gives the act's
+size words; `apps/web/test/country-sweden-fiche.test.tsx` holds both. Found by a
+sweep of every country fiche for an Annex II class given with no size, after
+the Dutch, French and Italian pages were found to make that claim the same day.
 
 ### Size-independent operators added by MCFFS 2026:1 (1 kap. 5 § 1 to 3 and 9 § 6)
 
@@ -560,7 +571,7 @@ NCSC forwards to the supervisors.
 | Fact | Where | Verbatim (official) | English gloss | Status |
 |---|---|---|---|---|
 | **Upplysning: 24 hours** | Act 2 kap. 5 § first paragraph | "Verksamhetsutövare ska upplysa den myndighet som regeringen bestämmer om en betydande incident så snart det kan ske, dock senast 24 timmar efter det att verksamhetsutövaren har fått kännedom om incidenten." | The early warning, named "upplysning" (bill: to avoid confusion with other "varning" terms). | verified |
-| **Incidentanmälan: 72 hours; 24 hours for trust services** | Act 2 kap. 6 § | "Verksamhetsutövare ska till samma myndighet som avses i 5 § göra en incidentanmälan om den betydande incidenten så snart det kan ske. Verksamhetsutövare som tillhandahåller betrodda tjänster ska göra anmälan senast 24 timmar efter det att verksamhetsutövaren har fått kännedom om incidenten och övriga verksamhetsutövare senast 72 timmar efter sådan kännedom." | | verified |
+| **Incidentanmälan: 72 hours; 24 hours for trust services** | Act 2 kap. 6 § | "Verksamhetsutövare ska till samma myndighet som avses i 5 § göra en incidentanmälan om den betydande incidenten så snart det kan ske. Verksamhetsutövare som tillhandahåller betrodda tjänster ska göra anmälan senast 24 timmar efter det att verksamhetsutövaren har fått kännedom om incidenten och övriga verksamhetsutövare senast 72 timmar efter sådan kännedom." | No condition on the provision of the trust services: the 24 hours apply to every significant incident of a provider of trust services (read again 2026-11-17). | verified |
 | Delrapport: on request | Act 2 kap. 7 § | "På begäran av samma myndighet som avses i 5 § ska verksamhetsutövare lämna en delrapport med relevanta statusuppdateringar för den betydande incidenten." | | verified |
 | **Slutrapport: one month after the incidentanmälan; or a lägesrapport, then the slutrapport one month after handling** | Act 2 kap. 8 § | "Senast en månad efter incidentanmälan enligt 6 § ska verksamhetsutövare lämna en slutrapport till samma myndighet. Om den betydande incidenten fortfarande är pågående ska i stället en lägesrapport lämnas vid denna tidpunkt och därefter en slutrapport inom en månad efter det att incidenten har hanterats." | | verified |
 | What each report contains | MCFFS 2026:8 2 kap. 3 § to 6 § | "1. verksamhetsutövarens namn, kontaktuppgifter och organisationsnummer," … "4. om incidenten har orsakats av misstänkt avsiktligt skadliga eller misstänkt olagliga handlingar," … "8. om incidenten har eller riskerar att få gränsöverskridande konsekvenser." … "5. i tillämpliga fall, information om angreppsindikatorer, och" … "2. så långt möjligt en detaljerad beskrivning av incidentens grundorsak," | Upplysning: identity, ongoing or not, course of events and detection, suspected malice, supplier origin, effect on the sector activity, consequences, cross-border effects, all on a preliminary assessment. Incidentanmälan: start and end times, cause, effect on systems, indicators of compromise, effect on information needing enhanced protection. Slutrapport: final consequences (users affected, area, financial damage, cross-border, vital societal functions), root cause, measures. Lägesrapport: why still ongoing, how long, effect, indicators. | verified |
@@ -885,3 +896,31 @@ measures (2 kap. 4 §).
   neither scrolls sideways. "cybersäkerhetslagen?" at `text-3xl` is 371 px wide,
   which scrolled the page below 390 px until the closing heading dropped the
   word; the title keeps it first, with soft hyphens at the joints.
+
+## 4 kap. 6 to 8 §§: the management ban's four conditions, its court and its length (read 2026-11-19)
+
+<!-- meta: theme=sanctions; type=law-misread,overclaim; date=2026-11-19; surfaces=data,ui,doc-gen; guard=apps/web/test/management-ban-keeps-its-conditions.test.ts,packages/regulatory-data/test/nis2-mappings-loader.test.ts -->
+
+Read in SFS 2025:1506 on Riksdagen's site
+(`https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/cybersakerhetslag-20251506_sfs-2025-1506/`),
+retrieved 2026-11-19, 4 kap. 6, 7 and 8 §§ whole. The act prints the four
+points of 6 § on their own lines; they are quoted here on one.
+
+| Fact | Where | Verbatim (official) | Status |
+|---|---|---|---|
+| The ban, private essential operators, four conditions | 4 kap. 6 § | "Den som är befattningshavare enligt 3 § andra stycket lagen (2014:836) om näringsförbud hos en enskild verksamhetsutövare får förbjudas att inneha en ledningsfunktion hos verksamhetsutövaren, om 1. verksamhetsutövaren är väsentlig, 2. det tidigare har riktats ett föreläggande mot verksamhetsutövaren enligt 4 § första stycket och föreläggandet inte har följts, 3. den överträdelse som har legat till grund för föreläggandet har varit allvarlig, och 4. befattningshavaren har orsakat överträdelsen uppsåtligen eller av grov oaktsamhet." | ✅ |
+| The administrative court decides, on the supervisor's application | 4 kap. 7 § | "Förbud enligt 6 § meddelas av allmän förvaltningsdomstol på ansökan av en tillsynsmyndighet." | ✅ |
+| One to three years | 4 kap. 8 § | "Ett förbud enligt 6 § ska meddelas för en viss tid, lägst ett och högst tre år, och gäller från det att beslutet om förbud får laga kraft." | ✅ |
+
+What changed the same day:
+
+- **`se.yaml`** quoted 6 § up to its « om », before the four points. It quotes
+  them now, and its summary names each condition, the court and the length.
+- **The national reference** (`transposition-references.ts`, the management
+  requirement, in its six languages) said « A ban from a management function
+  reaches private essential operators only (4 kap. 6 §), never public
+  administration. ». It now gives the order not followed, the serious breach,
+  the intent or gross negligence, the court and the one to three years. The
+  line is shown in the national requirements panel, and its English version is
+  printed in the fallback documents.
+- The Swedish fiche and the English page already gave the conditions.

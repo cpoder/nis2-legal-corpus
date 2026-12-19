@@ -32,7 +32,7 @@
 | Change notifications: **2 weeks** (identity/contact) / **3 months** (address, size band) | § 29 Abs. 4 | "1. … innerhalb von **zwei Wochen** ab dem Tag der Änderung, und 2. … innerhalb von **drei Monaten** ab dem Tag der Änderung" | ✅ |
 | Incident reporting anchors on **Kenntnisnahme** (awareness), not detection | § 34 Abs. 2 Z 1–2 (corrected 2026-10-28, this cell said "§ 35 Abs. 2", see "Correction: the incident stages are § 34 Abs. 2") | "innerhalb von **24 Stunden nach Kenntnisnahme** des erheblichen Cybersicherheitsvorfalls, eine Frühwarnung" / "innerhalb von **72 Stunden nach Kenntnisnahme** … eine Meldung" | ✅ |
 | **All FIVE acts of art. 23(4) transposed**, including the progress report | § 34 Abs. 2 Z 1–5 (corrected 2026-10-28, this cell said "§ 35 Abs. 2") | Z 3 "auf Ersuchen eines CSIRTs … einen **Zwischenbericht**"; Z 4 "**spätestens einen Monat nach Übermittlung der Meldung** … einen Abschlussbericht"; Z 5 "soweit der Cybersicherheitsvorfall zum Zeitpunkt der Fälligkeit … **noch andauert**" | ✅ |
-| Fines: **10 M EUR / 2 %** essential, **7 M EUR / 1,4 %** important | § 45 Abs. 2 et 3 | "mit Geldstrafe in Höhe von bis zu **10 000 000 EUR** oder bis zu **2 %** des gesamten weltweiten … Umsatzes" / "bis zu **7 000 000 EUR** oder bis zu **1,4 %**" | ✅ |
+| Fines: **10 M EUR or 2 %** essential, **7 M EUR or 1,4 %** important, **whichever is higher**, for the breaches of Abs. 1 (the rule and the breaches added 2026-11-18, see "Fines: § 45 for the entities, § 46 Abs. 2 for the public administration") | § 45 Abs. 2 et 3 | "mit Geldstrafe in Höhe von bis zu **10 000 000 EUR** oder bis zu **2 %** des gesamten weltweiten … Umsatzes" / "bis zu **7 000 000 EUR** oder bis zu **1,4 %**" | ✅ |
 | ⚠️ **Late registration is a SEPARATE, much smaller band: 50 000 EUR, 100 000 on repeat** | § 45 Abs. 4 Z 1 | "Wer 1. sich bei der Cybersicherheitsbehörde **nicht fristgerecht gemäß § 29 Abs. 3** registriert … ist mit Geldstrafe in Höhe von bis zu **50 000 EUR** und im Wiederholungsfall bis zu **100 000 EUR** zu bestrafen." | ✅ |
 | ⚠️ Fines are imposed by the **district administrative authority**, not by the cyber authority | § 44 Abs. 1 | "Den **Bezirksverwaltungsbehörden** obliegt die Verhängung von Verwaltungsstrafen" | ✅ |
 
@@ -114,7 +114,7 @@ fiche `apps/web/src/lib/countries/austria.ts` and the `/de-at` marketing cluster
 | Self-declaration within 12 months of the registration duty | § 33 Abs. 1 | "haben innerhalb von zwölf Monaten nach Eintritt der Registrierungspflicht gemäß § 29 Abs. 2 der Cybersicherheitsbehörde Informationen hinsichtlich umgesetzter Risikomanagementmaßnahmen gemäß § 32, insbesondere betreffend die genutzten Netz- und Informationssysteme und die Sicherheit der Lieferketten sowie die Ergebnisse der durchgeführten Risikoanalyse, nach den Vorgaben der Cybersicherheitsbehörde in strukturierter Form zu übermitteln (Selbstdeklaration)." | ✅ |
 | Independent proof: on request, first request ≥ 2 years after entry into force; essential 2 months; certificates admissible | § 33 Abs. 2 | "innerhalb von zwei Jahren nach Aufforderung durch die Cybersicherheitsbehörde … durch eine von einer unabhängigen Stelle … durchgeführten Prüfung … nachzuweisen, wobei der Nachweis der operativen sowie organisatorischen Umsetzung auch durch einschlägige gültige Zertifikate möglich ist. Davon abweichend haben wesentliche Einrichtungen … innerhalb von zwei Monaten nach Aufforderung … nachzuweisen. … Die erstmalige Aufforderung kann frühestens nach Ablauf von zwei Jahren ab Inkrafttreten dieses Bundesgesetzes erfolgen." | ✅ |
 | Incident goes to the **sector CSIRT, else national CSIRT**, which forwards | § 34 Abs. 1 | "haben dem für sie zuständigen sektorspezifischen CSIRT …, in Ermangelung eines solchen dem nationalen CSIRT, unverzüglich jeden erheblichen Cybersicherheitsvorfall (§ 35) zu melden. Das CSIRT leitet die Meldung unverzüglich an die Cybersicherheitsbehörde weiter." | ✅ |
-| Trust-service providers: 24 h for the notification (Z 2) | § 34 Abs. 2, last sentence | "Abweichend von Z 2 unterrichtet ein Vertrauensdiensteanbieter das CSIRT … unverzüglich, in jedem Fall aber innerhalb von 24 Stunden nach Kenntnisnahme des erheblichen Cybersicherheitsvorfalls." | ✅ |
+| Trust-service providers: 24 h for the notification (Z 2) | § 34 Abs. 2, second-to-last sentence (« last » until 2026-11-19, below) | "Abweichend von Z 2 unterrichtet ein Vertrauensdiensteanbieter das CSIRT … unverzüglich, in jedem Fall aber innerhalb von 24 Stunden nach Kenntnisnahme des erheblichen Cybersicherheitsvorfalls." | ✅ |
 | Recipients of the service must be informed | § 34 Abs. 3 | "hat die Einrichtung die Empfänger ihrer Dienste unverzüglich über diesen erheblichen Cybersicherheitsvorfall zu unterrichten" | ✅ |
 | CSIRT answers within 24 h | § 34 Abs. 4 | "Das CSIRT hat der meldenden Einrichtung spätestens 24 Stunden nach Eingang der Frühwarnung gemäß Abs. 2 Z 1 eine Antwort zu übermitteln" | ✅ |
 | Significant incident: two limbs | § 35 Abs. 1 | "Ein Cybersicherheitsvorfall gilt als erheblich, wenn er 1. schwerwiegende Betriebsstörungen der erbrachten Dienste der Einrichtung oder schwerwiegende finanzielle Verluste für die betreffende Einrichtung verursacht hat oder verursachen kann; 2. andere natürliche oder juristische Personen durch erhebliche materielle oder immaterielle Schäden beeinträchtigt hat oder beeinträchtigen kann." | ✅ |
@@ -211,7 +211,7 @@ entity OUT.
 |---|---|---|---|
 | Medium-sized electronic-communications providers are ESSENTIAL, not important | § 24 Abs. 1 Z 2 | "Einrichtungen, die ein mittleres Unternehmen gemäß § 25 Abs. 3 betreiben und Anbieter öffentlicher elektronischer Kommunikationsnetze oder Anbieter öffentlich zugänglicher elektronischer Kommunikationsdienste sind" | ✅ |
 | Land-level public administration is IMPORTANT | § 24 Abs. 2 Z 2 | "Einrichtungen im Sektor der öffentlichen Verwaltung auf Landesebene gemäß Abs. 5" | ✅ |
-| Three categories are IMPORTANT regardless of size | § 24 Abs. 2 Z 3 | "unabhängig von ihrer Größe a. Anbieter von öffentlichen elektronischen Kommunikationsnetzen oder von öffentlich zugänglichen Kommunikationsdiensten, b. Vertrauensdiensteanbieter und c. Einrichtungen, die von der Cybersicherheitsbehörde als wichtige Einrichtung eingestuft wurden (§ 26 Abs. 1)" | ✅ |
+| Three categories are IMPORTANT regardless of size, unless Abs. 1 already makes them ESSENTIAL (a large trust service provider: 2026-11-19, below) | § 24 Abs. 2 Z 3 | "unabhängig von ihrer Größe a. Anbieter von öffentlichen elektronischen Kommunikationsnetzen oder von öffentlich zugänglichen Kommunikationsdiensten, b. Vertrauensdiensteanbieter und c. Einrichtungen, die von der Cybersicherheitsbehörde als wichtige Einrichtung eingestuft wurden (§ 26 Abs. 1), und diese Einrichtung nicht bereits eine wesentliche Einrichtung gemäß Abs. 1 ist" | ✅ |
 | Public-administration entity = three cumulative tests, ⚠️ **municipalities excluded** | § 24 Abs. 3 | "Einrichtungen im Sektor der öffentlichen Verwaltung sind Einrichtungen, die 1. zum Zweck eingerichtet wurden, im öffentlichen Interesse liegende Aufgaben nicht gewerblicher Art zu erfüllen, 2. der Aufsicht des Bundes oder eines Landes unterstehen oder an die Weisungen eines obersten Organs gebunden sind oder ein Leitungs- oder Aufsichtsorgan haben, das mehrheitlich aus Mitgliedern besteht, die von Bundes- oder Landesbehörden … eingesetzt worden sind, oder an denen der Bund oder ein Land mit mindestens 50 vH des Stamm-, Grund- oder Eigenkapitals beteiligt ist … und 3. ermächtigt sind, im Rahmen ihrer gesetzlich übertragenen Aufgaben Bescheide zu erlassen, die Rechte Einzelner im grenzüberschreitenden Personen-, Waren, Dienstleistungs- oder Kapitalverkehr berühren, **mit Ausnahme der Gemeinden sowie Gemeindeverbände**." | ✅ |
 | Federal level, plus a three-month list duty on ministers | § 24 Abs. 4 | "Einrichtungen … auf Bundesebene sind Einrichtungen gemäß Abs. 3, die zudem zur Besorgung von Angelegenheiten der Bundesverwaltung berufen sind und entweder als Bundesbehörden eingerichtet wurden oder Rechtspersönlichkeit besitzen. Die übrigen Mitglieder der Bundesregierung haben der Cybersicherheitsbehörde erstmalig innerhalb von drei Monaten ab Inkrafttreten … eine Liste der in ihren Wirkungsbereich fallenden Einrichtungen zu übermitteln." | ✅ |
 | Land level is named concretely | § 24 Abs. 5 | "Einrichtungen im Sektor der öffentlichen Verwaltung auf Landesebene sind die **Ämter der Landesregierungen und die Bezirkshauptmannschaften** sowie Einrichtungen gemäß Abs. 3, die zudem zur Besorgung von Angelegenheiten der Landesverwaltung berufen sind und Rechtspersönlichkeit besitzen." | ✅ |
@@ -227,7 +227,9 @@ summary and was wrong for five kinds of visitor:
 - an electronic-communications provider, which reaches the ESSENTIAL tier at
   medium size (Abs. 1 Z 2) and the IMPORTANT tier at any size (Abs. 2 Z 3 a),
   and was being size-tested like an ordinary Anlage-1 entity;
-- a non-qualified trust service provider, IMPORTANT at any size (Abs. 2 Z 3 b),
+- a non-qualified trust service provider, IMPORTANT at any size below large
+  (Abs. 2 Z 3 b; a large one is ESSENTIAL, which this section missed until
+  2026-11-19, below),
   which the questionnaire only recognised in its qualified form;
 - a university, school, court, parliament body or the Nationalbank, all of
   which Abs. 6 keeps out entirely and which would otherwise have been told they
@@ -516,3 +518,212 @@ directive", as an important entity. § 24 settles all three levels.
 | Land | important, with no size test | § 24 Abs. 2 Z 2 and Abs. 5 |
 | Municipality or association, no other sector | out of scope, as outside the sector | § 24 Abs. 3 |
 | Municipality or association, a listed sector declared | that sector's class by size | § 24 Abs. 1 Z 3 and Abs. 2 Z 1 |
+
+## Supervision: § 38 (read 2026-11-17)
+
+<!-- meta: theme=sanctions; type=law-misread; date=2026-11-17; surfaces=marketing,data; guard=apps/web/test/supervision-is-never-called-proactive.test.ts -->
+
+Read in the text layer of the signed PDF of BGBl. I Nr. 94/2025 (the official
+PDF in the table at the top of this file), now on file as
+`docs/research/eur-lex/at-nisg-2026.txt`, extracted with `pdftotext`.
+
+| Fact | Where | Verbatim (German) |
+|---|---|---|
+| The authority | § 3a Abs. 1 | "Zuständige Behörde im Sinne dieses Bundesgesetzes ist das Bundesamt für Cybersicherheit (Cybersicherheitsbehörde)." |
+| The powers over essential entities | § 38 Abs. 1 | "§ 38. (1) Die Cybersicherheitsbehörde ist in Wahrnehmung ihrer Aufsichtsaufgaben zur Einhaltung der sich aus diesem Bundesgesetz ergebenden Verpflichtungen in Bezug auf wesentliche Einrichtungen neben § 33 befugt, folgende Maßnahmen zu ergreifen:" |
+| The inspection comes after prior notice | § 38 Abs. 1 Z 1 | "jeweils nach vorangegangener Verständigung der betreffenden Einrichtung;" |
+| Scans, information, access, the ad hoc audit | § 38 Abs. 1 Z 2 to 5 | "2. die Durchführung von Sicherheitsscans […] 3. die Anforderung von Informationen […] 4. die Anforderung des Zugangs zu Daten, Dokumenten und sonstigen Informationen […] 5. die Ad-hoc-Prüfung einer wesentlichen Einrichtung" |
+| Over an important entity: Z 1 to 4, once evidence points to a breach | § 38 Abs. 2 | "(2) Erlangt die Cybersicherheitsbehörde durch Nachweise, wie insbesondere die Selbstdeklaration gemäß § 33 Abs. 1, oder sonstige begründete Hinweise und Informationen davon Kenntnis, dass eine wichtige Einrichtung mutmaßlich ihren Verpflichtungen nach diesem Bundesgesetz, insbesondere den §§ 32 und 34, nicht nachkommt, kann sie auch gegenüber wichtigen Einrichtungen Aufsichtsmaßnahmen gemäß Abs. 1 Z 1 bis 4 setzen." |
+| Nineteen offences carry the EUR 50,000 band, late registration the first | § 45 Abs. 4 | "(4) Wer 1. sich bei der Cybersicherheitsbehörde nicht fristgerecht gemäß § 29 Abs. 3 registriert […] 12. die Durchführung einer Kontrolle der jeweiligen Einrichtung gemäß § 38 Abs. 1 Z 1 be- oder verhindert, 13. die Durchführung von Sicherheitsscans betreffend die jeweilige Einrichtung gemäß § 38 Abs. 1 Z 2 be- oder verhindert, […] 16. die Durchführung einer Ad-hoc-Prüfung der jeweiligen Einrichtung gemäß § 38 Abs. 1 Z 5 beoder verhindert, […] ist mit Geldstrafe in Höhe von bis zu 50 000 EUR und im Wiederholungsfall bis zu 100 000 EUR zu bestrafen." |
+| Fines are imposed by the district authorities | § 44 Abs. 1 | "Den Bezirksverwaltungsbehörden obliegt die Verhängung von Verwaltungsstrafen gemäß § 45." |
+| Proportionality | § 38 Abs. 3 | "Die Ausübung der Maßnahmen gemäß den Abs. 1 und 2 hat in dem unbedingt erforderlichen Ausmaß sowie unter möglichster Schonung der Rechte der betroffenen Einrichtung und Dritter sowie des Betriebs zu erfolgen." |
+
+Counted in the whole text on 2026-11-17: « ex ante » and « ex post », none;
+« Stichprobe », none; « proaktiv », three times, none in § 38 (a CSIRT's check
+of a requesting entity's systems, the national CSIRT's non-intrusive check of
+public systems, and the CSIRTs' channels for contacting others).
+
+| Where on `/eu/austria` | Said | Says now |
+|---|---|---|
+| Enforcement note | « Essential entities face proactive (ex-ante) supervision while important entities are supervised ex-post on cause. » | « Over essential entities the authority may, under § 38 Abs. 1, inspect them after prior notice, scan them, request information and access to data, and carry out ad hoc audits. Over an important entity it may use all but the ad hoc audit, and only once evidence, such as its self-declaration, or other reasoned indications and information show that the entity allegedly fails its duties (§ 38 Abs. 2). » |
+| Example: a managed-services firm with 60 employees, an important entity | « It faces ex-post supervision » | « The authority supervises it only once evidence or reasoned indications show that it allegedly fails its duties (§ 38 Abs. 2) » |
+
+Two readings, stated:
+
+- The directive gives essential entities random checks (Article 32(2)(a)).
+  § 38 Abs. 1 Z 1 gives an inspection after prior notice, and the act has no
+  random check: the page names none.
+- The act does not use the directive's labels « ex ante » and « ex post ».
+  The page gives its powers and its trigger instead, as the Polish and Belgian
+  pages give theirs (`apps/web/test/supervision-follows-the-act-pl-be.test.ts`).
+
+Read with § 38, the fine sentences of the same note and of the FAQ « How
+high are NIS2 fines in Austria? » gave the EUR 50,000 band as « a distinct
+registration-failure fine » and « the separate registration-failure penalty ».
+That band is the one of the nineteen offences of § 45 Abs. 4: late
+registration is Z 1, and obstructing an inspection, a scan or an ad hoc audit
+of § 38 are Z 12, 13 and 16. The text layer of the PDF reads "beoder
+verhindert" in Z 16 where Z 12 and 13 read "be- oder verhindert"; the quote
+keeps it as it stands.
+
+| Where on `/eu/austria` | Said | Says now |
+|---|---|---|
+| Enforcement note, the fines | « with a distinct registration-failure fine of up to EUR 50,000 (EUR 100,000 for repeat breaches) » | « with a second band of up to EUR 50,000 (EUR 100,000 for a repeat breach) for the nineteen offences of § 45 Abs. 4, among them late registration and obstructing an inspection, a scan or an ad hoc audit under § 38 » |
+| FAQ « How high are NIS2 fines in Austria? » | « These sit alongside the separate registration-failure penalty of up to EUR 50,000 / EUR 100,000. » | « These sit alongside a second band, up to EUR 50,000 or EUR 100,000 for a repeat breach, for the nineteen offences of § 45 Abs. 4, late registration among them. » |
+
+The German fiche (`apps/web/src/lib/countries/austria.ts`) and the country
+mapping (`packages/regulatory-data/src/nis2-mappings/countries/at.yaml`) say
+that late registration is its own offence, up to EUR 50,000 and EUR 100,000
+on repeat, the mapping with « § 45 Abs. 4 Z 1 »: both are true as written.
+
+## Fines: § 45 for the entities, § 46 Abs. 2 for the public administration (2026-11-18)
+
+<!-- meta: theme=sanctions; type=law-misread,surface-inconsistency; date=2026-11-18; surfaces=ui,data,prompt,doc-gen; guard=apps/web/test/at-diagnostic-sanctions-follow-45-46.test.ts,packages/regulatory-data/test/at-fines-follow-45-46.test.ts -->
+
+- **Source read on 2026-11-18:** the signed Bundesgesetzblatt, BGBl. I Nr.
+  94/2025, as archived in `docs/research/eur-lex/at-nisg-2026.txt` (sha256
+  `2e860a39407b9bf2fa0343ddaa3ae8f28f5e1f008d667f8374d5a3fc1283d5ae`), §§ 44
+  to 46 and § 51 Abs. 1, read in full.
+- **Why:** the sweep of the fines of five Member States
+  (`docs/legal-sources/eu.md`, « Defect: the fines of France, Germany,
+  Belgium, Portugal and the directive were given without the rule their texts
+  attach to them ») named the Austrian diagnostic among the surfaces to read
+  against their own text. It told every essential entity « Der Strafrahmen
+  liegt bei bis zu 10 Millionen Euro oder 2 Prozent des weltweiten
+  Jahresumsatzes (§ 45 Abs. 2) », the federal administration included, and
+  every important entity the same with seven million euros and 1,4 %.
+
+| Fact | Where | Verbatim (official) | Status |
+|---|---|---|---|
+| Ten million euros or 2 % of the worldwide turnover for the breaches of Abs. 1 by an essential entity, whichever is higher | § 45 Abs. 2 | "Wer als wesentliche Einrichtung (§ 24 Abs. 1) eine Verwaltungsübertretung gemäß Abs. 1 begeht, ist mit Geldstrafe in Höhe von bis zu 10 000 000 EUR oder bis zu 2 % des gesamten weltweiten im vorangegangenen Geschäftsjahr getätigten Umsatzes des Unternehmens, dem die wesentliche Einrichtung angehört, je nachdem, welcher Betrag höher ist, zu bestrafen." | ✅ |
+| Seven million euros or 1,4 % for an important entity, the same rule | § 45 Abs. 3 | "Wer als wichtige Einrichtung (§ 24 Abs. 2) eine Verwaltungsübertretung gemäß Abs. 1 begeht, ist mit Geldstrafe in Höhe von bis zu 7 000 000 EUR oder bis zu 1,4 % des gesamten weltweiten im vorangegangenen Geschäftsjahr getätigten Umsatzes des Unternehmens, dem die wichtige Einrichtung angehört, je nachdem, welcher Betrag höher ist, zu bestrafen." | ✅ |
+| A failure to implement the measures counts only if the authority did not learn of it from the self-declaration alone | § 45 Abs. 1 Z 3 | "3. Risikomanagementmaßnahmen gemäß § 32 nicht umsetzt, soweit dieser Umstand der Cybersicherheitsbehörde nicht nur aufgrund einer Selbstdeklaration gemäß § 33 Abs. 1 bekanntgeworden ist," | ✅ |
+| The enforcement measures of § 39 Abs. 2 are the last breach of Abs. 1 | § 45 Abs. 1 Z 6 | "6. den gemäß § 39 Abs. 2 angeordneten Durchsetzungsmaßnahmen nicht fristgerecht nachkommt," | ✅ |
+| The nineteen breaches of Abs. 4 have their own band | § 45 Abs. 4 | "ist mit Geldstrafe in Höhe von bis zu 50 000 EUR und im Wiederholungsfall bis zu 100 000 EUR zu bestrafen." | ✅ |
+| The authorities and other bodies of the public administration are not fined under § 45: a decision and a deadline | § 46 Abs. 2 | "(2) (Verfassungsbestimmung) Die Bezirksverwaltungsbehörde hat abweichend von § 45 die Nichteinhaltung der sich aus diesem Bundesgesetz ergebenden Verpflichtungen durch als wesentliche oder wichtige Einrichtungen geltende Behörden und sonstige Stellen der öffentlichen Verwaltung, einschließlich der Gebietskörperschaften sowie in Formen des Privatrechts eingerichtete Stellen der öffentlichen Verwaltung, mit Bescheid festzustellen und eine angemessene Frist zur Herstellung des rechtmäßigen Zustandes anzuordnen." | ✅ |
+| ... then publication if the deadline is missed | § 46 Abs. 2 | "Wird der rechtmäßige Zustand nicht fristgerecht hergestellt, hat die Bezirksverwaltungsbehörde nach Rechtskraft des Bescheides die Nichteinhaltung dieser Verpflichtungen in einer allgemeinen Weise zu veröffentlichen" | ✅ |
+| § 46 Abs. 2 applies since 1 October 2026, with § 1 | § 51 Abs. 1 | "§ 51. (1) (Verfassungsbestimmung) Nach Ablauf von neun Monaten nach der Kundmachung dieses Bundesgesetzes mit dem nächstfolgenden Monatsersten treten § 1 und § 46 Abs. 2 in Kraft" | ✅ |
+
+### What changed in the product
+
+| Surface | Said | Says now |
+|---|---|---|
+| The Austrian diagnostic's essential and important verdicts (`apps/web/src/components/diagnostic/de-at-config.ts`) | « Der Strafrahmen liegt bei bis zu 10 Millionen Euro oder 2 Prozent des weltweiten Jahresumsatzes (§ 45 Abs. 2) »; 7 Millionen and 1,4 Prozent (§ 45 Abs. 3) for the important ones | « Für Verstöße gegen die Pflichten des § 45 Abs. 1 (Schulungen; Risikomanagementmaßnahmen, soweit die Behörde den Mangel nicht nur aus der Selbstdeklaration kennt; Meldung erheblicher Cybersicherheitsvorfälle; Unterrichtung der Empfänger der Dienste; angeordnete Durchsetzungsmaßnahmen) drohen Geldstrafen bis zu 10 Millionen Euro oder bis zu 2 Prozent [...], je nachdem, welcher Betrag höher ist (§ 45 Abs. 2) », then the band of Abs. 4 |
+| The same verdicts for the federal administration, the Land administration and the sector « Öffentliche Verwaltung » | the same amounts | « Für Behörden und sonstige Stellen der öffentlichen Verwaltung gelten die Geldstrafen des § 45 nicht », then the decision, the deadline and the publication of § 46 Abs. 2 |
+| The fines line of `countries/at.yaml`. It is one of the `document_context` lines, which go into the prompt of every Austrian document | « up to EUR 10,000,000 or up to 2 % of total worldwide turnover for essential entities, and up to EUR 7,000,000 or up to 1.4 % for important ones » | the breaches of Abs. 1, « whichever is higher », the band of Abs. 4, and § 46 Abs. 2 |
+| The art. 34 mapping of the same file | `text_local` « bis zu 7 000 000 EUR oder bis zu 1,4 % », cut before the rule; the summary without it | the whole sentence of Abs. 3 from « ist mit Geldstrafe »; the summary gives the rule and § 46 Abs. 2 |
+| The reference line on management training (`transposition-references.ts`), five languages | « up to EUR 10 million or 2 % for essential and EUR 7 million or 1.4 % for important entities » | the turnover named, and the higher amount in each case |
+
+- **Guards:** `apps/web/test/at-diagnostic-sanctions-follow-45-46.test.ts`
+  runs the diagnostic over every answer it offers: no verdict names an amount
+  without the breaches of Abs. 1 and the rule, and no public administration
+  is told a fine. `packages/regulatory-data/test/at-fines-follow-45-46.test.ts`
+  reads the archived act, then the quotes of this section, the data and the
+  reference line.
+- **Read on the way and already right:** the alert on registration (« Eine
+  nicht fristgerechte Registrierung ist eine eigene Verwaltungsübertretung (§
+  45 Abs. 4 Z 1) ») and the notes of the German fiche's fines, which say « der
+  höhere Betrag ».
+- **Not in this change:** the FAQ « Wie hoch sind die Strafen? » of the German
+  fiche (`apps/web/src/lib/countries/austria.ts`) and the enforcement note of
+  the English page (`apps/web/src/lib/countries-seo.ts`) give the two amounts
+  without the rule. They belong to the pages lane, which takes them in its own
+  change.
+
+## A large non-qualified trust service provider is wesentlich, and the 24 hours are the second-to-last sentence of § 34 Abs. 2 (read 2026-11-19)
+
+<!-- meta: theme=scoping,incident; type=scope-error,wrong-citation; date=2026-11-19; surfaces=ui,data,docs; guard=apps/web/test/diagnostic-trust-service-24-hours.test.ts,apps/web/test/de-at-diagnostic.test.ts -->
+
+**Why.** On 2026-11-19 the national diagnostics that lacked the trust service
+providers' 24 hours were given them, the Austrian one among them. Placing the
+step meant reading § 24 again, with Anlage 1, which this file had never
+quoted.
+
+**Read.**
+
+- The act: BGBl. I Nr. 94/2025, the signed PDF of the table at the top of this
+  file, retrieved again on 2026-11-19 with the same sha256 as on 2026-10-28
+  (`5d40e81ca95d1fca94441f799150c9a3a41a3125314de75b586eb74e9797f35a`). Its 37
+  pages hold no annex.
+- Anlage 1, published apart on the act's ELI page
+  (https://www.ris.bka.gv.at/eli/bgbl/I/2025/94/20251223):
+  https://www.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2025_I_94/Anlagen_0001_EAE421E2_DE4E_4B71_BD36_81BFBE39AF53.pdf,
+  5 pages, sha256
+  `83fe63fa2001798978340cf2e496db01753f87c2b3eccb079fdd691427e36e69`,
+  retrieved 2026-11-19, on file as
+  `docs/research/eur-lex/at-nisg-2026-anlage-1.txt` (`pdftotext -layout`,
+  trailing spaces removed).
+
+| Fact | Where | Verbatim (German) | Status |
+|---|---|---|---|
+| Large entities of a type in Anlage 1 are essential | § 24 Abs. 1 Z 3 | "Einrichtungen der in Anlage 1 dieses Gesetzes genannten Art, die ein großes Unternehmen gemäß § 25 Abs. 2 betreiben" | ✅ |
+| Anlage 1 names trust service providers | Anlage 1, « Sektoren mit hoher Kritikalität », Z 8 Digitale Infrastruktur, column « Art der Einrichtung » | "Vertrauensdiensteanbieter" | ✅ |
+| The size-independent important tier gives way to Abs. 1 | § 24 Abs. 2, its last words | "und diese Einrichtung nicht bereits eine wesentliche Einrichtung gemäß Abs. 1 ist" | ✅ |
+| The 24 hours keep the directive's condition | § 34 Abs. 2, second-to-last sentence | "Abweichend von Z 2 unterrichtet ein Vertrauensdiensteanbieter das CSIRT in Bezug auf erhebliche Cybersicherheitsvorfälle, die sich auf die Erbringung seiner Vertrauensdienste auswirken, unverzüglich, in jedem Fall aber innerhalb von 24 Stunden nach Kenntnisnahme des erheblichen Cybersicherheitsvorfalls." | ✅ |
+| One sentence follows it before Abs. 3 | § 34 Abs. 2, last sentence | "Zusätzlich haben die betroffenen Einrichtungen alle Informationen zu übermitteln, die es dem CSIRT und der Cybersicherheitsbehörde ermöglichen zu ermitteln, ob der Cybersicherheitsvorfall grenzübergreifende Auswirkungen hat." | ✅ |
+
+So a non-qualified trust service provider is wichtig when it runs a small or a
+medium enterprise, and wesentlich when it runs a large one. A qualified one is
+wesentlich at any size (§ 24 Abs. 1 Z 1 lit. a).
+
+**What changed in the product.**
+
+| Surface | Said | Says now |
+|---|---|---|
+| Austrian diagnostic (`apps/web/src/components/diagnostic/de-at-config.ts`), a non-qualified provider | wichtig at any size: the branch ran before the size test | wichtig below large, wesentlich when large (§ 24 Abs. 1 Z 3, Anlage 1 Z 8) |
+| Austrian diagnostic, both kinds of provider | no step on the 24 hours | the step, with the condition (§ 34 Abs. 2 vorletzter Satz) |
+| `packages/regulatory-data/src/country-configs/incident-reporting.ts`, Austria's notification basis in five languages, and a comment | « last sentence of § 34 Abs. 2 » | « second-to-last sentence of § 34 Abs. 2 » |
+| This file, the fact rows on § 34 Abs. 2 and § 24 Abs. 2 Z 3 | « last sentence »; « IMPORTANT regardless of size » without the end of Abs. 2 | corrected in place, pointing here |
+
+Not in this change: the public page `apps/web/src/app/de-at/wer-ist-betroffen`
+lists « Vertrauensdiensteanbieter » among the size-independent important
+entities without the end of Abs. 2. Its owner corrects it once this archive is
+on main. The page `de-at/vorfall-melden` says « vorletzter Satz » through a
+parallel change.
+
+## The scope page and the German fiche follow § 24 Abs. 1 Z 2 and the end of Abs. 2 (fixed 2026-11-19)
+
+<!-- meta: theme=scoping; type=scope-error; date=2026-11-19; surfaces=marketing,data; guard=apps/web/test/de-at-scope-page-important-tier-keeps-its-reserve.test.ts -->
+
+**Why.** The section « A large non-qualified trust service provider is
+wesentlich, and the 24 hours are the second-to-last sentence of § 34 Abs. 2 »
+left the public page `apps/web/src/app/de-at/wer-ist-betroffen` to its owner,
+once Anlage 1 was on file. Reading that page and the German fiche against § 24
+found the same omission in both, and one more in the fiche.
+
+**Read.** § 24 Abs. 1 and 2 in `docs/research/eur-lex/at-nisg-2026.txt`
+(BGBl. I Nr. 94/2025), in full, and Anlage 1, Z 8 « Digitale Infrastruktur »,
+in `docs/research/eur-lex/at-nisg-2026-anlage-1.txt`. Both archives are
+described in the section named above.
+
+| Fact | Where | Verbatim (German) | Status |
+|---|---|---|---|
+| A provider of public communications that runs a medium enterprise is essential | § 24 Abs. 1 Z 2 | "Einrichtungen, die ein mittleres Unternehmen gemäß § 25 Abs. 3 betreiben und Anbieter öffentlicher elektronischer Kommunikationsnetze oder Anbieter öffentlich zugänglicher elektronischer Kommunikationsdienste sind" | ✅ |
+| A large entity of a type in Anlage 1 is essential | § 24 Abs. 1 Z 3 | "Einrichtungen der in Anlage 1 dieses Gesetzes genannten Art, die ein großes Unternehmen gemäß § 25 Abs. 2 betreiben" | ✅ |
+| Anlage 1 names both kinds of provider under digital infrastructure | Anlage 1, Z 8 | "Anbieter öffentlicher elektronischer Kommunikationsnetze oder Anbieter von Kommunikationsdiensten, soweit deren Dienste öffentlich zugänglich sind"; "Vertrauensdiensteanbieter" | ✅ |
+| The three size-independent important kinds give way to Abs. 1 | § 24 Abs. 2 Z 3, to the end of Abs. 2 | "unabhängig von ihrer Größe a. Anbieter von öffentlichen elektronischen Kommunikationsnetzen oder von öffentlich zugänglichen Kommunikationsdiensten, b. Vertrauensdiensteanbieter und c. Einrichtungen, die von der Cybersicherheitsbehörde als wichtige Einrichtung eingestuft wurden (§ 26 Abs. 1), und diese Einrichtung nicht bereits eine wesentliche Einrichtung gemäß Abs. 1 ist" | ✅ |
+
+So a provider of public communications is wesentlich when it runs a medium
+or a large enterprise, and wichtig when it runs a small one. A non-qualified
+trust service provider is wesentlich when large and wichtig otherwise; a
+qualified one is wesentlich at any size (§ 24 Abs. 1 Z 1 lit. a).
+
+**What changed in the product.**
+
+| Surface | Said | Says now |
+|---|---|---|
+| `/de-at/wer-ist-betroffen`, the important card « Unabhängig von der Größe » | « Anbieter öffentlicher Kommunikationsnetze oder -dienste, Vertrauensdiensteanbieter und von der Behörde als wichtig eingestufte Einrichtungen (§ 24 Abs. 2 Z 3). » | « …, sofern sie nicht bereits wesentlich sind (§ 24 Abs. 2 Z 3). Wesentlich sind etwa ein großer Vertrauensdiensteanbieter und ein mittlerer oder großer Telekom-Anbieter (§ 24 Abs. 1 Z 2 und 3, Anlage 1 Z 8). » |
+| German fiche (`apps/web/src/lib/countries/austria.ts`), essential tier | § 24 Abs. 1 Z 1 and Z 3 only | adds « Anbieter öffentlicher elektronischer Kommunikationsnetze oder öffentlich zugänglicher elektronischer Kommunikationsdienste, die ein mittleres Unternehmen betreiben (§ 24 Abs. 1 Z 2) » |
+| The same fiche, important tier | « sowie bestimmte Anbieter unabhängig von der Größe (§ 24 Abs. 2 Z 3) » | « sowie, unabhängig von der Größe und soweit nicht bereits wesentlich, Anbieter öffentlicher elektronischer Kommunikationsnetze oder öffentlich zugänglicher Kommunikationsdienste, Vertrauensdiensteanbieter und von der Behörde als wichtig eingestufte Einrichtungen (§ 24 Abs. 2 Z 3) » |
+
+The page's essential tier already had its card « Mittlere Telekom-Anbieter »
+(§ 24 Abs. 1 Z 2), and its first important card already said « Sofern sie
+nicht bereits wesentlich sind ».
+
+- **Guard:** `apps/web/test/de-at-scope-page-important-tier-keeps-its-reserve.test.ts`
+  reads § 24 and Anlage 1 in the archives, then the page's cards and the
+  fiche's two tiers. Mutations, each file restored by its md5: the reserve
+  removed from the important card, Abs. 1 Z 2 removed from the fiche's
+  essential tier, the fiche's important tier put back to « bestimmte
+  Anbieter », the page's card « Mittlere Telekom-Anbieter » removed; 4 caught.
+  Two rewordings outside the pinned words stay green.

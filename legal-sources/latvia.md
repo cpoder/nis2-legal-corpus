@@ -52,7 +52,7 @@ before the deadline, but the Commission still issued a reasoned opinion on
 | On detecting an incident, act and inform at once | Art. 34(1) | "Konstatējot kiberincidentu, subjekts nekavējoties veic visas kiberincidenta novēršanai nepieciešamās darbības, kā arī nekavējoties par kiberincidentu informē kompetento kiberincidentu novēršanas institūciju" | ✅ |
 | ICT critical infrastructure also informs the state security institution | Art. 34(1), second sentence | "Informācijas un komunikācijas tehnoloģiju kritiskās infrastruktūras īpašnieks vai tiesiskais valdītājs kiberincidenta gadījumā nekavējoties par to informē arī kompetento valsts drošības iestādi." | the sentence does not name the institution; Regulation No. 397, point 121, sends the reports to SAB | ✅ (read 2026-11-11, OP 2024/128A.1; not amended by OP 2026/115.1) |
 | Early warning within 24 hours, from no stated instant | Art. 34(2) | "Nozīmīga kiberincidenta gadījumā subjekts nekavējoties, bet ne vēlāk kā 24 stundu laikā elektroniski iesniedz kompetentajai kiberincidentu novēršanas institūcijai agrīno brīdinājumu par nozīmīgo kiberincidentu." | ✅ |
-| Initial report within 72 hours, 24 for trust services | Art. 34(3) | "ne vēlāk kā 72 stundu laikā (uzticamības pakalpojumu sniedzējs — 24 stundu laikā)" | ✅ |
+| Initial report within 72 hours, 24 for trust services | Art. 34(3) | "ne vēlāk kā 72 stundu laikā (uzticamības pakalpojumu sniedzējs — 24 stundu laikā)"; the whole sentence, read on vestnesis.lv (OP 2024/128A.1) on 2026-11-22: "Nozīmīga kiberincidenta gadījumā subjekts nekavējoties, bet ne vēlāk kā 72 stundu laikā (uzticamības pakalpojumu sniedzējs — 24 stundu laikā) elektroniski iesniedz kompetentajai kiberincidentu novēršanas institūcijai sākotnējo ziņojumu par nozīmīgo kiberincidentu." | ✅ |
 | Final report a month after the initial report; an interim one on request | Art. 34(5) | "Subjekts mēneša laikā pēc šā panta trešajā daļā minētā ziņojuma iesniegšanas iesniedz kompetentajai kiberincidentu novēršanas institūcijai galaziņojumu" ; "Pēc kompetentās kiberincidentu novēršanas institūcijas pieprasījuma subjekts iesniedz tai arī starpposma ziņojumu" | ✅ |
 | Unresolved by then: a progress report, the final one after resolution | Art. 34(6) | "subjekts iesniedz kompetentajai kiberincidentu novēršanas institūcijai progresa ziņojumu par nozīmīgā kiberincidenta risināšanu, savukārt šā panta piektajā daļā minēto galaziņojumu iesniedz pēc nozīmīgā kiberincidenta atrisināšanas" | ✅ |
 | Content and procedure left to the Cabinet | Art. 34(7) | "Ministru kabinets nosaka šā panta otrajā daļā minētā brīdinājuma, kā arī šā panta trešajā, piektajā un sestajā daļā minēto ziņojumu saturu un iesniegšanas kārtību." | ✅ found later on 2026-10-30: Cabinet Regulation No. 397 (section on the regulation under Art. 34(7), below), which fixes no instant |
@@ -368,7 +368,7 @@ Recorded as facts. Marketing never cites fines.
 | A self-assessment report by 1 October | Reg. 397, points 141 and 142 | "subjekts, kura īpašumā un valdījumā nav nevienas A klases informācijas sistēmas, ja vien Nacionālais kiberdrošības centrs nav noteicis citādāk" ; "līdz attiecīgā kalendāra gada 1. oktobrim pašvērtējuma ziņojuma veidlapu (16. pielikums) iesniedz" | every year for ICT critical infrastructure or an entity with an A-class system, every three years otherwise; the first by 1 October 2025 (transitional point 12) | ✅ |
 | Audit on suspicion or finding of a breach | Art. 44(1) | "ja ir aizdomas par kiberdrošības pārkāpumiem vai tie ir konstatēti" | by NKDC or SAB, or an external audit at the entity's cost (44(4)) | ✅ |
 | A warning, or an order | Art. 45(1), points 1 and 2 | "ir tiesīgi izteikt subjektam brīdinājumu vai uzdot subjektam:" ; "1) veikt noteiktas darbības neatbilstības novēršanai, nosakot samērīgu termiņu neatbilstības novēršanai un kārtību ziņošanai par neatbilstības novēršanas gaitu;" ; "2) nekavējoties pārtraukt un turpmāk nepieļaut rīcību, kas pārkāpj šajā likumā noteiktās prasības;" | NKDC or SAB, by the supervision split of Art. 41, may warn the entity or order it to remedy within a time limit, or to stop; points 3 and 4 are orders to inform the recipients of its services or to publish | ✅ (read 2026-11-12) |
-| Suspension, where the entity does not do what was ordered | Art. 45(5), points 1 and 2 | "Ja subjekts nepilda saskaņā ar šā panta pirmo daļu uzliktos tiesiskos pienākumus" ; "1) uzdot subjektam apturēt tā informācijas sistēmas, resursa vai elektroniskā pakalpojuma darbību līdz konstatētās neatbilstības novēršanai;" ; "2) uzdot subjektam apturēt informācijas un komunikācijas tehnoloģiju produkta tirdzniecību vai pakalpojuma sniegšanu līdz konstatētās neatbilstības novēršanai;" | an order to suspend an information system, a resource or an electronic service, or the sale of an ICT product or the provision of a service, until the non-compliance is remedied; point 3 is the temporary ban (governance section, with Art. 45(8) and (11)) | ✅ (read 2026-11-12) |
+| Suspension, where the entity does not do what was ordered | Art. 45(5), points 1 and 2 | "Ja subjekts nepilda saskaņā ar šā panta pirmo daļu uzliktos tiesiskos pienākumus, Nacionālais kiberdrošības centrs un Satversmes aizsardzības birojs atbilstoši šā likuma 41. pantā noteiktajam subjektu uzraudzības dalījumam ir tiesīgi:" ; "1) uzdot subjektam apturēt tā informācijas sistēmas, resursa vai elektroniskā pakalpojuma darbību līdz konstatētās neatbilstības novēršanai;" ; "2) uzdot subjektam apturēt informācijas un komunikācijas tehnoloģiju produkta tirdzniecību vai pakalpojuma sniegšanu līdz konstatētās neatbilstības novēršanai;" | an order to suspend an information system, a resource or an electronic service, or the sale of an ICT product or the provision of a service, until the non-compliance is remedied; point 3 is the temporary ban (governance section, with Art. 45(8) and (11)) | ✅ (read 2026-11-12) |
 | Fines for an essential entity | Art. 46(1) | "piemērot būtisko pakalpojumu sniedzējam soda naudu līdz 10 miljoniem euro" ; "līdz diviem procentiem no būtisko pakalpojumu sniedzēja pēdējā finanšu gada kopējā neto apgrozījuma" | the percentage applies where that turnover exceeds EUR 500 million | ✅ |
 | Fines for an important entity | Art. 46(2) | "piemērot svarīgo pakalpojumu sniedzējam soda naudu līdz septiņiem miljoniem euro" ; "līdz 1,4 procentiem no svarīgo pakalpojumu sniedzēja pēdējā finanšu gada kopējā neto apgrozījuma" | idem | ✅ |
 | Only for a material non-compliance, of three kinds | Art. 46(5) | "1) subjekts neveic piemērotus un samērīgus tehniskos un organizatoriskos pasākumus kiberapdraudējuma vai kiberincidenta ietekmes mazināšanai;" ; "3) subjekts šajā likumā noteiktajā termiņā nepaziņo kompetentajai kiberincidentu novēršanas institūcijai par nozīmīgu kiberincidentu vai apzināti sniedz tai nepatiesu informāciju." | (and repeatedly refusing NKDC's or SAB's lawful requests for information, point 2) | ✅ |
@@ -694,3 +694,60 @@ this record and from nothing else.
   the plan kept.
 - **Due again** on 1 December 2026, when the transitional auditor
   requirements lapse and the Cabinet's regulation under Art. 44(2) is due.
+
+## Art. 26 read in full: it empowers the Cabinet, and stays in the Article 21 citation as the act's link to Regulation No. 397 (read 2026-11-19)
+
+<!-- meta: theme=framework; type=reference; date=2026-11-19; surfaces=data,ui,doc-gen,prompt; guard=packages/regulatory-data/test/nis2-mappings-loader.test.ts,apps/ai-service/test/document-prompt-latvia-context.test.ts -->
+
+- **Why read:** a sweep of every country's Article 20, 21 and 23 citations,
+  for articles that bind no entity (the Belgian, French, German, Italian,
+  Dutch and Romanian ones were taken out the same day).
+- **Read on 2026-11-19, in full:** art. 26 in the act as published
+  (https://www.vestnesis.lv/op/2024/128A.1, HTML sha256
+  `dc4a3112b4b0b78892ac29c4374704b234ce252f3df303b8aeba65b9a2bead73`), kept as
+  `docs/research/eur-lex/lv-nkdl-2024-art-26.txt`. The amending act
+  (https://www.vestnesis.lv/op/2026/115.1, HTML sha256
+  `102ff6a0f52221e958b995ef855f9c65f3b40d9d9f8bf527c4f1846109979330`) adds
+  art. 26¹ and does not amend art. 26; the technical correction OP 2024/144.1
+  touches art. 3(3) only (above).
+
+| Fact | Where | Verbatim | Status |
+|---|---|---|---|
+| The Cabinet sets the requirements, the procedure, the measures and how the information is given | Art. 26 | « Ministru kabinets nosaka minimālās kiberdrošības prasības subjektiem, kārtību, kādā subjekti nodrošina savu tīklu un informācijas sistēmu atbilstību minimālajām kiberdrošības prasībām, prasības un veicamos pasākumus [...] » | verified |
+
+**Kept in the citation.** Art. 26 binds no entity by itself, but the power has
+been used: Cabinet Regulation No. 397 carries the requirements the Article 21
+controls check, and it is out of the citation as a separate instrument. The
+citation « Nacionālās kiberdrošības likums (NKDL) art. 26, 26¹, 27, 28 » keeps
+art. 26 as the act's link to it, as the Italian citation keeps art. 31 for the
+ACN's determinations. An article that binds the authority, opens a voluntary
+route or only defines a term goes out; an unused power goes out (the Belgian
+art. 33). The Bulgarian чл. 3 ал. 3, a power used for the ordinance on the
+measures, has been out of the Bulgarian citation since an earlier change; that
+is not reconciled here.
+
+## Regulation No. 397's points 86 to 92 are its general outsourcing rules (read 2026-11-19)
+
+<!-- meta: theme=supply-chain; type=reference; date=2026-11-19; surfaces=marketing,docs -->
+
+The English page's scenario of a Latvian MSP outside the act's size test
+(`apps/web/src/lib/countries-seo.ts`, `inScopeScenarios`) says that its
+customers in scope "still apply Regulation No. 397's outsourcing rules to it
+(points 86 to 92)". On 2026-11-11 the Latvian page stated the four points this
+record quoted, 86, 87, 89 and 92, and the ledger kept the range open.
+Regulation No. 397 (OP 2025/123.1) was read again on vestnesis.lv on
+2026-11-19: the range is one sub-chapter, and the English page is exact.
+
+| Fact | Where | Verbatim (official) | English gloss | Status |
+|---|---|---|---|---|
+| The outsourcing chapter opens on its general rules | Reg. 397, the headings before point 86 | "4. Ārpakalpojumu prasības" ; "4.1. Vispārīgās ārpakalpojumu prasības" | chapter 4, outsourcing requirements; 4.1, general outsourcing requirements | ✅ (read 2026-11-19) |
+| The rules for ICT critical infrastructure start at point 93 | Reg. 397, the heading before point 93 | "4.2. Īpašās ārpakalpojumu prasības IKT kritiskajai infrastruktūrai" | special outsourcing requirements for ICT critical infrastructure | ✅ (read 2026-11-19) |
+| A contract for a new system or a change to one | Reg. 397, point 88 | "Slēdzot ārpakalpojuma līgumu par jaunas informācijas sistēmas izstrādi vai esošās informācijas sistēmas izmaiņām, subjekts:" ; "testa vidē tiek izmantoti tikai sintētiski dati" ; "ārpakalpojuma līguma izpilde netiek veikta attiecīgās informācijas sistēmas produkcijas vidē" | the entity sets the period of maintenance and support, and for systems of confidentiality classes A and B provides that only synthetic data are used in the test environment and that the contract is not performed in the production environment | ✅ (read 2026-11-19) |
+| Subcontractors | Reg. 397, point 90 | "Ārpakalpojuma sniedzējs nodrošina, ka apakšuzņēmējs atbilst visām prasībām, kas noteiktas ārpakalpojuma sniedzējam, un ka ievēro tās." ; "Subjekts un ārpakalpojuma sniedzējs ir atbildīgs par apakšuzņēmējiem deleģēto pakalpojumu uzraudzību" | the provider ensures that its subcontractor meets the provider's requirements; the entity and the provider supervise what is delegated | ✅ (read 2026-11-19) |
+| The people involved | Reg. 397, point 91 | "ne vēlāk kā līdz līguma noslēgšanai" ; "iesniedz subjektam ārpakalpojuma izpildē iesaistīto fizisko personu sarakstu" | for a contract to develop, change or maintain a system, or to service ICT resources, the provider gives the entity the list of the natural persons involved, by the contract at the latest | ✅ (read 2026-11-19) |
+
+So points 86 to 92 are sub-chapter 4.1, what every entity applies when it
+buys an outsourced service, and points 93 onwards add what ICT critical
+infrastructure applies. The Latvian page keeps its four points, the ones it
+states. The ledger's Latvian row closes the range and the six statements read
+on 2026-11-12 (above).

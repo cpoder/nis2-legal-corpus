@@ -197,7 +197,7 @@ official PDF `stb-2026-189` from the Staatsblad.
 | Fact | Where | Verbatim | Status |
 |---|---|---|---|
 | ⚠️ **The significant-incident criteria ARE NOT in the decree** | art. 23 Cbb | « kunnen de criteria worden vastgesteld **bij regeling van Onze Minister die het aangaat** [...] waarbij onderscheid kan worden gemaakt tussen sectoren, subsectoren, soorten entiteiten en entiteiten »; possibility of setting them **by individual decision** for a given entity | ✅ |
-| Exception: digital infrastructure | art. 23 lid 2 Cbb | reference to the implementing acts adopted under art. 23(11) of the directive → Implementing Regulation (EU) 2024/2690 | ✅ |
+| The entities of the EU implementing acts on significant incidents: the minister may ADD criteria to the EU ones, by regulation, or by decision for a specific entity (corrected 2026-11-20, see below) | art. 23 lid 2 Cbb | « Ten aanzien van de entiteiten waarvoor in uitvoeringshandelingen op grond van artikel 23, elfde lid, van de NIS2-richtlijn nader is gespecificeerd in welke gevallen een incident bij die entiteiten als significant wordt beschouwd, kunnen bij regeling van Onze Minister die het aangaat, na overleg met Onze Minister, naast de hiervoor bedoelde specificaties in uitvoeringshandelingen, aanvullende criteria worden vastgesteld [...]. In plaats van de vaststelling van die aanvullende criteria bij regeling kan Onze Minister die het aangaat, na overleg met Onze Minister, die aanvullende criteria ten aanzien van specifieke entiteiten vaststellen bij besluit. » | ✅ |
 | Early warning: 4 NL fields on top of the legal base | art. 24 Cbb | a. « het **vermoedelijke tijdstip van de aanvang** » · b. nature + perceptible consequences (if possible) · c. « een **prognose van de hersteltijd** » (if possible) · d. measures taken or planned (if possible) | ✅ |
 | Filing via a single ministerial reporting point | art. 25 Cbb | « wordt gedaan bij een hiervoor door Onze Minister ingericht **meldpunt** » | ✅ |
 | Register: self-classification + KvK number | art. 27 Cbb | a. « de vermelding of zij de registratie doet als **essentiële entiteit, belangrijke entiteit of entiteit die domeinnaamregistratiediensten verleent** » · b. « het nummer, bedoeld in **artikel 9, onderdeel a, van de Handelsregisterwet 2007** », or foreign equivalent | ✅ |
@@ -206,6 +206,21 @@ official PDF `stb-2026-189` from the Staatsblad.
 | Financial entities: double reporting DORA + CSIRT | art. 30 Cbb | the notification under art. 19 of the DORA Regulation is made « **tevens** bij het [...] aangewezen CSIRT voor de sectoren bankwezen en infrastructuur voor de financiële markt » | ✅ |
 | The Drinkwaterbesluit is amended | art. 33 Cbb | art. 15 becomes « Toezicht door de eigenaar en **risicobeoordeling en risicobeheer** van het watervoorzieningssysteem » | ✅ |
 | Repeal of the NIS1 decree | art. 34 Cbb | « Het **Besluit beveiliging netwerk- en informatiesystemen wordt ingetrokken**. » | ✅ |
+
+**Corrected 2026-11-20.** Art. 23 lid 2 re-read in the official XML
+(https://zoek.officielebekendmakingen.nl/stb-2026-189.xml, sha256
+`fca2f201922bafccdb9b2baefdbd904ca5b75244e3f6f0e719335cc73a2d941c`). The row
+above said « Exception: digital infrastructure », with a paraphrase. Wrong twice.
+The lid names no sector: it covers the entities for which the implementing acts
+of art. 23(11) of the directive specify when an incident is significant, which
+Implementing Regulation (EU) 2024/2690 does for the eleven categories that art. 4
+Cbb lists (DNS, TLD registries, cloud, data centres, content delivery networks,
+managed services, managed security services, online marketplaces, search
+engines, social networks, trust services). That leaves out the internet exchange
+points and the electronic-communications providers of the digital-infrastructure
+sector, and takes in the managed (security) service providers and the digital
+providers of bijlage 2. And the lid is no exception: the EU criteria apply to
+those entities, and the minister may add criteria to them.
 
 ### The two open questions REMAIN open after reading the decree
 
@@ -221,6 +236,17 @@ being published, except for digital infrastructure.
 **Product consequence**: do not encode an NL incident threshold or NL authority routing
 until the ministerial orders have been published. Both entries remain `needs-check`, and
 that is the reason this section carries that type despite the verified facts next to them.
+
+**Corrected 2026-11-20.** The threshold paragraph above was already false for the
+sectors of the Cyberbeveiligingsregeling IenW when it was written: that
+regulation, which sets the significance criteria of its sectors in arts. 15 to
+28, was published on 2026-07-13 (Stcrt. 2026, 24093). By 2026-08-15 two more had
+been published: the Cyberbeveiligingsregeling sector overheid (art. 6) and the
+Cyberbeveiligingsregeling voor de zorg (art. 2.2). All three are in force from
+that day, so in those sectors the obligation to notify did not start without its
+threshold. The exception was not "digital infrastructure" either (correction
+above). Verbatim in the section « 2026-11-20: the significance criteria of three
+ministerial regulations, read ». The product still states no Dutch figure.
 
 ---
 
@@ -740,6 +766,30 @@ names its registration body separately.
   body. For registration, art. 27 lid 2 Cbb asks a body listed in the Register
   van Overheidsorganisaties for that register's code instead.
 
+## Defect: the Dutch Article 23 citation printed two articles of the decree under the act's name, and art. 27 twice (fixed 2026-11-19)
+
+<!-- meta: theme=incident; type=wrong-citation; date=2026-11-19; surfaces=data,ui,doc-gen,prompt; guard=packages/regulatory-data/test/art23-citations-name-the-entity-duty.test.ts -->
+
+- **Why:** the one-line citation of the Article 23 controls read
+  « Cyberbeveiligingswet (Stb. 2026, 187) art. 25-27, 27, 28, 29, 24, 25 », in
+  the assessment report, its export, the compliance view and the control lines
+  of the generation prompt. The last two numbers are art. 24 and 25 of the
+  Cyberbeveiligingsbesluit (Stb. 2026, 189), recorded in « Reading of chapters
+  6 to 10 of the Cbb » and in the section of 2026-10-29: the four Dutch fields
+  of the early warning, and the single reporting point. Under the act's name
+  they read as the act's art. 24, which the Article 20 mapping cites for the
+  management bodies, and as its art. 25 a second time. Art. 27 came twice: in
+  the range, and as the entry for trust service providers.
+- **What changed** (`countries/nl.yaml`): the two decree entries carry
+  `cite: false`, as the decree's articles of the Article 21 mapping already
+  did; so does the trust-service entry of art. 27, already in the range. The
+  citation reads « Cyberbeveiligingswet (Stb. 2026, 187) art. 25-27, 28, 29 ».
+  Every entry stays in the mapping.
+- **Guard:** for every country, no Article 20, 21 or 23 citation prints an
+  article twice, a range included, and none prints an entry that names the
+  Dutch decree.
+
+
 ## The Foundations course in Dutch (delivered 2026-10-29)
 
 <!-- meta: theme=statute,scoping,registration,incident,governance,sanctions,supply-chain; type=delivery; date=2026-10-29; surfaces=ui; guard=apps/web/test/nl-training-course.test.ts,apps/core-api/test/training-nl-course.test.ts -->
@@ -768,9 +818,13 @@ asserts each key fact twice, on the slide and as its verbatim line here.
 What the course leaves out, and why:
 
 - **The thresholds themselves.** The course says where they are (a ministerial
-  regulation per sector, the EU implementing regulation for digital
-  infrastructure) and quotes none: this file does not read the thresholds of
-  the sector regulations, and on 2026-07-29 most sectors had none yet.
+  regulation per sector, three of which it names, and the EU implementing
+  regulation for the eleven digital categories of art. 4 Cbb) and quotes no
+  figure: each figure belongs to the regulation of its sector, read on
+  2026-11-20 (section « the significance criteria of three ministerial
+  regulations, read »), and the product states none. Until 2026-11-20 this
+  line said that this file did not read those regulations and that most
+  sectors had no threshold on 2026-07-29.
 - **A deadline for the first registration.** The act sets none
   ("Registration"); the course gives 2026-08-15 as the NCSC's reading, in the
   NCSC's name.
@@ -824,3 +878,143 @@ longer names one authority.
 Stored documents keep what they said. A Dutch organisation that regenerates gets
 the corrected text.
 
+
+## 2026-11-17: the scope pages read against art. 8, art. 12 and the annexes
+
+<!-- meta: theme=scoping; type=scope-error,status-error,wrong-citation,surface-inconsistency; date=2026-11-17; surfaces=ui,marketing; guard=apps/web/test/nl-nl-scope-follows-the-act.test.ts -->
+
+`/nl-nl/wie-valt-eronder` was written on 2026-07-29 and was not opened again
+when the act was read in full on 2026-10-29. The diagnostic written that day
+has every category below; the page did not. Read on 2026-11-17 against the
+official XML of Stb. 2026, 187 (`zoek.officielebekendmakingen.nl/stb-2026-187.xml`,
+arts. 8 and 12 and both annexes):
+
+| The page said | The act | Now |
+|---|---|---|
+| « die bijlagen hebben wij niet in de brontekst kunnen lezen », and listed no sector | bijlage 1 and bijlage 2, column « Sector »: the rows "The sectors of bijlage 1" and "2" of the section of 2026-10-29, verified again the same day (11 and 7 sectors) | the page lists both, in the act's words; the entity types under each stay in the annexes |
+| art. 8 as four cards: a to c, d and e, f, g | art. 8 lid 1 also has h, "provincies, gemeenten en waterschappen, alsmede openbare lichamen, gemeenschappelijke organen en bedrijfsvoeringsorganisaties [...] van de Wet gemeenschappelijke regelingen", and i, "kritieke entiteiten als bedoeld in artikel 6, eerste lid, van de Wet weerbaarheid kritieke entiteiten" | two cards added, h and i |
+| art. 12: a to d, « Let op de laatste twee » | art. 12 lid 1 e: "verleners van vertrouwensdiensten, genoemd in bijlage 1 van deze wet, die in aanmerking komen als kleine of micro-onderneming [...], niet zijnde een essentiële entiteit" | e added, « Let op de laatste drie » |
+| « Belangrijke entiteiten zijn de categorieën van art. 12, waaronder [...] entiteiten uit bijlage 2. » | art. 12 lid 1 b: bijlage 2 entities "die in aanmerking komen als middelgrote onderneming [...] of de [...] drempels voor middelgrote ondernemingen overschrijden" | the size is in the sentence |
+| the medium-enterprise threshold « van art. 2, eerste lid, van diezelfde bijlage », that is bijlage 1 of the act | art. 8 lid 1 f: "de in artikel 2, eerste lid, van de bijlage bij Aanbeveling 2003/361/EG bedoelde drempel" | cited to the Recommendation |
+| « Drie categorieën zijn essentiële entiteit van rechtswege zonder enige omvangtoets » (a to c), and small providers important under « c en d » | no size test for g, h and i either; small providers important under c, d and e | the answer names the public bodies, the critical entities and the trust service providers |
+
+`/nl-nl/veelgestelde-vragen` gave the same short list in its answer to « Wij zijn
+klein. Vallen wij erbuiten? », and now gives the whole one.
+
+The guard reads the claim, not one sentence: every Dutch surface of the Cbw
+(the `nl-nl` and `nl` pages, their shell, the diagnostic, the fiche) is swept
+for an annex given a class without the size, a short list of the small
+providers made important, a short list of what has no size test, and the
+threshold cited to anything but the Recommendation. Mutation run: 10 planted
+errors caught, among them the base version of each page, and 2 controls pass
+(an annex named twice with the size on the second mention; a minister's
+designation, which has no size test).
+
+The national reference `transposition-references.ts` carries the same two
+short lists in six languages (« twee vallen »: art. 8 a to c, art. 12 c and d);
+it is another lane's file and was flagged to it the same day.
+
+## The fines line of the document context: the important entity's rule, and what the bands fine (corrected 2026-11-18)
+
+<!-- meta: theme=sanctions; type=law-misread; date=2026-11-18; surfaces=data,prompt; guard=packages/regulatory-data/test/fines-gr-si-nl-hu-follow-the-texts.test.ts -->
+
+The line on fines of `countries/nl.yaml`, which goes into the prompt of every
+Dutch document, gave the essential entity's band "whichever is higher" and the
+important entity's as "EUR 7 000 000 or 1.4 %", without it. It said
+"EUR 1 000 000 for another breach" without saying which breaches the first
+bands fine, and "for the training duty" of the board member's fine, which is
+wider. "Fines" (2026-10-29) quotes art. 80 lid 3 and the end of art. 87 lid 3.
+
+Text read in full: the official XML of Stb. 2026, 187,
+https://zoek.officielebekendmakingen.nl/stb-2026-187.xml (sha256
+`424619949014a2935cc55f7334c2562ef886bbf5a15961af64a70d476824a344`, retrieved
+2026-11-18), archived as plain text in
+`docs/research/eur-lex/nl-cbw-stb-2026-187.txt`: the text of the XML's
+elements from the act's body on, each block element (artikel, kop, lid, al,
+li and the like) on its own line, runs of spaces collapsed.
+
+| Fact | Where | Verbatim | Status |
+|---|---|---|---|
+| The first band fines a breach of arts. 21, 21a and 25 to 30, and of the EU acts it names where they are directly applicable | art. 80 lid 3, onder a; art. 87 lid 3, onder a | « in geval van overtreding van het bepaalde bij of krachtens de artikelen 21, 21a en 25 tot en met 30 en het bepaalde in de op grond van de artikelen 21, vijfde lid, en 23, elfde lid, van de NIS2-richtlijn vastgestelde uitvoeringshandelingen en de op grond van artikel 24, tweede lid, van de NIS2-richtlijn vastgestelde gedelegeerde handelingen, voor zover in die uitvoeringshandelingen of gedelegeerde handelingen is bepaald dat deze verbindend zijn en rechtstreeks toepasselijk zijn in elke lidstaat van de Europese Unie: » | verified |
+| Important entity: EUR 7 000 000 or 1.4 %, the latter if it is higher | art. 87 lid 3, onder a | « € 7.000.000,– of 1,4% van de totale wereldwijde jaaromzet in het voorgaande boekjaar van de onderneming waartoe de belangrijke entiteit behoort, indien het laatstbedoelde bedrag hoger is; » | verified |
+| What those articles are | arts. 21, 21a, 25 to 30, headings | « (zorgplicht) », « (weren producten en diensten van leveranciers) », « (meldplicht significante incidenten) », « (vroegtijdige waarschuwing) », « (melding, update en initiële beoordeling) », « (tussentijds verslag) », « (voortgangsverslag en eindverslag) », « (informeren van ontvangers van diensten) » | verified |
+| The board member's fine: art. 24 lid 2 to 6, and the duty to cooperate with the supervisor | art. 93 lid 1 | « a. overtreding van het bepaalde bij of krachtens artikel 24, tweede tot en met zesde lid; b. overtreding van artikel 5:20, eerste lid, van de Algemene wet bestuursrecht. » | verified |
+| Art. 24 lid 2 to 6: knowledge and skills, kept current, a training certificate | art. 24 lid 2, 4, 5 | « Ieder lid van het bestuur van een essentiële entiteit of belangrijke entiteit beschikt over kennis en vaardigheden om: »; « houdt de kennis en vaardigheden, bedoeld in het tweede lid, aantoonbaar actueel »; « een certificaat, waaruit de deelname blijkt aan een training » | verified |
+
+| Surface | Said | Now |
+|---|---|---|
+| `countries/nl.yaml`, `document_context`, the line on fines | "EUR 7 000 000 or 1.4 % for an important entity (art. 87 lid 3)"; "EUR 1 000 000 for another breach"; "EUR 25 000 on a member of the bestuur for the training duty (art. 93)" | the breaches of the first band; "whichever is higher" for both classes, with "onder a" and "onder b"; the board member's fine for art. 24 lid 2 to 6 or for not cooperating with the supervisor |
+
+## 2026-11-20: the significance criteria of three ministerial regulations, read
+
+<!-- meta: theme=incident; type=reference,status-error,scope-error; date=2026-11-20; surfaces=data,docs; guard=packages/regulatory-data/test/nl-incident-threshold-notes.test.ts -->
+
+The note of `countries/nl.yaml` on art. 23 said, in capitals, that the threshold
+of the significant incident « n'existe pas encore pour la plupart des secteurs »,
+and that only digital infrastructure had a published measure. The section of
+2026-07-29 above said the same. Both were wrong. Three ministerial regulations
+set the criteria, the first of them published before that section was written.
+And the entities of art. 23 lid 2 are the eleven digital categories of art. 4
+Cbb, not the digital-infrastructure sector. Found on 2026-11-20 by the review of
+the Dutch public pages.
+
+### Sources read (retrieved 2026-11-20, official XML)
+
+| Text | Official publication | sha256 of the XML | Read |
+|---|---|---|---|
+| Cyberbeveiligingsregeling IenW | Stcrt. 2026, 24093, regeling of 3 July 2026, published 2026-07-13 | `38c46701fbd70ecd6a7a65985510485c7fb9c605cd3485c5b008e55fc5d556ba` | arts. 2, 14, 15, 20, 28, 29 and 30, and the titles of arts. 1 to 30 |
+| Cyberbeveiligingsregeling sector overheid | Stcrt. 2026, 27679, regeling of 3 July 2026, published 2026-08-05 | `906712c166a2896d0b4e8af306c287315a4f9eae5ac9b0dc4f9b0fa90ec75432` | arts. 2, 6, 7 and 8 |
+| Cyberbeveiligingsregeling voor de zorg | Stcrt. 2026, 28763, regeling of 12 August 2026, published 2026-08-14 | `95fed0cbb1eae5db2c461f114bf755bf079263fa2f78cabb4bd37c1288faa782` | arts. 1.2, 2.2, 4.1 and 4.2 |
+| Its amendment | Stcrt. 2026, 35238, regeling of 22 September 2026, published 2026-10-05 | `3e78e90ac1c7602d28b2612096b49aa649b88fd1a3389af4223461223c97f3d0` | the operative part in full: a definition and chapter 1A (the CSIRT); art. 2.2 is untouched |
+| Besluit ontheffing zorgplicht en meldplicht Cbw sector overheid | Stcrt. 2026, 29204, besluit of 27 October 2026, published 2026-11-02 | `b7701072ed886c52768bf2fa3b3a775b8aef68598737d6efbd1968a33faf1e21` | in full |
+
+Each text is at `https://zoek.officielebekendmakingen.nl/<id>.xml`, the
+publication dates are the repository's `dcterms:available`.
+
+Other ministries: the repository's SRU interface (`repository.overheid.nl/sru`),
+Staatscourant and Staatsblad, titles since 2026-06-01 containing
+« Cyberbeveiligingsregeling », « Cyberbeveiligingswet » or
+« Cyberbeveiligingsbesluit »: no other text sets significance criteria (the
+rest designate supervisors, mandate officials, or carry the Council of State's
+advice). A title search proves nothing about a text titled otherwise, so the
+product says neither that the other sectors have criteria nor that they lack
+them.
+
+### Verified facts (verbatim)
+
+| Fact | Where | Verbatim | Status |
+|---|---|---|---|
+| The power to set the criteria | art. 23 lid 1 Cbb | « Bij regeling van Onze Minister die het aangaat, na overleg met Onze Minister, kunnen de criteria worden vastgesteld op basis waarvan wordt bepaald of sprake is van een significant incident als bedoeld in artikel 25, tweede lid, van de wet, waarbij onderscheid kan worden gemaakt tussen sectoren, subsectoren, soorten entiteiten en entiteiten. » | verified |
+| IenW: the sectors it covers | art. 2 lid 1 and 3 Cyberbeveiligingsregeling IenW | lid 1: « Deze regeling is van toepassing op alle essentiële entiteiten en belangrijke entiteiten in de volgende sectoren dan wel subsectoren: » vervoer (lucht, spoor, water, weg), drinkwater, afvalwater, afvalstoffenbeheer, vervaardiging, productie en distributie van chemische stoffen, overheid (waterschappen); lid 3 adds the sector onderzoek, « voor zover de soort entiteit, genoemd in bijlage 2 bij de wet, betrekking heeft op de sectoren vervoer, drinkwater, afvalwater, afvalstoffenbeheer, onderzoek, nucleair, keren en beheren, chemie en meteorologie » | verified |
+| IenW: one article per sector or subsector | arts. 15 to 28, headings | from « (Significante incidenten sector vervoer, subsector vervoer door de lucht) » (art. 15) to « (Significante incidenten sector overheid, subsector waterschappen) » (art. 28), with drinkwater (art. 20), afvalwater (art. 21), afvalstoffenbeheer (art. 22), nucleair (art. 23), keren en beheren (art. 24), chemische stoffen (art. 25), meteorologie (art. 26) and onderzoek (art. 27) | verified |
+| IenW: planned maintenance is not a significant incident | art. 14 | « Geplande dienstonderbrekingen en geplande gevolgen van geplande onderhoudswerkzaamheden die door of namens de belangrijke entiteit of essentiële entiteit worden uitgevoerd, worden niet als significante incidenten beschouwd. » | verified |
+| IenW: one criterion, as an example of their form | art. 20, onder a | « voor drinkwaterbedrijven als bedoeld in artikel 1, eerste lid, van de Drinkwaterwet, als aan 10.000 aansluitingen of meer voor een periode van zes uur of langer geen drinkwater geleverd kan worden » | verified |
+| IenW: in force with the act | art. 29 | « Deze regeling treedt in werking op het tijdstip waarop de Cyberbeveiligingswet in werking treedt. » | verified |
+| Overheid: whom it covers | art. 2 | « Deze regeling is van toepassing op essentiële entiteiten in de sector overheid, bedoeld in bijlage 1 bij de wet, met uitzondering van de waterschappen. » | verified |
+| Overheid: the thresholds, central and decentral | art. 6 lid 1 and 2 | « Een incident in de subsector centrale overheden is een significant incident als het leidt of kan leiden tot: a. uitval van de dienstverlening van de essentiële entiteit van ten minste vier uur; [...] » ; « Een incident in de subsector decentrale overheden is een significant incident als het leidt of kan leiden tot: a. uitval van de dienstverlening van de essentiële entiteit voor ten minste vier uur; b. financiële gevolgen die niet kunnen worden opgevangen in de begroting; of c. de ernstige verwonding of de dood van ten minste één natuurlijke persoon. » | verified |
+| Overheid: in force with the act | art. 7 | « [...] en die wet in werking treedt, treedt deze regeling op hetzelfde tijdstip in werking. » | verified |
+| Zorg: whom it covers | art. 1.2 | « Deze regeling is van toepassing op de sector Gezondheidszorg en de subsector Vervaardiging van medische hulpmiddelen en medische hulpmiddelen voor in-vitrodiagnostiek, bedoeld in bijlage 1 en bijlage 2 van de wet. » | verified |
+| Zorg: the criteria | art. 2.2 lid 1 | « Van een significant incident in de zin van artikel 25, tweede lid, onderdeel a van de wet, is sprake indien als gevolg van het incident: a. een kritisch bedrijfsproces langer dan vier uur gedeeltelijk of geheel stil ligt; [...] » | verified |
+| Zorg: in force the day after its publication of 2026-08-14 | art. 4.1 | « Deze regeling treedt in werking met ingang van de dag na de datum van uitgifte van de Staatscourant waarin zij wordt geplaatst. » | verified |
+| Four investigation services are exempted from the duty of care and the duty to report, back to 2026-08-15 | Stcrt. 2026, 29204, arts. 1 and 2 | « Van de verplichtingen in de artikelen 21, en 25 tot en met 30, van de Cyberbeveiligingswet, zijn ontheven: a. Het Ministerie van Financiën, voor zover het gaat om de activiteiten van de directie Fiscale Inlichtingen- en Opsporingsdienst; [...] » (b: the IOD of the ILT, c: the IOD of the NVWA, d: the directie Opsporing of the Nederlandse Arbeidsinspectie) ; « [...] en werkt terug tot en met 15 augustus 2026. » | verified |
+
+The exemption covers those four services of four ministries, and nothing else
+they do: « de verplichtingen blijven onverkort gelden voor de andere
+activiteiten die deze ministeries uitvoeren » (explanatory note). Recorded here
+because it lifts the duty to report.
+
+### Surfaces
+
+| Surface | Said | Now |
+|---|---|---|
+| `countries/nl.yaml`, art. 23 entry, `notes` (the loader carries it; no screen and no prompt reads it) | « LE SEUIL DE L'INCIDENT IMPORTANT N'EXISTE PAS ENCORE pour la plupart des secteurs » ; « Seules les entités couvertes [...] infrastructure numérique [...] disposent d'une mesure publiée » ; « L'obligation de notifier entre donc en vigueur avant le seuil » | the three regulations with their articles, the eleven categories, and the limit of the search |
+| This file, section of 2026-07-29 | « does not yet exist in Dutch law for most sectors », « except for digital infrastructure » | kept, followed by a dated correction |
+| This file, the Foundations course section | « this file does not read the thresholds of the sector regulations » | points here |
+| Foundations course NL, module 04, slide 6 | where the thresholds are, no regulation named | names the three regulations, quotes no figure |
+
+
+
+
+The Dutch public pages said the same (« De drempel bestaat nog niet », « Dat is
+nog niet vastgesteld »). They are corrected by the public-pages change of the
+same day.

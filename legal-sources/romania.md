@@ -215,7 +215,10 @@ What the product does with it (2026-10-30): the transposition reference and
 and the document context tells a generated document not to classify an
 enterprise that falls in the gap. The scoping engine (`scoping.ts`) has no
 Romanian layer: it still applies the Recommendation and the directive's
-classes to a Romanian organisation.
+classes to a Romanian organisation, except for the class of public
+administration (2026-11-05) and, since 2026-11-16, the essential medium MSSP of
+Art. 5(4) (last section). Since the same day its justification flags an
+enterprise of the gap, which it reads as medium (last section).
 
 Checked for the scoping engine on 2026-10-30, and left out of it on purpose.
 Outside the gap, the bands of Art. 4(1) give the answer
@@ -225,11 +228,14 @@ million, the Recommendation's medium band from 50 employees, and large is the
 reading of "depășește" in the classifier block below. The engine departs from
 the national text only inside the gap, where it says medium and the text says
 none; this record says not to decide that case, so no national entry decides
-it. The essential medium MSSP of Art. 5(4) is not applied either: the
-questionnaire's ICT service management sector holds MSPs and MSSPs together,
-and telling them apart needs a question it does not ask.
-`packages/regulatory-data/test/national-size-tests.test.ts` lists Romania as
-open, with both reasons.
+it; since 2026-11-16 the justification flags it (last section). The
+essential medium MSSP of Art. 5(4) was not applied either until
+2026-11-16: the questionnaire's ICT service management sector holds MSPs and
+MSSPs together, and telling them apart needs a question. The questionnaire has
+one since that day (`is_managed_security_service_provider`), first asked of
+Polish organisations only (poland.md), then of Romanian ones for Art. 5(4)
+(last section). `packages/regulatory-data/test/national-size-tests.test.ts`
+lists Romania's size test as open.
 
 ## Scope: the Art. 9 route, identification by criteria and self-assessed thresholds
 
@@ -1054,3 +1060,111 @@ body is out of scope as public administration, and the sentence says it still
 reports incidents under Legea nr. 58/2023. Legea nr. 119/2026 is to be read again
 when it enters into force: the row above computes about 3 January 2027. The size
 test stays open and has no entry.
+
+## Delivery: the essential medium MSSP of Art. 5(4), applied by the scope check (2026-11-16)
+
+<!-- meta: theme=scoping; type=delivery; date=2026-11-16; surfaces=data,prompt,mcp,ui,marketing; guard=packages/regulatory-data/test/romania-managed-security-provider.test.ts,packages/regulatory-data/test/romania-size-gap.test.ts,apps/ai-service/test/auto-scoping-national-rules.test.ts,packages/regulatory-data/test/public-scoping-conformance.test.ts,apps/web/test/country-romania-fiche.test.tsx -->
+
+What changed. The question `is_managed_security_service_provider` is asked of
+Romanian organisations too, with Art. 5(4) and the OUG's term in its help. A
+provider that answers yes is essential in the medium category, where the
+engine gave the directive's important; a small one is left to the general
+rule, and a large one is essential by it, as Art. 5(2) has it. The AI scoping
+prompt states the rule, the MCP tool `scope_check` names it, and the public
+conformance suite has four Romanian cases (ro-04 to ro-07), none in the gap.
+
+The size is the one the engine gave every Romanian organisation before: the
+Recommendation's, which the bands of Legea nr. 346/2004 match outside the gap
+described above. Inside it, the record says a classifier must not decide and
+must flag. The engine has to return a class, so the engine reads an enterprise
+of the gap as medium, as Recommendation 2003/361/EC classes it, and an MSSP of
+the gap is therefore essential. Right after the size, the justification says,
+for every organisation of the gap, that the national text places the
+enterprise in no category, that read literally none of the OUG's size rules
+reaches it (Art. 5(2) to (4) and Art. 6(1), which all take the categories of
+Art. 8), and that DNSC should confirm the class where the size decides it; an
+MSSP's sentence adds that its medium is that reading. This is a READING,
+chosen because it can only overstate the class: of the three outcomes the gap
+allows an MSSP (essential, the directive's important, or not obliged), it is
+the one under which it does not prepare for less than the OUG may require. No
+DNSC reading of the case was found.
+
+Why. A Romanian MSSP with 120 staff and EUR 20 million of turnover came out
+important, and the Romanian fiche told its readers so, as a limit of the
+product (« pentru un furnizor de servicii de securitate gestionate din
+categoria întreprinderilor mijlocii indică entitate importantă »). In the same
+change the fiche (`apps/web/src/lib/countries/romania.ts`, written by the web
+session) says the analysis applies Art. 5(4), sizes by the Recommendation and
+not by Legea nr. 346/2004, names the gap and says that Reglyze reads it as
+medium, to be confirmed with DNSC; its test runs the engine on the same
+cases.
+
+The flag is not the MSSP's alone. Before this change only an MSSP's sentence
+named the gap: a manufacturer with 40 staff, EUR 20 million of turnover and
+EUR 15 million of assets came out important, where read literally the OUG's
+size rules give it no class, and nothing told the reader. Its justification
+now says it, the AI scoping prompt asks the rationale to say it for every
+Romanian organisation, and `romania-size-gap.test.ts` holds the sentence and
+the figures it is said for: exactly the gap, in Romania only. No class
+changes. The generated documents are still told not to classify such an
+enterprise (above).
+
+## Defect: every Romanian Article 23 control cited art. 24, which designates the DNSC (fixed 2026-11-19)
+
+<!-- meta: theme=incident; type=wrong-citation; date=2026-11-19; surfaces=data,ui,doc-gen,prompt; guard=packages/regulatory-data/test/art23-citations-name-the-entity-duty.test.ts -->
+
+- **Why:** the one-line citation of the Article 23 controls read « OUG nr.
+  155/2024 art. 15, 24 », in the assessment report, its export, the compliance
+  view and the control lines of the generation prompt. Art. 24 binds no
+  entity.
+- **Read on 2026-11-19, in full:** art. 24 on the Portal Legislativ
+  (https://legislatie.just.ro/Public/DetaliiDocumentAfis/293121, HTML sha256
+  `d8168ef39d88028efbb689e73b3edd5e11f905274436298bc4bcec1900cdeab7`), kept as
+  `docs/research/eur-lex/ro-oug-155-2024-art-24.txt`. That page gives the
+  ordinance as published in the Monitorul Oficial nr. 1332, not as amended.
+  Neither amending law touches art. 24: Legea nr. 124/2025
+  (https://legislatie.just.ro/Public/DetaliiDocument/299675, HTML sha256
+  `b3a88311ca3821b7c33caff9c4b68f9c3d86f95420f720e53eb4a43316810ba1`), which
+  approves the ordinance with amendments, does not name it, and Legea nr.
+  123/2026 completes art. 36 only (table at the top of this file).
+
+| Fact | Where | Verbatim | Status |
+|---|---|---|---|
+| The DNSC is the competent authority | art. 24 alin. (1) | « DNSC este autoritatea competentă responsabilă cu securitatea cibernetică » | verified |
+| The DNSC is the national CSIRT | art. 24 alin. (2) | « DNSC îndeplinește funcția de echipă de răspuns la incidente de securitate cibernetică națională, denumită în continuare CSIRT național » | verified |
+| Its staff and its budget | art. 24 alin. (3) and (4) | « DNSC se asigură că deține personal suficient și competent » ; « din bugetul DNSC se asigură, cu respectarea prevederilor legale, următoarele categorii de cheltuieli » | verified |
+
+**What changed** (`countries/ro.yaml`): the entry of alin. (2) carries
+`cite: false`, as the CSIRT articles of the Slovak, Hungarian, Finnish and
+Latvian mappings do, and stays in the mapping. The citation reads « OUG nr.
+155/2024 art. 15 »; `nis2-mappings-loader.test.ts`, which pinned « art. 15,
+24 », now pins it.
+
+
+
+## Defect: every Romanian Article 20 control cited art. 50, whose alin. (4) only says who is not a management body (fixed 2026-11-19)
+
+<!-- meta: theme=governance; type=wrong-citation; date=2026-11-19; surfaces=data,ui,doc-gen,prompt; guard=packages/regulatory-data/test/art23-citations-name-the-entity-duty.test.ts -->
+
+- **Why:** the one-line citation of the Article 20 controls read « OUG nr.
+  155/2024 art. 14, 50 », in the assessment report, its export, the
+  compliance view and the control lines of the generation prompt. The mapping
+  cites art. 50 for its alin. (4) alone, a definition.
+- **Read on 2026-11-19, in full:** art. 50 as published (the page above) and
+  point 14 of Legea nr. 124/2025, which replaces its alin. (2) and (4); the
+  point is kept as `docs/research/eur-lex/ro-legea-124-2025-pct-14.txt`.
+
+| Fact | Where | Verbatim | Status |
+|---|---|---|---|
+| Who is not a management body | art. 50 alin. (4), as replaced by Legea nr. 124/2025, point 14 | « Adunarea generală a acționarilor și consiliul de administrație nu sunt organe de conducere a entităților esențiale și importante în sensul prezentei ordonanțe de urgență. » | verified |
+| The rest of art. 50: what is weighed, the serious infringements, access for the DNSC's staff | art. 50 alin. (1) to (3) | « Stabilirea măsurilor prevăzute la art. 48 și 49 se face cu evaluarea a cel puțin: » ; « Următoarele fapte constituie încălcări grave: » ; « Organele de conducere ale entității răspund pentru permiterea accesului personalului, desemnat în acest sens de către DNSC » | verified |
+
+The text as published said « Adunarea generală a acționarilor nu este organ de
+conducere »; the mapping already quoted the amended wording.
+
+**What changed** (`countries/ro.yaml`): the entry carries `cite: false`, as the
+Danish § 3 nr. 20 litra i, which says who the management body is, and stays in
+the mapping. The citation reads « OUG nr. 155/2024 art. 14 »;
+`nis2-mappings-loader.test.ts`, which pinned « art. 14, 50 », now pins it.
+
+**Delivered documents:** none (above).

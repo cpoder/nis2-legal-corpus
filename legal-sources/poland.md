@@ -90,7 +90,7 @@ reconciliation further down.
 | Fact | Article | Verbatim | Status |
 |---|---|---|---|
 | **Kluczowy: preventive AND ex-post supervision. Ważny: ex-post only** | art. 53 ust. 3 | "sprawują nadzór o charakterze: 1) **prewencyjnym i następczym** nad podmiotami kluczowymi; 2) **następczym** nad podmiotami ważnymi, w szczególności w przypadku uzasadnionego podejrzenia…" | ✅ |
-| Powers over kluczowe entities: on-site or remote inspections, **including unannounced** | art. 53 ust. 2 pkt 1 | "prowadzić kontrole, **w tym doraźne**, w siedzibie podmiotu … lub zdalnie" | ✅ |
+| Powers over kluczowe entities: on-site or remote inspections, **ad hoc ones included** (corrected 2026-11-16: this row said "including unannounced"; « doraźne » is ad hoc, see art. 59c in the last section. Ust. 17 applies ust. 2 to ważne entities too) | art. 53 ust. 2 pkt 1 | "prowadzić kontrole, **w tym doraźne**, w siedzibie podmiotu … lub zdalnie" | ✅ |
 | May **impose an audit by decision** | art. 53 ust. 2 pkt 2 | "w drodze decyzji nałożyć na podmiot obowiązek przeprowadzania audytu, o którym mowa w art. 15 ust. 1b" | ✅ |
 | May **commission a CSIRT** to assess the entity's information system | art. 53 ust. 2 pkt 3 | "zlecić CSIRT MON, CSIRT NASK, CSIRT GOV lub CSIRT sektorowemu, dokonanie oceny bezpieczeństwa systemu informacyjnego" | ✅ |
 | May demand **evidence** of implementation of art. 8 | art. 53 ust. 2 pkt 6 | "wystąpić z wnioskiem o przedstawienie **dowodów realizacji** wymogów, o których mowa w art. 8 ust. 1" | ✅ |
@@ -132,9 +132,14 @@ Two facts combine to make Poland a distinctive MSP market:
 
 1. **An MSSP is an ESSENTIAL entity from the small enterprise level onwards** (art. 5 ust. 1
    pkt 3), where the general regime requires exceeding the medium-sized
-   enterprise thresholds. A Polish MSP of 30 people is kluczowy, hence subject to the
-   **preventive** supervision of art. 53 ust. 3 pkt 1, unannounced inspections
-   included.
+   enterprise thresholds. ~~A Polish MSP of 30 people is kluczowy~~ **Corrected
+   2026-11-16:** a Polish managed SECURITY service provider of 30 people is
+   kluczowy (the act lists the « dostawca usług zarządzanych » separately: see
+   the last section of this file), hence subject to the
+   **preventive** supervision of art. 53 ust. 3 pkt 1. This line added
+   "unannounced inspections included" until 2026-11-16: the inspections of
+   ust. 2 pkt 1 are « w tym doraźne », ad hoc ones included, and they reach
+   important entities too (ust. 17).
 2. Its clients must **declare it by name in the register** when they entrust it
    with the tasks of art. 8 and 11 (art. 7 ust. 2 pkt 16, already verified),
    with an update within 14 days.
@@ -226,7 +231,7 @@ three, only art. 8e speaks of training.
 | **Intermediate report on request** of the sectoral CSIRT | art. 11 ust. 1 pkt 4b | "przekazuje, **na wniosek** właściwego CSIRT sektorowego, sprawozdanie okresowe z obsługi incydentu poważnego" | ✅ |
 | Final report: **1 month from the 72 h notification** | art. 11 ust. 1 pkt 4c | "przekazuje … sprawozdanie końcowe … nie później niż w ciągu **miesiąca od dnia zgłoszenia, o którym mowa w pkt 4a**" | ✅ |
 | ⚠️ **Second clock**: if an intermediate report was submitted, the final one runs from **the end of handling** | (continuation of art. 11) | "podmiot kluczowy lub podmiot ważny przekazuje właściwemu CSIRT sektorowemu sprawozdanie końcowe nie później niż w ciągu **miesiąca od zakończenia obsługi** incydentu poważnego" | ✅ |
-| ⚠️ **Trust service providers: 24 h instead of 72 h** | (art. 11) | "**Dostawca usług zaufania** zgłasza incydent poważny … nie później niż w ciągu **24 godzin** od momentu jego wykrycia do właściwego CSIRT sektorowego." | ✅ |
+| ⚠️ **Trust service providers: 24 h instead of 72 h**, for every serious incident: no condition on the provision of their trust services (read in full 2026-11-17) | art. 11 ust. 1a | "1a. **Dostawca usług zaufania** zgłasza incydent poważny niezwłocznie, nie później niż w ciągu **24 godzin** od momentu jego wykrycia do właściwego CSIRT sektorowego." | ✅ |
 | Feedback from the sectoral CSIRT within **24 h** | (art. 11) | "CSIRT sektorowy nie później niż w ciągu **24 godzin** przekazuje podmiotowi zgłaszającemu wytyczne…" | ✅ |
 
 ### Three corrections made to `incident-reporting.ts` (PL)
@@ -362,6 +367,13 @@ CSIRT is constituted. We **still do not name** a specific sectoral
 body: it depends on the sector, no sector → CSIRT table is verified, and
 inferring it is precisely what produced the original error.
 
+> ⚠️ **Corrected on 2026-11-14, see the section of that date at the end of this
+> file.** The national CSIRTs do not stand in « where no sectoral CSIRT is
+> constituted »: art. 44 of the amending act sends serious incidents to the
+> competent CSIRT MON, CSIRT NASK or CSIRT GOV until the authority announces
+> that the sectoral CSIRT has reached operational capacity (art. 42 ust. 2),
+> except in a sector whose team was set up before 2025.
+
 A test pinned it: `test("PL — primaryCsirt is CSIRT NASK …")`. Fifth
 occurrence in this audit of a test that protected the fault.
 
@@ -385,6 +397,10 @@ of Digital Affairs was still speaking in the future tense (« powstaną nowe zes
 long as no sectoral CSIRT is constituted, the national CSIRTs step in.
 **This confirms the 2026-07-26 correction**: naming NASK as the recipient
 was wrong, and naming a specific sectoral body would have been just as wrong.
+
+> ⚠️ **Corrected on 2026-11-14, see the section of that date at the end of this
+> file.** The transition is art. 44 of the amending act: until the authority's
+> notice that the sectoral CSIRT is operational, not until it is constituted.
 
 What the statute does give, on the other hand, is the table of competent authorities.
 Read in the two Dziennik Ustaw PDFs: base act **Dz.U. 2018 poz. 1560**
@@ -855,3 +871,839 @@ This file named "public entity of annex 1" and did not read the annex. Read on
 **Open.** A district office of fewer than 50 staff reads as a municipal office: the
 inputs do not tell them apart, and the verdict understates. Its sentence says so.
 The exclusions of point 2 of Annex 1 are not modelled.
+
+## Who supervises, where incidents go, the final report, the measures regulation and the fines (verified 2026-11-14)
+
+<!-- meta: theme=governance,registration,incident,framework,sanctions; type=law-misread,overclaim,status-error,surface-inconsistency,test-pinned; date=2026-11-14; surfaces=data,prompt,doc-gen,ui,marketing,mcp,i18n,test,docs; guard=apps/web/test/pl-what-the-act-says.test.ts,apps/web/test/country-poland-fiche.test.ts,apps/ai-service/test/native-prompt-csirt-routing.test.ts,apps/doc-gen/test/incident-uksc.test.ts,packages/regulatory-data/test/country-configs-incident-reporting.test.ts -->
+
+- **Sources read:**
+  - the unified text of the UKSC that the Kancelaria Sejmu publishes after the
+    NIS 2 amendment (« U »),
+    https://api.sejm.gov.pl/eli/acts/DU/2018/1560/text/U/D20181560Lj.pdf,
+    179 pages, sha256
+    `e67d488cf269f9bcecc21c6d4db778054257fa2281290b8d0e2ca08ca0a69ab4`. Its ELI
+    record, https://api.sejm.gov.pl/eli/acts/DU/2018/1560, dates the last
+    change 2026-11-09. A unified text informs, it does not bind: every
+    quotation below that the amending act wrote was also found, word for word,
+    in the amending act;
+  - the amending act as published, Dz.U. 2026 poz. 252,
+    https://api.sejm.gov.pl/eli/acts/DU/2026/252/text/O/D20260252.pdf,
+    102 pages, sha256
+    `f1a027394e5fa8416c63367ec274ab4f3018605987df0ae64d3e0c97439fd374`, the
+    file the sections above read. Its own articles 32, 35, 42 and 44 are in no
+    text of the UKSC.
+
+  Both were read with `pdftotext -layout`.
+- **Later amendments checked:** the ELI record lists three acts amending the
+  UKSC after poz. 252: poz. 815 (in force 2026-07-04; arts. 15, 26 and 46,
+  with a new art. 46 ust. 1b), poz. 1003 (2026-10-28; art. 26 ust. 3) and
+  poz. 1206 (2027-01-11; annex 1). None touches arts. 2 pkt 8a, 8 to 8e, 11,
+  12b, 12c, 41, 41a, 73 or 73a. The ELI record of poz. 252 lists no act
+  amending it.
+- **Retrieved and read:** 2026-11-14. Every quotation below was checked
+  mechanically as a substring of the official text, once the page furniture
+  (« ©Kancelaria Sejmu s. N/179 », the running head of the Dziennik Ustaw) is
+  removed, the line-end hyphens rejoined and the whitespace normalised. The
+  text layer prints « niepóźniej » and « niedłużej »; the quotations read
+  « nie później » and « nie dłużej ».
+- **Why it was read:** the audit of 2026-11-13 found the Polish country fiche
+  past its re-verification date (finding M3). Re-verifying it meant checking
+  each claim of every Polish surface against the act, not only the fiche's.
+
+| Fact | Article | Verbatim | Status |
+|---|---|---|---|
+| **Each sector has its own competent authority**: the energy minister for energy, the KNF for banking, the Prezes UKE for electronic communications, and so on (the whole table is in the section of 2026-07-27 above) | art. 41, intro and pkt 1, 4 and 8a | "Organami właściwymi do spraw cyberbezpieczeństwa są:" … "dla sektora energii – minister właściwy do spraw energii" … "dla sektora bankowego i infrastruktury rynków finansowych – Komisja Nadzoru Finansowego" … "dla podsektora komunikacji elektronicznej, z wyłączeniem podmiotów, o których mowa w art. 26 ust. 5 pkt 1 – Prezes Urzędu Komunikacji Elektronicznej" | verified (U; pkt 8a also in poz. 252) |
+| The minister for informatization supervises the public-entities sector, the entities of the Minister of National Defence excepted | art. 41a ust. 1 | "Organem właściwym do spraw cyberbezpieczeństwa w sektorze podmiotów publicznych, z wyłączeniem podmiotów podległych Ministrowi Obrony Narodowej lub przez niego nadzorowanych oraz urzędu obsługującego tego ministra, jest minister właściwy do spraw informatyzacji." | verified (U and poz. 252) |
+| **Detailed requirements for the management system are a power of the Council of Ministers, not an announced regulation** | art. 8a | "Rada Ministrów może określić, w drodze rozporządzenia, odrębnie dla danego rodzaju działalności wykonywanej przez podmioty kluczowe lub podmioty ważne, szczegółowe wymagania dla systemu zarządzania bezpieczeństwem informacji" | verified (U and poz. 252) |
+| The providers listed in art. 8b ust. 1, managed service providers and managed security service providers among them, apply the measures of Commission Implementing Regulation (EU) 2024/2690 | art. 8b ust. 1 | "dostawcy usług zarządzanych, dostawcy usług zarządzanych w zakresie cyberbezpieczeństwa" … "stosują, w ramach systemu, o którym mowa w art. 8 ust. 1, środki zarządzania ryzykiem określone w rozporządzeniu wykonawczym Komisji (UE) 2024/2690" | verified (U and poz. 252) |
+| **The thresholds of a serious incident are a regulation the Council of Ministers shall make** | art. 11 ust. 4 | "Rada Ministrów określi, w drodze rozporządzenia, progi uznania incydentu za poważny według rodzaju zdarzenia w poszczególnych sektorach i podsektorach określonych w załącznikach nr 1 i 2 do ustawy" | verified (U and poz. 252) |
+| Until it does, the former thresholds stay in force, for twelve months at most | amending act, art. 32 | "Dotychczasowe przepisy wykonawcze wydane na podstawie: 1) art. 11 ust. 4 ustawy zmienianej w art. 1, zachowują moc do dnia wejścia w życie przepisów wykonawczych wydanych na podstawie art. 11 ust. 4 ustawy zmienianej w art. 1, w brzmieniu nadanym niniejszą ustawą," … "– jednak nie dłużej niż przez 12 miesięcy od dnia wejścia w życie niniejszej ustawy oraz mogą być zmieniane na podstawie tych przepisów." | verified (poz. 252) |
+| The manager decides on the information security management system (art. 2 pkt 8a, 8c ust. 1, 8e and 73a are quoted in the section of 2026-10-29 above) | art. 8d pkt 1 | "podejmuje decyzje w zakresie przygotowania, wdrażania, stosowania, przeglądu i nadzoru systemu zarządzania bezpieczeństwem informacji w podmiocie" | verified (U and poz. 252) |
+| **Every act of a serious incident goes to the competent sectoral CSIRT**: the early warning in 24 hours and the notification in 72 hours, both from detection, the periodic report on request, the final report a month from the notification | art. 11 ust. 1 pkt 4, 4a, 4b and 4c | "4) zgłasza wczesne ostrzeżenie o incydencie poważnym niezwłocznie, nie później niż w ciągu 24 godzin od momentu jego wykrycia, do właściwego CSIRT sektorowego;" … "4a) zgłasza incydent poważny niezwłocznie, nie później niż w ciągu 72 godzin od momentu jego wykrycia, do właściwego CSIRT sektorowego;" … "4b) przekazuje, na wniosek właściwego CSIRT sektorowego, sprawozdanie okresowe z obsługi incydentu poważnego;" … "4c) przekazuje właściwemu CSIRT sektorowemu sprawozdanie końcowe z obsługi incydentu poważnego, nie później niż w ciągu miesiąca od dnia zgłoszenia, o którym mowa w pkt 4a;" | verified (U and poz. 252) |
+| The national CSIRTs cooperate in handling | art. 11 ust. 1 pkt 5 | "5) współdziała podczas obsługi incydentu poważnego i incydentu krytycznego z właściwym CSIRT MON, CSIRT NASK, CSIRT GOV lub CSIRT sektorowym, przekazując niezbędne dane, w tym dane osobowe;" | verified (U and poz. 252) |
+| The acts, the progress report included, travel through the system of art. 46 ust. 1, which supports the reporting and handling of incidents | art. 11 ust. 2; art. 46 ust. 1 pkt 3 | "oraz sprawozdanie z postępu obsługi incydentu poważnego, o którym mowa w art. 12b ust. 1, są przekazywane za pomocą systemu teleinformatycznego, o którym mowa w art. 46 ust. 1." … "Minister właściwy do spraw informatyzacji zapewnia rozwój lub utrzymanie systemu teleinformatycznego wspierającego: 1) współpracę podmiotów wchodzących w skład krajowego systemu cyberbezpieczeństwa; 2) generowanie i przekazywanie rekomendacji dotyczących działań podnoszących poziom cyberbezpieczeństwa; 3) zgłaszanie i obsługę incydentów;" | verified (U; art. 11 ust. 2 also in poz. 252) |
+| **The second final-report clock is handling not ended by the deadline of pkt 4c**: a progress report, then the final report a month from the end of handling | art. 12b ust. 1 and 2 | "W przypadku gdy obsługa incydentu poważnego nie zakończyła się w terminie składania sprawozdania końcowego, o którym mowa w art. 11 ust. 1 pkt 4c, podmiot kluczowy lub podmiot ważny przekazuje właściwemu CSIRT sektorowemu sprawozdanie z postępu obsługi tego incydentu." / "W przypadku gdy obsługa incydentu poważnego nie zakończyła się w terminie składania sprawozdania końcowego, o którym mowa w art. 11 ust. 1 pkt 4c, podmiot kluczowy lub podmiot ważny przekazuje właściwemu CSIRT sektorowemu sprawozdanie końcowe nie później niż w ciągu miesiąca od zakończenia obsługi incydentu poważnego." | verified (U and poz. 252) |
+| **An important entity that is a public entity files neither the early warning nor the periodic, progress or final report**; the notification of pkt 4a stays | art. 12c | "Do podmiotu ważnego będącego podmiotem publicznym stosuje się przepisy art. 11 i art. 12, z wyjątkiem przepisów o przekazywaniu wczesnego ostrzeżenia, sprawozdania okresowego, sprawozdania z postępu obsługi incydentu i sprawozdania końcowego." | verified (U and poz. 252) |
+| The higher of the two amounts applies to an essential entity. **Art. 73 ust. 4 has no such words for an important entity** | art. 73 ust. 3 and 4 | "przy czym zastosowanie ma kwota wyższa. Kara ta nie może być jednak niższa niż 20 000 zł." / "1,4 % przychodów osiągniętych przez podmiot ważny z działalności gospodarczej w roku obrotowym poprzedzającym wymierzenie kary. Kara ta nie może być jednak niższa niż 15 000 zł." | verified (U and poz. 252) |
+| The aggravated fine, up to PLN 100 million, applies to either kind of entity | art. 73 ust. 5 | "Jeżeli podmiot kluczowy albo podmiot ważny narusza przepisy ustawy, powodując:" … "nakłada karę w wysokości do 100 000 000 zł" | verified (U and poz. 252) |
+| **Two years pass before the fines of art. 73 ust. 1 to 4, 73a to 73c and 76b can first be imposed.** The fine of art. 73 ust. 5 is not in the list | amending act, art. 35 | "Kary pieniężne, o których mowa w art. 73 ust. 1–4 oraz art. 73a–73c i art. 76b ustawy zmienianej w art. 1 w brzmieniu nadanym niniejszą ustawą mogą być po raz pierwszy nałożone po upływie 2 lat od dnia wejścia w życie ustawy." | verified (poz. 252) |
+| Each authority sets up its sectoral CSIRT within 18 months and announces in its own official journal that the CSIRT has reached operational capacity; the information is also published on the websites listed in ust. 3 | amending act, art. 42 ust. 1 to 3 | "Organ właściwy do spraw cyberbezpieczeństwa ustanawia CSIRT sektorowy w terminie 18 miesięcy od dnia wejścia w życie niniejszej ustawy." / "Organ właściwy do spraw cyberbezpieczeństwa ogłasza komunikat o osiągnięciu przez CSIRT sektorowy zdolności operacyjnej w swoim dzienniku urzędowym." / "Informacja o osiągnięciu zdolności operacyjnej przez CSIRT sektorowy jest również publikowana na stronach internetowych:" | verified (poz. 252) |
+| **Until that notice, serious incidents go to the competent CSIRT MON, CSIRT NASK or CSIRT GOV** | amending act, art. 44 ust. 1 | "Do dnia wydania komunikatu, o którym mowa w art. 42 ust. 2, przez organ właściwy do spraw cyberbezpieczeństwa, o osiągnięciu przez właściwy CSIRT sektorowy zdolności operacyjnej, podmioty kluczowe lub podmioty ważne zgłaszają incydenty poważne zgodnie z art. 11–12b ustawy zmienianej w art. 1 w brzmieniu nadanym niniejszą ustawą do właściwego CSIRT MON, CSIRT NASK lub CSIRT GOV." | verified (poz. 252) |
+| From the day after the notice is published, to the sectoral CSIRT | amending act, art. 44 ust. 2 | "Podmiot kluczowy lub podmiot ważny zgłaszają incydenty poważne zgodnie z art. 11–12b ustawy zmienianej w art. 1 w brzmieniu nadanym niniejszą ustawą do CSIRT sektorowego od dnia następującego po dniu opublikowania komunikatu o osiągnięciu przez właściwy CSIRT sektorowy zdolności operacyjnej." | verified (poz. 252) |
+| Neither rule applies to a sector whose cybersecurity team was set up before 2025 | amending act, art. 44 ust. 3 | "Przepisów ust. 1 i 2 nie stosuje się w przypadku, gdy sektorowy zespół cyberbezpieczeństwa dla danego sektora został powołany przed 2025 r." | verified (poz. 252) |
+
+### What the act says, read together
+
+**Who supervises.** The authority the act gives the entity's sector (art. 41)
+and, for public entities, the minister for informatization (art. 41a). The act
+names that minister by department, « minister właściwy do spraw
+informatyzacji », and gives it some sectors only (art. 41 pkt 8, 9b and 9j)
+and the public entities. No ministry supervises every entity.
+
+**Where incidents go.** To the competent sectoral CSIRT (art. 11 ust. 1 pkt 4
+to 4c), through the system of art. 46 ust. 1 (art. 11 ust. 2). The amending
+act adds a transition. Each authority sets up its sectoral CSIRT within
+18 months of the act's entry into force, 3 April 2026, and announces in its
+official journal when that CSIRT is operational (art. 42). Until then, serious
+incidents go to the competent CSIRT MON, CSIRT NASK or CSIRT GOV (art. 44
+ust. 1); from the day after, to the sectoral CSIRT (ust. 2); and neither rule
+applies where a sector's team was set up before 2025 (ust. 3). Which CSIRTs are
+competent for an entity, its entry in the register says (art. 7 ust. 2 pkt 21
+and 22, section of 2026-11-05 above). The surfaces say « co do zasady », « as a
+rule », because of ust. 3, and they name no sector whose notice has been
+published.
+
+**The final report.** A month from the 72-hour notification (pkt 4c), not from
+detection. If handling has not ended by that deadline, the entity files a
+progress report and then the final report a month from the end of handling
+(art. 12b). The periodic report of pkt 4b is filed when the CSIRT asks for it
+and starts no clock. An important entity that is a public entity files the
+notification and none of the other four acts (art. 12c).
+
+**The measures.** Art. 8 sets the information security management system.
+Art. 8a lets the Council of Ministers set detailed requirements for it by
+regulation, and the ELI record of the UKSC, read on 2026-11-14, lists eleven
+implementing acts, none of them under art. 8a: the only one of 2026 is
+resolution no. 92 of the Council of Ministers of 10 March 2026 on the
+Cybersecurity Strategy (M.P. 2026 poz. 309). The providers of art. 8b ust. 1
+apply, within that system, the risk-management measures of Implementing
+Regulation (EU) 2024/2690. The thresholds of a serious incident are another
+matter: art. 11 ust. 4 says the Council of Ministers « określi » (shall set)
+them, and the former ones stay in force until it does, for twelve months at
+most (art. 32 of the amending act).
+
+**The fines.** Up to €10 million or 2 % of the revenue of the preceding
+financial year, the higher of the two, for an essential entity (art. 73 ust. 3);
+up to €7 million or 1.4 %, without those words, for an important entity
+(ust. 4); up to PLN 100 million for either, in the cases of ust. 5. Art. 35 of
+the amending act lets the fines of art. 73 ust. 1 to 4, 73a to 73c and 76b be
+imposed for the first time two years after its entry into force; the fine of
+ust. 5 is not in that list.
+
+### What this corrects
+
+1. **One authority for every entity.** The Polish pages, the diagnostic, the
+   landing, the fiche (its acronym was « MC »), the English country page, the
+   framework table of the marketing pages, the course and its quizzes, and the
+   data (`pl.yaml`, `ksc.yaml`, `transposition-references.ts`) named the
+   Minister Cyfryzacji as the competent authority of every entity, for
+   registration and for supervision. They now name the authority of the
+   entity's sector (art. 41 and 41a). The fiche's acronym reads « art. 41 i 41a
+   UKSC », as the Dutch fiche's reads « art. 15 Cbw ».
+2. **A regulation announced to detail the requirements**: « Szczegółowe
+   wymagania doprecyzuje przyszłe rozporządzenie wykonawcze » and its variants,
+   on three Polish pages, the landing, the fiche, the English page, the four
+   course modules and `ksc.yaml`. Art. 8a is a power, and none is listed. The
+   sentences that announced a regulation for the thresholds of a serious
+   incident were right in substance; they now cite art. 11 ust. 4.
+3. **« Whichever is higher » for an important entity**, on the fiche, and
+   « Fines mirror the directive », on the English page.
+4. **Every fine postponed two years**, on the fiche and the English page. The
+   in-app card's legal basis now cites art. 73a beside art. 73 ust. 1 to 4, in
+   its 22 languages.
+5. **The national CSIRTs as recipients « only where no sectoral CSIRT has been
+   established »**, in the PL data labels that the incident screens and the
+   public MCP tool read (six languages), the tabletop facilitator, two Polish
+   pages, the English page and the in-app KSC card (22 languages). Art. 44 ties
+   the transition to the authority's notice, not to the CSIRT's existence, and
+   leaves out the sectors whose team predates 2025. Thirteen sentences that
+   already tied it to the notice now say « co do zasady, każdy w swoim
+   zakresie » and cite art. 44, and so does the recipient's name that the
+   public MCP tool and the fallback documents print.
+6. **« nie do CSIRT NASK, CSIRT GOV ani CSIRT MON »** (not to CSIRT NASK, CSIRT
+   GOV or CSIRT MON), in the KSC document prompt and in the incident PDF the
+   entity files, and the same words in the hint under the report button of a
+   Polish incident, in 22 languages. While art. 44 ust. 1 applies, these are
+   the recipients.
+7. **A second final-report clock started by the periodic report** (pkt 4b), in
+   the document prompt, the PDF, the PL data labels (six languages) and the
+   legal basis of the two conditional stages that the public MCP tool and the
+   fallback documents print, « Art. 11 ust. 1 pkt 4b UKSC, and the second clock
+   of the final report », given for both. Art. 12b starts the clock when
+   handling has not ended by the deadline of pkt 4c, and the progress stage now
+   cites it. The label of the periodic stage also let « the CSIRT or competent
+   authority » ask for the report, the directive's words: pkt 4b gives the
+   request to the CSIRT alone.
+8. **The final report counted from detection**, on the in-app KSC card
+   (22 languages): « Terminy biegną OD WYKRYCIA: wczesne ostrzeżenie 24 h,
+   zgłoszenie 72 h, sprawozdanie końcowe 1 miesiąc ». The pages that listed
+   « sprawozdanie końcowe w ciągu 1 miesiąca » after two « od wykrycia » now
+   say the month runs from the notification.
+9. **Nothing on art. 12c.** The PDF, on each act concerned, the document prompt,
+   the Polish incident page, the fiche, the English page and course module 4
+   now say it.
+10. **« Ten etap nie występuje w art. 23 ust. 4 dyrektywy NIS 2 »**, in the
+    PDF's periodic-report stage: a statement about the directive, unsourced,
+    in a document that cites the Polish act. Removed.
+11. **The course seed** described module 1 with « rola Ministra Cyfryzacji »,
+    module 2 without an article, and module 4 with « do właściwego CSIRT (CSIRT
+    NASK) ». The three descriptions now say what the slides say.
+12. Em-dashes left the Polish strings touched here.
+
+Six tests protected the faults: `country-poland-fiche.test.ts` pinned the
+acronym « MC », and core-api's `document-fallback-national-recipients.test.ts`
+pinned « MC may conduct supervisory activities » in the fallback documents;
+`incident-uksc.test.ts` pinned « nie do CSIRT NASK, CSIRT GOV
+ani CSIRT MON » and the periodic-report clock;
+`native-prompt-csirt-routing.test.ts`,
+`country-configs-incident-reporting.test.ts` and `pl-csirt-recipient.test.ts`
+described the national CSIRTs as recipients only where no sectoral CSIRT
+exists. They now describe and assert what the act says.
+
+### The guard
+
+`apps/web/test/pl-what-the-act-says.test.ts` reads, sentence by sentence, the
+Polish pages, the Polish sentences of three multi-country files, the in-app
+KSC strings and the Polish incident hint in their 22 languages, the course and
+its seed, the KSC document prompt, the tabletop facilitator, the incident PDF,
+the PL incident data with its conditional stages, and `ksc.yaml`. Each false claim above has a rule, and
+each correction that must stay has a positive check (art. 44, 12b, 12c, the
+module 2 articles). Twenty-five mutations, each a false sentence put back or
+a citation taken out, are all caught, each by the rule written for it. The
+first run exposed a gap: a false sentence appended after code merged with the
+code before it, and a « sektor » anywhere in that code excused it. Source
+files are now also cut at string literals and blank lines. A true sentence on
+the thresholds regulation that cites art. 11 ust. 4 passes; the same sentence
+without the article fails.
+
+### Checked and left
+
+- The title of course module 2, « Obowiązki organów zarządzających i
+  kierownictwa ». The act's term is « kierownik podmiotu » (art. 2 pkt 8a),
+  which the slides teach. Left as a title.
+- `pl.yaml`, the entry on the register data (art. 7 ust. 2 pkt 20 to 22): it
+  says what the act says.
+- The in-app sanctions card reads « całkowitego rocznego przychodu » (total
+  annual revenue), where art. 73 ust. 3 and 4 count the revenue of the
+  financial year before the fine. The figures are right; the wording of the
+  base is left for a pass on the card.
+
+### Left open
+
+- Which sectors had a sectoral cybersecurity team before 2025 (art. 44 ust. 3),
+  and whether any authority has published its notice under art. 42 ust. 2: not
+  checked. The surfaces say « co do zasady » and name no sector, and the
+  document prompt tells the model not to assume a notice and to leave a
+  visible placeholder when the recipient is unknown.
+- Art. 12b ust. 1 gives the progress report no date of its own. The surfaces
+  place it at the final report's deadline.
+- incydent.cert.pl and the system of art. 46 ust. 1: art. 11 ust. 2 sends every
+  act through that system, and the surfaces still name incydent.cert.pl as the
+  portal. Settling it needs the minister's own publication on the system.
+- The incident PDF has no report type of its own for the progress report
+  (`UkscReportType`); it describes it under the final report's stage. A report
+  type of its own is a feature, not a correction.
+- The fallback documents now name « the sector authority (art. 41 UKSC) » where
+  they named « MC », and one sentence opens with it in lower case. Naming the
+  authority of the organisation's own sector, which `sectorCompetentAuthorities`
+  already carries, is a change to the document generator, not made here.
+- Art. 12c is stated, not modelled: whether the incident timers count an early
+  warning and a final report for an important public entity was not checked
+  here.
+- The tabletop facilitator has no Polish notification model; its generic line
+  tells the team to notify the authority « via » the CSIRT. Not corrected here.
+
+
+
+## Defect: the Polish incident plans and policies said nothing to the users of the service, and named no channel for the reports: art. 9 ust. 1 and 4, art. 11 ust. 2 to 2b and art. 31 read in full (fixed 2026-11-22)
+
+<!-- meta: theme=incident,documents; type=law-misread; date=2026-11-22; surfaces=prompt; guard=apps/ai-service/test/pl-prompts-tell-the-users-of-the-service.test.ts -->
+
+- **Sources read:** Dz.U. 2026 poz. 252 in
+  `docs/research/eur-lex/pl-uksc-nowelizacja-dzu-2026-252.txt` (md5
+  `3a3f908c10e9ce506a0d8cf07e172366`, unchanged):
+  - art. 9 as worded by art. 1 pkt 18, lines 870 to 887 (page 18);
+  - art. 11 ust. 2 as worded by art. 1 pkt 19 lit. c, and ust. 2a and 2b
+    as inserted by lit. d, lines 956 to 968 (page 20);
+  - art. 12c as inserted by art. 1 pkt 21, lines 1039 to 1041 (page 21);
+  - art. 13 ust. 2 as worded by art. 1 pkt 22, lines 1053 to 1055 (page 22);
+  - art. 31 as worded by art. 1 pkt 33, lines 1454 to 1462 (page 30);
+  - art. 46 ust. 4 as added by art. 1 pkt 53 lit. e, lines 2175 to 2177
+    (page 45);
+  - art. 34 ust. 3 of the amending act, lines 3875 to 3881 (page 80);
+  - art. 44 ust. 1 of the amending act, lines 3962 to 3965 (page 81).
+- **Why:** no Polish template (`apps/ai-service/src/lib/native-doc-prompts.ts`)
+  named a duty towards the users of the service, or the channel of the
+  reports to the CSIRT. In the Polish drafts generated through the production
+  route on 2026-11-21 and 22 (Mistral Large 4), none of 20 incident response
+  plans and 20 information security policies said a word to the users, none
+  named the channel, and two plans left an e-mail address of the CSIRT open
+  as that channel (« [DO UZUPEŁNIENIA: platforma zgłoszeniowa / adres e-mail
+  CSIRT] »).
+
+| Fact | Article | Verbatim | Status |
+|---|---|---|---|
+| Every key and important entity gives the users of its service access to knowledge to understand cyber threats and protect themselves, in particular on its website | art. 9 ust. 1 pkt 2 | "2) zapewnia użytkownikowi usługi dostępu do wiedzy pozwalającej na zrozumienie cyberzagrożeń i stosowanie skutecznych sposobów zabezpieczania się przed tymi zagrożeniami w zakresie związanym ze świadczonymi usługami, w szczególności przez udostępnianie informacji na ten temat na swojej stronie internetowej;" | ✅ |
+| A link on its website to the authority or to a CSIRT meets that duty | art. 9 ust. 4 | "4. Obowiązek, o którym mowa w ust. 1 pkt 2, może być zrealizowany przez zamieszczenie na stronie internetowej podmiotu hiperłącza do stron internetowych organu właściwego do spraw cyberbezpieczeństwa, CSIRT MON, CSIRT NASK, CSIRT GOV lub CSIRT sektorowego." | ✅ |
+| It gives the users a way to report a cyber threat, an incident or a vulnerability | art. 9 ust. 1 pkt 3 | "3) zapewnia użytkownikowi usługi możliwość zgłoszenia cyberzagrożenia, incydentu lub podatności związanych ze świadczoną usługą;" | ✅ |
+| Once entered in the register, it starts using the ICT system of art. 46 ust. 1 | art. 9 ust. 1 pkt 4 | "4) po uzyskaniu wpisu podmiotu do wykazu rozpoczyna korzystanie z systemu teleinformatycznego, o którym mowa w art. 46 ust. 1." | ✅ |
+| The early warning, the notification and the periodic, final and progress reports go through that system | art. 11 ust. 2 | "2. Wczesne ostrzeżenie, o którym mowa w ust. 1 pkt 4, zgłoszenie, o którym mowa w ust. 1 pkt 4a, sprawozdanie okresowe, o którym mowa w ust. 1 pkt 4b, sprawozdanie końcowe, o którym mowa w ust. 1 pkt 4c, oraz sprawozdanie z postępu obsługi incydentu poważnego, o którym mowa w art. 12b ust. 1, są przekazywane za pomocą systemu teleinformatycznego, o którym mowa w art. 46 ust. 1." | ✅ |
+| A serious cyber threat: the users it may affect are told of the preventive measures they can take, and of the threat itself unless that raises the risk | art. 11 ust. 2a | "2a. W przypadku zaistnienia poważnego cyberzagrożenia podmiot kluczowy lub podmiot ważny informuje użytkowników swoich usług, na których takie cyberzagrożenie może mieć wpływ, o możliwych środkach zapobiegawczych, które użytkownicy ci mogą podjąć. Podmiot kluczowy lub podmiot ważny informuje tych użytkowników o samym poważnym cyberzagrożeniu, jeżeli nie spowoduje to zwiększenia poziomu ryzyka dla bezpieczeństwa systemów informacyjnych." | ✅ |
+| A serious incident: the users are told of it if it adversely affects the provision of the services | art. 11 ust. 2b | "2b. Podmiot kluczowy lub podmiot ważny informuje użytkowników swoich usług o incydencie poważnym, jeżeli ma on niekorzystny wpływ na świadczenie tych usług." | ✅ |
+| An important entity that is a public entity is spared the early warning and the reports, not ust. 2a and 2b | art. 12c | "Art. 12c. Do podmiotu ważnego będącego podmiotem publicznym stosuje się przepisy art. 11 i art. 12, z wyjątkiem przepisów o przekazywaniu wczesnego ostrzeżenia, sprawozdania okresowego, sprawozdania z postępu obsługi incydentu i sprawozdania końcowego." | ✅ |
+| Information an entity gives of its own accord goes through the same system, or by other available means of communication when it cannot go electronically | art. 13 ust. 2 | "2. Informacje, o których mowa w ust. 1, są przekazywane w postaci elektronicznej za pomocą systemu teleinformatycznego, o którym mowa w art. 46 ust. 1, a w przypadku braku możliwości przekazania w postaci elektronicznej przy użyciu innych dostępnych środków komunikacji." | ✅ |
+| When the system cannot carry them, the reports of art. 11 and the information of art. 13 go the way CSIRT MON, CSIRT NASK, CSIRT GOV and the sectoral CSIRTs set | art. 31 ust. 1 | "1. CSIRT MON, CSIRT NASK, CSIRT GOV oraz CSIRT sektorowe określą sposób przekazywania informacji i zgłoszeń, o których mowa w art. 11 i art. 13, w przypadku braku możliwości przekazania ich za pomocą systemu teleinformatycznego, o którym mowa w art. 46 ust. 1." | ✅ |
+| Those CSIRTs publish how the reports of art. 11, art. 13 and art. 30 ust. 1 are made, on the Public Information Bulletin page of the Minister of National Defence, NASK, the ABW or the competent authority | art. 31 ust. 3 | "3. Komunikat zawierający informacje o sposobie dokonywania zgłoszeń, o których mowa odpowiednio w art. 11, art. 13 i art. 30 ust. 1, CSIRT MON, CSIRT NASK, CSIRT GOV oraz CSIRT sektorowe publikują odpowiednio na stronie podmiotowej Biuletynu Informacji Publicznej Ministra Obrony Narodowej, Naukowej i Akademickiej Sieci Komputerowej – Państwowego Instytutu Badawczego, Agencji Bezpieczeństwa Wewnętrznego lub organu właściwego do spraw cyberbezpieczeństwa." | ✅ |
+| Key and important entities use the system within 12 months of meeting the criteria | art. 46 ust. 4 | "4. Podmioty kluczowe lub podmioty ważne, korzystają z systemu teleinformatycznego w zakresie, o którym mowa w ust. 1, w terminie 12 miesięcy od dnia spełnienia przesłanek uznania za podmiot kluczowy lub podmiot ważny." | ✅ |
+| For the entities that met the criteria on the day the amending act entered into force, the minister announces the schedule of their applications to the register and of their start on the system | art. 34 ust. 3 of the amending act | "3. Minister właściwy do spraw informatyzacji ogłasza w swoim dzienniku urzędowym komunikat określający harmonogram: 1) złożenia wniosków o wpis do wykazu podmiotów kluczowych i podmiotów ważnych przez podmioty kluczowe lub podmioty ważne, które w dniu wejścia w życie niniejszej ustawy spełniają przesłanki uznania ich za podmiot kluczowy albo podmiot ważny; 2) rozpoczęcia korzystania przez podmioty, o których mowa w pkt 1, z systemu teleinformatycznego, o którym mowa w art. 46 ust. 1 ustawy zmienianej w art. 1, w brzmieniu nadanym niniejszą ustawą." | ✅ |
+| Until the sectoral CSIRT is announced operational, serious incidents go to CSIRT MON, NASK or GOV under arts. 11 to 12b, channel included | art. 44 ust. 1 of the amending act | "1. Do dnia wydania komunikatu, o którym mowa w art. 42 ust. 2, przez organ właściwy do spraw cyberbezpieczeństwa, o osiągnięciu przez właściwy CSIRT sektorowy zdolności operacyjnej, podmioty kluczowe lub podmioty ważne zgłaszają incydenty poważne zgodnie z art. 11–12b ustawy zmienianej w art. 1 w brzmieniu nadanym niniejszą ustawą do właściwego CSIRT MON, CSIRT NASK lub CSIRT GOV." | ✅ |
+
+- **No time for the users.** Art. 11 ust. 2a and 2b set none, where art. 11
+  ust. 1 pkt 4, 4a and 4c count the reports to the CSIRT in hours and in a
+  month. A plan that sets one presents it as the entity's own decision.
+- **A fallback, never in place of the system.** Art. 11 ust. 2 alone reads
+  as « the system or nothing ». Art. 31 ust. 1 has the CSIRTs set the way a
+  report goes when the system cannot carry it, and ust. 3 has them publish
+  it. An entity starts using the system once entered in the register (art. 9
+  ust. 1 pkt 4), within 12 months of meeting the criteria (art. 46 ust. 4),
+  or on the minister's schedule for the entities that met them on the day
+  the amending act entered into force (art. 34 ust. 3 of that act), so a
+  report it makes before then goes the way of art. 31 ust. 1 too. An e-mail
+  address is a defect when a plan gives it in place of the system, not when
+  it is the way a CSIRT has set. The prompt gives no date for the start on
+  the system: how the 12 months and the schedule combine is not read here.
+- **What the prompts say now.** The incident response plan template gives
+  art. 11 ust. 2, 2a and 2b, art. 9 ust. 1 pkt 3 and 4 and art. 31 ust. 1
+  whole, in the act's words, and asks for them word for word with their
+  conditions. It says that the act sets no time for the users' information,
+  that art. 9 ust. 1 pkt 3 covers the reports of the users of the service,
+  and that the way of art. 31 ust. 1 is the fallback, also before the entity
+  uses the system, from the competent CSIRT's communique (ust. 3). Where the
+  plan does not know that way or the users' channel, it writes a
+  placeholder. The information security
+  policy template gives art. 9 ust. 1 pkt 2 and 3 and ust. 4. Both texts are
+  `PL_UKSC_IRP_USERS_AND_CHANNEL` and `PL_UKSC_ISP_USERS` in
+  `native-doc-prompts.ts`, Polish only.
+- **Art. 11 ust. 2 is given whole.** A first version listed the reports in
+  other words before the quoted predicate (« są przekazywane za pomocą
+  systemu teleinformatycznego, o którym mowa w art. 46 ust. 1 »): two plans
+  of three printed that list inside the quotation marks, as « dosłowne
+  brzmienie » of art. 11 ust. 2, which it is not.
+- **Guard:** `apps/ai-service/test/pl-prompts-tell-the-users-of-the-service.test.ts`
+  reads each quote in this file's archive, whole where the unit is quoted
+  whole, under the number it is cited to, and checks that ust. 2a and 2b
+  still name no time and that art. 31 ust. 3 still covers the reports of
+  art. 11.
+
+- **Measured** on 2026-11-22 through the generation route run in-process
+  with the production model (Mistral Large 4), for an invented Polish
+  manufacturer classified important. A quotation counts when it is found
+  in the act character for character.
+
+| Prompt | Documents | What they carried |
+|---|---|---|
+| Before | 20 plans, 20 policies | no duty to the users, no channel; 2 plans leave « adres e-mail CSIRT » open as the channel, in place of the system |
+| The reports listed in other words before the quoted predicate of art. 11 ust. 2 | 3 plans, 3 policies | ust. 2a and 2b whole, conditions kept, in the 3 plans; no e-mail address in place of the system; 2 plans print the list inside the quotation marks as the « dosłowne brzmienie » of art. 11 ust. 2. Policies: pkt 3, ust. 4 and the website in the 3 |
+| Art. 11 ust. 2 whole | 3 plans | 11 quotations of 11 found in the act; ust. 2, 2a and 2b whole in the 3; one plan cites art. 9 ust. 1 pkt 3 for the staff's own reports |
+| Art. 9 ust. 1 pkt 3 said to cover the users' reports | 6 plans | 22 quotations of 22 found in the act; ust. 2, 2a, 2b and pkt 3 whole in the 6; no e-mail address in place of the system, and no fallback either; 4 set a time for the users, each as the entity's own decision after « Ustawa nie określa terminu »; none applies pkt 3 to the staff |
+| Art. 31 ust. 1 whole, its way as the fallback « także zanim podmiot rozpocznie korzystanie z systemu » | 6 plans | the fallback, with its placeholder, in the 6, and no e-mail address in place of the system; art. 31 ust. 1 in its exact words in 3; 4 write « korzystanie z systemem », a wrong case; one gives the users' reports an address it made up |
+| « zanim podmiot zacznie korzystać z systemu », and a placeholder for the users' channel (the text now) | 6 plans | 22 quotations of 22 found in the act; ust. 2a, 2b and pkt 3 whole in the 6; ust. 2 and art. 31 ust. 1 whole in 4, in accurate other words outside quotation marks in 2; the fallback with its placeholder in the 6; the users' channel placeholder in the 6; no address, no « z systemem »; one sets a time for the users, as the entity's own decision; none applies pkt 3 to the staff |
+
+**Not done, on purpose.** Art. 13 (information an entity may pass to a CSIRT
+of its own accord) is in no prompt. Other documents could carry these duties
+too, the vulnerability management policy the users' reports of a
+vulnerability (art. 9 ust. 1 pkt 3), the business continuity plan the
+information of ust. 2b, and no prompt of another country has been checked
+for the same omission. No prompt gives the date an entity starts on the
+system: the minister's schedule of art. 34 ust. 3 of the amending act has
+not been read.
+
+## The native Polish course drew the two tiers by sector and called supervision « proaktywny » and « reaktywny »: art. 5 and art. 53 read in full (2026-11-16)
+
+<!-- meta: theme=scoping,sanctions; type=law-misread,scope-error,overclaim,reference; date=2026-11-16; surfaces=marketing,test; guard=apps/web/test/training-follows-the-texts.test.ts -->
+
+- **Why:** the reading of the native Italian course (italy.md) showed that the
+  native courses kept the tiers slide the six-language Foundations 1 had lost.
+  `marketing/training/foundations-ksc`, module 1, carried it in Polish.
+- **Source read on 2026-11-16:** the official text of Dz.U. 2026 poz. 252,
+  https://api.sejm.gov.pl/eli/acts/DU/2026/252/text.pdf (102 pages,
+  `pdftotext -layout`), now on file as
+  `docs/research/eur-lex/pl-uksc-nowelizacja-dzu-2026-252.txt`. Art. 5 and
+  art. 53 were read in full, annexes 1 and 2 for the types used as examples.
+
+Facts added to those of the sections above:
+
+| Fact | Article | Verbatim | Status |
+|---|---|---|---|
+| The inspections, audits and requests of ust. 2 apply to important entities too; what differs is the character of the supervision (ust. 3) | art. 53 ust. 17 | "Organ właściwy do spraw cyberbezpieczeństwa sprawując nadzór w stosunku do podmiotu ważnego stosuje przepisy ust. 2, 4, 5 pkt 1–5 i 7–8 oraz ust. 6–8 i 12–16." | ✅ |
+| The measures of ust. 9 (suspension of a concession, of a permit or of the activity; ban on managerial functions for the head of the entity) are for key entities only, and not for public entities | art. 53 ust. 9 pkt 6, ust. 10, ust. 17 | "zakazać pełnienia w podmiocie kluczowym funkcji zarządczych przez kierownika podmiotu do czasu usunięcia uchybień lub zaprzestania naruszeń"; ust. 17 does not list ust. 9 | ✅ |
+| An entity of annex 2 is important from the medium size upwards, whatever its size above it | art. 5 ust. 2 pkt 2 | "wskazana w załączniku nr 2 do ustawy, która spełnia wymogi dla średniego przedsiębiorcy [...] lub przewyższa te wymogi oraz która nie jest podmiotem kluczowym" | ✅ |
+| Annex 1 lists two types under « Zarządzanie usługami ICT »: the managed service provider and the managed security service provider. Only the second is key from the small enterprise level | annex 1; art. 5 ust. 1 pkt 3 | "Dostawca usług zarządzanych" and "Dostawca usług zarządzanych w zakresie cyberbezpieczeństwa" | ✅ |
+
+What the course said, and what it says now:
+
+| The course said | The act | Now |
+|---|---|---|
+| « Nadzór \| bardziej proaktywny \| zasadniczo reaktywny (po incydencie lub przesłance) » | art. 53 ust. 3 | « prewencyjny i następczy » and « następczy, w szczególności w przypadku uzasadnionego podejrzenia naruszenia ustawy » |
+| « Kto \| duże organizacje w sektorach o wysokiej krytyczności \| organizacje średniej wielkości oraz podmioty z pozostałych objętych sektorów » | art. 5 ust. 1 and 2 | A row « Kto (art. 5) » with the general rule of each annex and the cases of ust. 1 pkt 2 to 4 |
+| « Przykłady \| energia, woda, transport, ochrona zdrowia, bankowość \| dostawcy usług zarządzanych, produkcja, usługi pocztowe, sektor spożywczy » | annexes 1 and 2 with art. 5 | A large and a medium-sized entity of the same type, a DNS provider of any size, a machinery manufacturer, a postal operator |
+| « Większość MŚP trafia do **podmiotów ważnych** » | art. 5 ust. 2 | « Średni przedsiębiorca z załącznika nr 1 lub 2 jest **podmiotem ważnym**, chyba że zachodzi jeden z przypadków art. 5 ust. 1 » |
+
+**Correction of a summary of this file.** The section « Registration,
+supervision, sanctions, thresholds » says, under "Why this matters
+commercially", that "A Polish MSP of 30 people is kluczowy". The row above it
+is right and the summary is not: art. 5 ust. 1 pkt 3 names the « dostawca
+usług zarządzanych w zakresie cyberbezpieczeństwa ». A managed service
+provider that is not a security provider follows the general rule of annex 1:
+key above the medium size, important at medium size, outside below it. The
+sentence is corrected in place.
+
+
+
+## Defect: the scoping engine could not apply art. 5 ust. 1 pkt 3, and the transposition reference misstated it (fixed 2026-11-16)
+
+<!-- meta: theme=scoping,statute; type=scope-error,law-misread,surface-inconsistency; date=2026-11-16; surfaces=data,prompt,doc-gen,mcp,test; guard=packages/regulatory-data/test/poland-managed-security-provider.test.ts -->
+
+The previous section corrected the course and this file's summary. The same
+point was wrong in the product itself, in two opposite ways.
+
+- **The engine could not apply the rule.** `determineScopingResult`
+  (`packages/regulatory-data/src/scoping.ts`) size-tested every provider of the
+  ICT service management sector, because the questionnaire did not ask whether
+  it provides security services. Run on main on 2026-11-16: a Polish provider
+  of that sector with 30 staff came out `out_of_scope`, one with 120 staff
+  `important`. Art. 5 ust. 1 pkt 3 makes a security provider a podmiot kluczowy
+  in both cases. The AI scoping prompt carried the directive's reading (its
+  rule R3) with no Polish sentence, and the MCP `scope_check` tool had no input
+  for it.
+- **The transposition reference said the opposite.**
+  `country-configs/transposition-references.ts` said, in six languages, "A
+  30-person Polish MSP is therefore an essential entity". That holds for the
+  « dostawca usług zarządzanych w zakresie cyberbezpieczeństwa » only. The act
+  defines the « dostawca usług zarządzanych » apart, and that one follows the
+  general rule of annex 1.
+- **Two texts hid art. 53 ust. 17.** The same reference listed the
+  inspections, the audit ordered by decision and the CSIRT assessment for
+  essential entities only, and the Polish legal frame of generated documents
+  (`doc-corpus/legal-frames.ts`) gave an important entity one sentence on ex
+  post supervision. Ust. 17 applies ust. 2 to important entities too (previous
+  section).
+
+Read for this change, beside the act (previous section):
+
+| Fact | Provision | Verbatim | Status |
+|---|---|---|---|
+| The SME category, to which art. 5 ust. 1 pkt 1 to 3 all point | Regulation (EU) No 651/2014, Annex I, Article 2(1) | "The category of micro, small and medium-sized enterprises (‘SMEs’) is made up of enterprises which employ fewer than 250 persons and which have an annual turnover not exceeding EUR 50 million, and/or an annual balance sheet total not exceeding EUR 43 million." | ✅ |
+| The small enterprise | Annex I, Article 2(2) | "Within the SME category, a small enterprise is defined as an enterprise which employs fewer than 50 persons and whose annual turnover and/or annual balance sheet total does not exceed EUR 10 million." | ✅ |
+| The micro-enterprise | Annex I, Article 2(3) | "Within the SME category, a micro-enterprise is defined as an enterprise which employs fewer than 10 persons and whose annual turnover and/or annual balance sheet total does not exceed EUR 2 million." Polish version: « W kategorii MŚP mikroprzedsiębiorstwo definiuje się jako przedsiębiorstwo, które zatrudnia mniej niż 10 pracowników i którego roczny obrót lub roczna suma bilansowa nie przekracza 2 milionów EUR. » | ✅ |
+| The security provider, as the act defines it | art. 2 of the act (definitions) | "która świadczy usługi polegające na realizacji lub wsparciu dla realizacji działań związanych z zarządzaniem ryzykiem w cyberbezpieczeństwie, w tym obsługę incydentów, testów bezpieczeństwa, audytów systemów informacyjnych, doradztwo" | ✅ |
+| An ad hoc inspection, not an unannounced one | art. 53 ust. 2 pkt 1; art. 59c ust. 2 to 4 | "prowadzić kontrole, w tym doraźne, w siedzibie podmiotu, miejscu wykonywania działalności gospodarczej lub zdalnie"; "Kontrola doraźna [...] może być zarządzona w szczególności w razie potrzeby" (ust. 2); "prowadzi się zgodnie z przepisami dotyczącymi kontroli na zasadach ogólnych" (ust. 3); "może być prowadzona także wtedy, gdy nie było możliwości wcześniejszego powiadomienia podmiotu kontrolowanego o terminie przeprowadzenia kontroli" (ust. 4) | ✅ |
+| The measures reserved to key entities: their condition and their end | art. 53 ust. 9 and 10 | "w przypadku gdy podmiot kluczowy nie zastosował się do nakazu, o którym mowa w ust. 5 pkt 1, lub postanowień decyzji, o której mowa w ust. 5 pkt 2–8, może: 1) wstrzymać udzieloną temu podmiotowi koncesję albo ograniczyć jej zakres do czasu usunięcia uchybień lub zaprzestania naruszeń [...] 6) zakazać pełnienia w podmiocie kluczowym funkcji zarządczych przez kierownika podmiotu do czasu usunięcia uchybień lub zaprzestania naruszeń"; "Środków, o których mowa w ust. 9, nie stosuje się do podmiotów publicznych." | ✅ |
+
+- **Source read on 2026-11-16:** Regulation (EU) No 651/2014 in its English
+  and Polish versions, from the Publications Office
+  (`https://publications.europa.eu/resource/celex/32014R0651`, `Accept-Language`
+  `eng` and `pol`). Not stored in this repository.
+
+**Small or above, so not a micro-enterprise: a reading, not the text.** Art. 5
+ust. 1 pkt 3 says "co najmniej spełnia wymogi dla małego albo średniego
+przedsiębiorcy określone w art. 2 ust. 1 załącznika I". Article 2(1) is the
+paragraph on the whole SME category; the small enterprise is Article 2(2) and
+the micro-enterprise Article 2(3). Points 1 and 2 of the same paragraph cite
+Article 2(1) too and set their threshold by the word (« średniego »), so the
+act uses "art. 2 ust. 1" as its pointer to the annex's definitions. Read on
+paragraph 1 alone, pkt 3 would let a micro-enterprise in and empty the words
+« małego albo ». Where the act means micro-enterprises too it writes them out:
+"będący mikro-, małym lub średnim przedsiębiorcą" (art. 5 ust. 2 pkt 3). So
+the engine starts the class at the small enterprise: 10 persons or more, or a
+turnover and a balance sheet total both above EUR 2 million. No reading by a
+Polish authority was found or looked for.
+
+**Three points corrected when this change was reviewed, before it shipped.**
+
+- **« Doraźne » is ad hoc, not unannounced.** The reference had said
+  "unannounced on-site or remote inspections" since July, as two lines of this
+  file did. Art. 59c has an ad hoc inspection ordered when the case or its
+  urgency calls for it, "in particular when needed" to check a report, a
+  remedy or the execution of a decision (ust. 1 and 2), and run under the
+  general rules on inspections (ust. 3). It may go without prior notice only
+  where notifying was not possible, and the report must say why (ust. 4). The
+  six sentences now say "ad hoc ones included" (« y compris ponctuels »,
+  « anche straordinarie », „auch anlassbezogene“, « incluindo as pontuais »).
+- **The definition is of whoever provides services.** A first draft said
+  "whoever carries out or supports activities related to cybersecurity risk
+  management", which would take in an organisation's own security team. The
+  act says « która świadczy usługi polegające na realizacji lub wsparciu dla
+  realizacji działań ».
+- **Ust. 9 has a condition and an end.** The suspensions and the ban on
+  managerial functions are open where a key entity has not complied with an
+  order or a decision, and last until the breach is remedied. The sentence
+  gave them with neither.
+
+The French and German sentences take the names of the directive's own
+language versions (`docs/research/eur-lex/nis2-fr.txt`, `nis2-de.txt`):
+« fournisseur de services de sécurité gérés », « fournisseur de services
+gérés », « responsabilités dirigeantes », „Leitungsaufgaben“.
+
+What the product does now:
+
+- The questionnaire asks Polish organisations whether they provide managed
+  security services (`is_managed_security_service_provider`, `countries:
+  ["PL"]`), with the act's own list in the help text. A yes brings the ICT
+  service management sector in, whatever the primary sector.
+- The engine classes a Polish security provider that is at least a small
+  enterprise as essential, on art. 5 ust. 1 pkt 3. A micro-enterprise is told
+  that the point starts at the small enterprise, and the general rule decides.
+  A provider that answers no follows the general rule, as before.
+- The AI scoping prompt states the rule in its Polish sentence, and
+  `apps/ai-service/test/auto-scoping-national-rules.test.ts` holds it to the
+  engine. The MCP tool takes `managed_security_service_provider`.
+- The transposition reference names the security provider, gives the other
+  provider's rule, and says which powers of art. 53 reach both classes (ust. 2
+  with ust. 17) and which are for essential entities only (ust. 9).
+- The legal frame of a Polish important entity adds the sentence on ust. 2 and
+  ust. 17. Documents generated before this change keep the text they were
+  delivered with.
+
+What is left:
+
+- ~~The public Polish diagnostic still offers one option for both providers
+  (`apps/web/src/components/diagnostic/pl-config.ts`); it follows in a change
+  of the web lane.~~ **Closed on 2026-11-16:** the widget asks the ICT
+  service management sector « Czy świadczycie usługi zarządzane w zakresie
+  cyberbezpieczeństwa? », with the definition of art. 2 pkt 4j in its help,
+  and applies art. 5 ust. 1 pkt 3 as the engine does: key from the small
+  enterprise, the general size rule for a micro-enterprise. The two are run
+  on the same figures, on each side of every threshold, in
+  `apps/web/test/pl-diagnostic.test.ts`. The two Polish pages that answer
+  the question name the exception: `/pl/podmioty-kluczowe-wazne` where it
+  says small enterprises are usually not covered, and
+  `/pl/msp-cyberbezpieczenstwo-polska` where it said that a medium or larger
+  provider is covered. The verdict also names art. 8g, the information a key
+  provider of incident handling makes available on its website.
+- ~~The questionnaire's questions are sent in English to every interface
+  language (`GET /api/scoping/questions`, rendered as sent by
+  `apps/web/src/app/(dashboard)/scoping/page.tsx`). Not specific to this
+  question.~~ **Closed on 2026-11-16:** the wizard words each question from
+  the interface dictionary, in its 22 languages
+  (`apps/web/src/lib/scoping-question-copy.ts`). The Polish wording of this
+  question uses the act's term, the other languages the term of Article 6(40)
+  of the directive in their own version.
+- ~~Romania's medium MSSP (OUG Art. 5(4), romania.md) can now be asked for with
+  the same question. Its size test is left open, so it is not applied here.~~
+  Applied the same day with the same question, the gap of its size test read
+  as medium and flagged for every organisation in it (romania.md, last
+  section).
+- Art. 5 ust. 1 pkt 4 lit. j) makes the provider of domain name registration
+  services key whatever its size. The questionnaire does not ask about it.
+
+
+
+## Defect: the fiche, the entities page, the diagnostic and the English page tied the supervision of important entities to an incident (fixed 2026-11-17)
+
+<!-- meta: theme=sanctions; type=law-misread,surface-inconsistency; date=2026-11-17; surfaces=marketing; guard=apps/web/test/supervision-follows-the-act-pl-be.test.ts -->
+
+- **Why:** the native course stopped saying « Nadzór zasadniczo reaktywny (po
+  incydencie lub przesłance) » on 2026-11-16 (section « The native Polish
+  course drew the two tiers by sector … » above). The fiche kept the same
+  words, and the entities page and the diagnostic said « kontrola następuje
+  po incydencie albo po sygnale o naruszeniu obowiązków ».
+- **Source:** no new reading. Art. 53 ust. 3 and ust. 17 of the text on file,
+  `docs/research/eur-lex/pl-uksc-nowelizacja-dzu-2026-252.txt`, already quoted
+  in the sections above; the guard reads that file.
+
+| Fact | Article | Verbatim | Status |
+|---|---|---|---|
+| Key entities: supervision both preventive and subsequent. Important entities: subsequent, in particular on a justified suspicion of a possible breach | art. 53 ust. 3 | "1) prewencyjnym i następczym nad podmiotami kluczowymi; 2) następczym nad podmiotami ważnymi, w szczególności w przypadku uzasadnionego podejrzenia, że zachodzi możliwość naruszenia przepisów ustawy." | ✅ |
+| The measures of ust. 2 (inspections, ad hoc ones included; an audit imposed by decision; an assessment by a CSIRT; a request for evidence) apply to important entities too | art. 53 ust. 17 | "Organ właściwy do spraw cyberbezpieczeństwa sprawując nadzór w stosunku do podmiotu ważnego stosuje przepisy ust. 2, 4, 5 pkt 1–5 i 7–8 oraz ust. 6–8 i 12–16." | ✅ |
+| A serious incident is one ground, next to a breach of the act, for an audit imposed by decision; through ust. 17 this holds for important entities too | art. 53 ust. 2 pkt 2 | "2) w drodze decyzji nałożyć na podmiot obowiązek przeprowadzania audytu, o którym mowa w art. 15 ust. 1b, w szczególności w sytuacji wystąpienia poważnego incydentu lub naruszenia przepisów ustawy;" | ✅ |
+
+What it corrects:
+
+| Surface | Said | Now |
+|---|---|---|
+| Fiche (`apps/web/src/lib/countries/poland.ts`), both classes and the paragraph on high-criticality sectors | « Nadzór bardziej proaktywny », « Nadzór zasadniczo reaktywny (po incydencie lub przesłance) », « z bardziej proaktywnym nadzorem » | art. 53 ust. 3 pkt 1 and pkt 2, in their words |
+| `/pl/podmioty-kluczowe-wazne`: class cards, section « Różnica w nadzorze », both answers in the structured data and the visible copy | « Nadzór proaktywny (ex ante) », « Nadzór reaktywny (ex post): kontrola następuje po incydencie albo po sygnale o naruszeniu obowiązków » | art. 53 ust. 3; ust. 2 with ust. 17 |
+| Diagnostic results (`apps/web/src/components/diagnostic/pl-config.ts`), five results and three reasonings | « nadzór proaktywny (ex ante) », « nadzór ex ante », « nadzór jest reaktywny (ex post): kontrola następuje po incydencie lub sygnale o naruszeniu obowiązków », « przy lżejszym reżimie nadzoru: kontrola jest następstwem incydentu » | the same |
+| English page on Poland (`apps/web/src/lib/countries-seo.ts`) | « more proactive supervision », « faces reactive supervision triggered by incidents » | « preventive and ex post supervision (art. 53 ust. 3 pkt 1) », « supervised ex post, in particular where there is a justified suspicion that the act may be breached (art. 53 ust. 3 pkt 2) » |
+
+The act's "w szczególności" matters: the suspicion is the main case of
+subsequent supervision, not its only one. "Proaktywny" and "reaktywny" appear
+nowhere in the act. Art. 53 does name incidents, never as what opens the
+supervision of an important entity: a serious incident is one ground, next to
+a breach of the act, for an audit imposed by decision (ust. 2 pkt 2), a
+measure ust. 17 extends to important entities. The removed sentences made an
+incident what triggers an inspection; the act names a justified suspicion of
+a breach (ust. 3 pkt 2).
+
+## Defect: six KSC headings and eight prompt quotations did not carry the words of art. 8 ust. 1 (fixed 2026-11-20)
+
+<!-- meta: theme=framework,documents; type=law-misread; date=2026-11-20; surfaces=data,prompt; guard=packages/regulatory-data/test/native-headings-follow-their-texts.test.ts,apps/ai-service/test/pl-prompts-quote-the-act.test.ts -->
+
+- **Source read on 2026-11-20:** art. 8 ust. 1 as Dz.U. 2026 poz. 252 (art. 1
+  pkt 16) words it, in the text on file,
+  `docs/research/eur-lex/pl-uksc-nowelizacja-dzu-2026-252.txt` (provenance in
+  the sections above).
+- **Where it lived:** the KSC tree (`frameworks/ksc.yaml`), whose headings and
+  reminders the assessment page prints, and the KSC document prompts
+  (`apps/ai-service/src/lib/native-doc-prompts.ts`), which give each
+  provision's words in parentheses and call them "the verbatim statutory
+  catalogue".
+
+| Fact | Where | Verbatim (official) | Status |
+|---|---|---|---|
+| Immediate action on a vulnerability includes restricting incoming traffic, with no condition | art. 8 ust. 1 pkt 5 lit. d | "niezwłoczne podejmowanie działań po dostrzeżeniu podatności lub cyberzagrożeń, w tym również czasowe ograniczenie ruchu sieciowego przychodzącego do infrastruktury podmiotu kluczowego lub podmiotu ważnego" | verified |
+| Cryptography | art. 8 ust. 1 pkt 2 lit. k | "polityki i procedury stosowania kryptografii, w tym w stosownych przypadkach szyfrowania" | verified |
+| Secure communication, in two settings | art. 8 ust. 1 pkt 2 lit. l | "stosowanie bezpiecznych środków komunikacji elektronicznej w ramach krajowego systemu cyberbezpieczeństwa oraz wewnątrz podmiotu, uwzględniających uwierzytelnianie wieloskładnikowe w stosownych przypadkach" | verified |
+| Recovery plans, for an event that caused losses beyond the entity's own means | art. 8 ust. 1 pkt 2 lit. f | "planów awaryjnych oraz planów odtworzenia działalności umożliwiających odtworzenie systemu informacyjnego po zdarzeniu, które spowodowało straty przekraczające zdolności podmiotu do odbudowy za pomocą własnych środków" | verified |
+
+**What was wrong.**
+
+- The heading of lit. d read « w tym — w razie potrzeby — czasowe ograniczenie
+  ruchu sieciowego przychodzącego ». « W razie potrzeby » (where necessary) is
+  a condition the act does not write; it writes « w tym również ».
+- Four other headings (pkt 1, pkt 2, lit. f, lit. k) joined their words with
+  long dashes the act does not have; three of them also put the act's words in
+  another form.
+- The heading of lit. l left out « w ramach krajowego systemu
+  cyberbezpieczeństwa oraz wewnątrz podmiotu », the two settings in which the
+  act requires secure communication.
+- Eight prompt quotations were not the act's words: lit. k with the same two
+  dashes; lit. l without « w ramach krajowego systemu cyberbezpieczeństwa oraz
+  wewnątrz podmiotu »; the two quotations of lit. f reworded (« po zdarzeniu
+  przekraczającym zdolności odbudowy własnymi środkami »); pkt 1, pkt 5 and
+  lit. i (twice) in another case or shortened.
+- Three reminders (pkt 1, pkt 2, lit. e) joined clauses with a long dash, pkt
+  2's where the act writes a comma (« skutki społeczne i gospodarcze, w
+  szczególności »).
+
+**What changed.** Each heading carries the act's words, those of pkt 1 and
+pkt 2 after a colon. Each prompt quotation is the act's text, and leaves words
+out only where it says so with « […] ». The reminders take the act's comma, and
+the elliptical dash of lit. e's becomes the Polish en dash.
+
+**Guard.** `packages/regulatory-data/test/native-headings-follow-their-texts.test.ts`
+reads art. 8 ust. 1 from the text on file and checks that the six headings
+carry its words, that neither the act nor the heading of lit. d says « w razie
+potrzeby », and that no title, section or reminder of the tree holds a long
+dash. `apps/ai-service/test/pl-prompts-quote-the-act.test.ts` reads every
+runtime string of the KSC configuration and finds each quotation of art. 8
+ust. 1 in the act, run by run between the « […] ».
+
+## Defect: the Polish prompts named no role of the UKSC, and drafts gave the manager's decisions to art. 8 ust. 1: arts. 8c to 8f, 9 and 73a ust. 1 pkt 6 read in full (fixed 2026-11-22)
+
+<!-- meta: theme=governance,documents; type=wrong-citation; date=2026-11-22; surfaces=prompt; guard=apps/ai-service/test/pl-prompts-name-the-uksc-roles.test.ts -->
+
+- **Sources read:**
+  - Dz.U. 2026 poz. 252 in
+    `docs/research/eur-lex/pl-uksc-nowelizacja-dzu-2026-252.txt` (md5
+    `3a3f908c10e9ce506a0d8cf07e172366`, unchanged):
+    - art. 2 pkt 8a as inserted by art. 1 pkt 4 lit. f, lines 134 to 139
+      (page 3);
+    - art. 7 ust. 2 pkt 11 as worded by art. 1 pkt 13, line 388 (page 8);
+    - arts. 8c to 8f as inserted by art. 1 pkt 17, lines 769 to 799 (page 16);
+    - art. 9 as worded by art. 1 pkt 18, lines 870 to 887 (page 18);
+    - art. 73a ust. 1 pkt 6 as inserted by art. 1 pkt 83, lines 3344 to 3347
+      (page 69).
+
+    Line numbers from `grep -n`.
+  - Regulation (EU) No 651/2014, Annex I, art. 2, in its Polish version
+    (CELEX 32014R0651, read on EUR-Lex on 2026-11-16), in
+    `docs/research/eur-lex/sme-definition-pl.txt`: the definition to which
+    art. 9 ust. 2 refers.
+  - The bill's explanatory memorandum, Sejm print 1955 (10th term, government
+    bill of 2025-11-07), the attachment `1955-uzasadnienie.docx` of
+    https://api.sejm.gov.pl/sejm/term10/prints/1955 (sha256
+    `4de730a31c445060c37e22b94ea28c7db94c942b2a625db4af8ca3f96631ed23`),
+    retrieved 2026-11-22; its text extracted paragraph by paragraph, the
+    passage on art. 9 is paragraph 414 of 1936. The act's Sejm record
+    (https://api.sejm.gov.pl/eli/acts/DU/2026/252) links this print.
+  - Already on file: the section « Management training: art. 8e UKSC »
+    (2026-10-29) holds art. 2 pkt 8a, art. 8c ust. 1, art. 8d pkt 4, art. 8e
+    and art. 8i ust. 2, read in the signed PDF; « Sanctions: art. 73 and
+    73a » holds art. 73a ust. 1 pkt 1 to 5 and ust. 2 to 5.
+- **Defect:** no Polish prompt named the manager with an article, nor the
+  contact persons at all, and the Polish frame anchors every requirement in
+  art. 8 ust. 1. The three Polish drafts of the Mistral campaign of
+  2026-11-21 gave the manager's decisions or approval « zgodnie z art. 8
+  ust. 1 » (one of them « art. 8 ust. 1 pkt 2 lit. a »); the act puts them
+  in art. 8d pkt 1. None of the three named the contact persons of art. 9.
+
+| Fact | Article (page) | Official text |
+|---|---|---|
+| The manager: the head of the unit under the Accounting Act, and for a unit of the public finance sector the head that the Public Finance Act names | art. 2 pkt 8a (p. 3) | "kierownik podmiotu kluczowego lub podmiotu ważnego – kierownik jednostki w rozumieniu art. 3 ust. 1 pkt 6 ustawy z dnia 29 września 1994 r. o rachunkowości […] kierujący podmiotem kluczowym lub podmiotem ważnym, a w przypadku podmiotu kluczowego lub podmiotu ważnego będącego jednostką sektora finansów publicznych – kierownik jednostki sektora finansów publicznych, o którym mowa w art. 53 ust. 1 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych […]" |
+| The manager answers for the duties even when some or all of them are entrusted to another person | art. 8c ust. 3 (p. 16) | "Kierownik podmiotu kluczowego lub podmiotu ważnego ponosi odpowiedzialność także wtedy, gdy niektóre z obowiązków albo wszystkie obowiązki zostały powierzone innej osobie za jej zgodą." |
+| A collective body with no one indicated: all its members answer | art. 8c ust. 2 (p. 16) | "W przypadku gdy kierownikiem podmiotu kluczowego lub podmiotu ważnego jest organ wieloosobowy i nie została wskazana osoba odpowiedzialna, odpowiedzialność ponoszą wszyscy członkowie tego organu." |
+| The manager's decisions on the information security management system, and the other four duties | art. 8d pkt 1 to 5 (p. 16) | "1) podejmuje decyzje w zakresie przygotowania, wdrażania, stosowania, przeglądu i nadzoru systemu zarządzania bezpieczeństwem informacji w podmiocie; 2) planuje adekwatne środki finansowe na realizację obowiązków z zakresu cyberbezpieczeństwa; 3) przydziela zadania z zakresu cyberbezpieczeństwa w tym podmiocie i nadzoruje ich wykonanie; 4) zapewnia, że personel podmiotu jest świadomy obowiązków z zakresu cyberbezpieczeństwa i zna wewnętrzne regulacje podmiotu w tym zakresie; 5) zapewnia zgodność działania tego podmiotu z przepisami prawa oraz z wewnętrznymi regulacjami podmiotu." |
+| Criminal-record information before the tasks of art. 8 or art. 11; the manager admits the person once it is received | art. 8f ust. 1 (p. 16) | "Przed rozpoczęciem realizacji zadań, o których mowa w art. 8 lub art. 11, osoba, która ma te zadania realizować, przedstawia podmiotowi kluczowemu lub podmiotowi ważnemu informację o osobie z Krajowego Rejestru Karnego stwierdzającą niekaralność za przestępstwa przeciwko ochronie informacji. Kierownik podmiotu kluczowego lub podmiotu ważnego dopuszcza osobę do realizacji zadań, o których mowa w art. 8 lub art. 11, po otrzymaniu informacji, o której mowa w zdaniu pierwszym." |
+| The information is asked again on a reasonable suspicion of a conviction | art. 8f ust. 2 (p. 16) | "Podmiot kluczowy lub podmiot ważny wzywa osobę realizującą zadania, o których mowa w art. 8 lub art. 11, do ponownego przedstawienia informacji o osobie z Krajowego Rejestru Karnego, jeżeli poweźmie uzasadnione podejrzenie, że osoba ta została skazana za przestępstwo przeciwko ochronie informacji." |
+| At least two contact persons | art. 9 ust. 1 pkt 1 (p. 18) | "Podmiot kluczowy lub podmiot ważny: 1) wyznacza co najmniej dwie osoby odpowiedzialne za utrzymywanie kontaktów z podmiotami krajowego systemu cyberbezpieczeństwa;" |
+| A micro or small entrepreneur: at least one, for contacts with other key or important entities | art. 9 ust. 2 (p. 18) | "Podmiot kluczowy lub podmiot ważny będący mikro- lub małym przedsiębiorcą, o którym mowa w art. 2 ust. 1 załącznika I do rozporządzenia 651/2014/UE, wyznacza co najmniej jedną osobę odpowiedzialną za utrzymywanie kontaktów z innymi podmiotami kluczowymi lub podmiotami ważnymi." |
+| The definition art. 9 ust. 2 refers to: the whole SME category | Reg. 651/2014, Annex I, art. 2 ust. 1 (`sme-definition-pl.txt`) | "Do kategorii mikroprzedsiębiorstw oraz małych i średnich przedsiębiorstw („MŚP”) należą przedsiębiorstwa, które zatrudniają mniej niż 250 pracowników i których roczny obrót nie przekracza 50 milionów EUR, lub roczna suma bilansowa nie przekracza 43 milionów EUR." |
+| A small enterprise, whose ceilings the block uses | Reg. 651/2014, Annex I, art. 2 ust. 2 | "W kategorii MŚP małe przedsiębiorstwo definiuje się jako przedsiębiorstwo, które zatrudnia mniej niż 50 pracowników i którego roczny obrót lub roczna suma bilansowa nie przekracza 10 milionów EUR." |
+| A micro enterprise | Reg. 651/2014, Annex I, art. 2 ust. 3 | "W kategorii MŚP mikroprzedsiębiorstwo definiuje się jako przedsiębiorstwo, które zatrudnia mniej niż 10 pracowników i którego roczny obrót lub roczna suma bilansowa nie przekracza 2 milionów EUR." |
+| An important entity that is a public entity: at least one, in the same words | art. 9 ust. 3 (p. 18) | "Podmiot ważny będący podmiotem publicznym wyznacza co najmniej jedną osobę odpowiedzialną za utrzymywanie kontaktów z innymi podmiotami kluczowymi lub podmiotami ważnymi." |
+| The two numbers are alternatives: two, « albo » one for a micro or small entrepreneur | art. 73a ust. 1 pkt 6 (p. 69) | "Karze pieniężnej może podlegać kierownik podmiotu kluczowego lub podmiotu ważnego, który: […] 6) nie wyznaczył co najmniej dwóch osób do kontaktu z podmiotami kluczowymi lub podmiotami ważnymi, albo w przypadku kierowania mikro- lub małym przedsiębiorcą, o którym mowa w art. 2 ust. 1 załącznika I do rozporządzenia 651/2014/UE, co najmniej jednej osoby do kontaktu z podmiotami krajowego systemu cyberbezpieczeństwa," |
+| The register holds the contact persons' data | art. 7 ust. 2 pkt 11 (p. 8) | "dane osób do kontaktu z podmiotami z krajowego systemu cyberbezpieczeństwa zawierające: imię i nazwisko, numer telefonu służbowego oraz adres służbowej poczty elektronicznej" |
+| Why two, and why one for a micro or small entrepreneur | Sejm print 1955, explanatory memorandum, paragraph 414 | "Podmioty kluczowe i podmioty ważne muszą również wyznaczyć dwie osoby do kontaktów z innymi podmiotami krajowego systemu cyberbezpieczeństwa. To rozwiązanie wynika z dotychczasowych doświadczeń w ramach krajowego systemu cyberbezpieczeństwa. Dotychczasowy obowiązek wyznaczenia jednej osoby do kontaktu sprawiał, że w przypadku gdy osoba ta przebywała na zwolnieniu lekarskim lub z innych powodów była nieobecna w pracy, zespoły CSIRT miały trudności ze skontaktowaniem się z podmiotami, w których wystąpił incydent. Dwie osoby mają zagwarantować, że zawsze będzie można nawiązać kontakt. Podmiot będący mikroprzedsiębiorcą lub małym przedsiębiorcą wyznaczy jedną osobę, ponieważ obowiązek wyznaczenia dwóch osób mógłby być zbyt dużym obciążeniem." |
+
+**The act names the contacts in three ways.** Art. 9 ust. 1 pkt 1 and art. 7
+ust. 2 pkt 11 speak of contacts with the entities of the national
+cybersecurity system. Art. 9 ust. 2 and 3 speak of contacts with other key or
+important entities. Art. 73a ust. 1 pkt 6 gives the two persons the second
+wording and the one person the first. The number is consistent across the
+three provisions: two, or one for a micro or small entrepreneur, never one
+more. Art. 73a ust. 1 pkt 6 joins the two with « albo », and the memorandum
+gives the one person « ponieważ obowiązek wyznaczenia dwóch osób mógłby być
+zbyt dużym obciążeniem ». The rule quotes each paragraph of art. 9 in its own
+words and states the number; it does not choose between the wordings of the
+contacts.
+
+**What the prompts now say.** `PL_UKSC_ROLES_RULE`, in
+`apps/ai-service/src/lib/native-doc-prompts.ts`, is one of the Polish output
+rules, so every Polish document receives it, and so does the Polish
+remediation methodology, which embeds the output rules. It names two roles,
+each with one definition and its own articles:
+- the manager, defined by both limbs of art. 2 pkt 8a: the head of the unit
+  under the Accounting Act and, for a unit of the public finance sector, the
+  head that art. 53 ust. 1 of the Public Finance Act names. The prompt does
+  not say whether an organisation is such a unit, so it gets both. Then
+  art. 8c ust. 1 to 3, the five duties of art. 8d, the yearly training of
+  art. 8e for the manager and for the person entrusted with the manager's
+  duties, and the criminal-record information of art. 8f; five passages are
+  quoted;
+- the contact persons of art. 9: at least two (ust. 1 pkt 1), or at least
+  one for a micro or small entrepreneur (ust. 2), each paragraph quoted. The
+  one person replaces the two and is not one more. The document gives only
+  the paragraph that the organisation's size selects.
+
+Which paragraph that is, the code decides, not the model.
+`apps/ai-service/src/lib/ksc-contact-persons.ts` computes it from the
+headcount and turnover with the scoping's own classifier
+(`classifyEnterpriseSize`), and the prompt builder adds the result to every
+document generated under the Polish framework:
+- 50 persons or more: ust. 1 pkt 1, two persons;
+- fewer than 50 and a turnover of at most EUR 10 million: ust. 2, one person;
+- fewer than 50 and a turnover above EUR 10 million: ust. 1 pkt 1. The
+  balance sheet is never sent, and the classifier counts a missing one as
+  above every ceiling, which can only overstate the size;
+- fewer than 50 and no turnover (production sends a missing turnover as 0):
+  both paragraphs, with their condition.
+
+The block places the size status in art. 9 ust. 2, the paragraph that
+refers to the definition of a micro or small entrepreneur, and says that
+status rests on the data it was given (« według tych danych »). Two prompts
+carry the rule without the block: the remediation methodology
+(`apps/ai-service/src/lib/remediation-prompt.ts`) and the section prompt
+(`buildSectionPrompt`), whose route, `POST /api/generate/section`, has no
+caller; core-api calls `/api/generate/document` and
+`/api/generate/bia-parameters` only. The rule therefore says what a prompt
+without the block gives: both paragraphs, with their condition.
+
+**The ceilings are those of a small enterprise, not of the SME category.**
+Art. 9 ust. 2, like art. 73a ust. 1 pkt 6, refers to « art. 2 ust. 1
+załącznika I do rozporządzenia 651/2014/UE ». That paragraph defines the
+whole SME category, up to 250 persons; the small enterprise is defined in
+art. 2 ust. 2 (fewer than 50 persons, a turnover or balance sheet of at most
+EUR 10 million) and the micro enterprise in ust. 3. The words « mikro- lub
+małym przedsiębiorcą » select those two, so the block uses the ceilings of
+ust. 2. A reader who follows the reference to ust. 1 alone would find 250
+persons; that is the category, not the micro or small entrepreneur.
+
+**Not said, on purpose, and what that leaves.**
+- Art. 9 ust. 3: at least one person for an important entity that is a
+  public entity. The prompt does not say whether an organisation is one, and
+  the block does not apply the paragraph: such an entity of 50 persons or
+  more is given the two persons of ust. 1 pkt 1. That is more than ust. 3
+  asks, never less, but the document then gives that entity the wrong
+  paragraph.
+- A missing headcount. Production sends it as 50 (`buildAiGenBody` in
+  core-api), so the block gives the two persons of ust. 1 pkt 1 to an
+  organisation whose size is not known: again the stricter paragraph, and
+  the block says it rests on the data given.
+  
+- The reference of art. 9 ust. 2 to Regulation 651/2014. The Polish prompts
+  cite no European source, so the rule keeps the paragraph's own words,
+  « mikro- lub małym przedsiębiorcą ».
+- Who the contact persons are, staff or not, and whether they send the
+  notifications of art. 11: art. 9 says neither.
+- Art. 73a ust. 1 pkt 6 itself, a fine on the manager. The Polish prompts do
+  not cite art. 73a, and the rule only needs the number it confirms.
+- The transition of art. 33 ust. 1 of the amending act. It gives an entity
+  already in scope 12 months from 2026-04-03 for the duties of chapter 3, and
+  is recorded in the section on art. 33 to 35 (2026-11-05). It is not a
+  matter of roles.
+
+**The measurement.** Mistral Large 4, through the production route
+(`tools/golden-set/quality.mts`), for two invented Polish organisations: a
+medium one (140 persons, EUR 32 million) and a small one (28 persons,
+EUR 4.5 million), added to the bench for this. Information security
+policies and incident response plans, in seven versions of the change,
+forty-two drafts in all: sixteen for the medium organisation, twenty-six
+for the small one.
+- The three drafts of 2026-11-21, without the rule, are described above.
+- With the rule, every draft cited art. 2 pkt 8a and art. 8d pkt 1 for the
+  manager, and none gave the manager's decisions to art. 8 ust. 1 (the
+  four sentences that come closest are described below).
+- Every draft named the contact persons of art. 9. None cited Regulation
+  651/2014.
+- Once the rule gave both limbs of art. 2 pkt 8a, four policies of five
+  defined the manager by the Accounting Act, and none of the ten drafts
+  gave the public-finance limb to these companies.
+- The medium organisation got the two persons of ust. 1 pkt 1 in all
+  sixteen of its drafts.
+- The small organisation:
+  - with the paragraph left to the model, one draft of two added the one
+    person to the two;
+  - with the sentence that the one replaces the two, one draft of four gave
+    the two of ust. 1 pkt 1;
+  - with the paragraph computed in code, twenty drafts of twenty gave the
+    one person of ust. 2 and nothing else.
+- Where the size thresholds go, with the paragraph computed in code:
+  - one small draft of eight put them in art. 9 ust. 1 pkt 1, which has
+    none;
+  - once the block placed the size status in art. 9 ust. 2, one small draft
+    of six still wrote « poniżej progów art. 9 ust. 1 UKSC »;
+  - once the small block named them as the thresholds of a small
+    entrepreneur within the meaning of art. 9 ust. 2, none of the six small
+    drafts that followed placed them in art. 9 ust. 1.
+
+  The search takes any size word in the same sentence as art. 9 ust. 1, not
+  only next to « pkt 1 »; run again on every draft, it finds nothing else.
+- Four sentences put an art. 8 ust. 1 citation next to the manager. One
+  follows the manager's supervision of the corrective actions after an
+  incident (pkt 4), and one the approval of the policy « jako dokument
+  określający sposób realizacji środków zarządzania ryzykiem w rozumieniu
+  art. 8 ust. 1 pkt 2 UKSC ». Two read « pisemnej zgody kierownika podmiotu
+  z uzasadnieniem wynikającym z szacowania ryzyka (art. 8 ust. 1 pkt 1
+  UKSC) ». In each, the citation anchors what precedes it: the handling of
+  the incident, the measures, the risk assessment. A strict reader could
+  take the last two as giving the consent to pkt 1.
+- Every policy gave the yearly training of art. 8e and the criminal-record
+  information of art. 8f. Once the block was added, six incident plans of
+  fourteen left out art. 8f or art. 8e, or both (art. 8f in five, art. 8e
+  in three); none of the seven plans written with the rule before it did. The rule asks a document to name the roles, not to restate every
+  duty, but art. 8f covers the persons who handle incidents (art. 11): the
+  incident plan's template could ask for it. Not done here.
+
+**Guard.** `apps/ai-service/test/pl-prompts-name-the-uksc-roles.test.ts`:
+- reads each quote in its own article of the archived act;
+- reads both limbs of art. 2 pkt 8a in the act and in the rule;
+- reads the words the rule gives without quotation marks in arts. 8c to 8f;
+- reads both paragraphs of art. 9, and the « albo » of art. 73a ust. 1
+  pkt 6 behind the sentence that the one person replaces the two;
+- checks that no role is anchored in art. 8 ust. 1, that the roles cite no
+  European source, and that every Polish document type receives the rule;
+- checks the paragraph the computed block gives for nine pairs of headcount
+  and turnover, the limits of 50 persons and EUR 10 million among them;
+  that the block places the size status in art. 9 ust. 2 and, for a small
+  entity, says whose thresholds those are; and that a status it states
+  rests on the data it was given;
+- checks that the remediation methodology carries the rule without the
+  block, and that the rule then gives both paragraphs with their condition;
+- checks that no other framework receives the block.
+
+Twenty-one mutations, each restored to its md5, each failing it. In the
+rule: a word of the art. 8d quote and one of the art. 8f quote changed, the
+rule left out of the output rules, the training sentence dropped, the
+art. 8d citation moved to art. 8c, an art. 8 ust. 1 anchor given to the
+manager, « dwie » turned into « trzy », the sentence that the one person
+replaces the two dropped, the pointer to the computed block dropped, the
+instruction for a prompt without the block dropped, Regulation 651/2014
+added, the public-finance limb of art. 2 pkt 8a dropped. In the block: a
+small entity sent to the two persons, a missing turnover read as a small
+one, 50 persons no longer enough, the size status taken out of art. 9
+ust. 2, the words « zastępuje dwie » dropped, « według tych danych » dropped
+for 50 persons or more, the small entrepreneur's thresholds no longer named.
+In the wiring: the block left out of the document prompt, given to every
+framework.

@@ -354,3 +354,35 @@ and the regional input reads as a local council.
   either. By house rule it cites no fine.
 
 Added the same day: a browser asking for Maltese (`mt`) reaches the landing, as `lb` does for Luxembourg, since Maltese is spoken in Malta alone and Reglyze has no Maltese. A verdict for Malta in the English scope checker leads to the landing too.
+
+## Art. 31(9) and (10): the ban follows ineffective measures and a missed period (read 2026-11-19)
+
+<!-- meta: theme=sanctions; type=law-misread,overclaim; date=2026-11-19; surfaces=marketing; guard=apps/web/test/management-ban-keeps-its-conditions.test.ts -->
+
+Read in S.L. 460.41 as consolidated on Legislation Malta
+(https://legislation.mt/eli/sl/460.41/eng/pdf, version "2026-04-07"), art. 31
+whole. The row of art. 31(10)(b) under « Governance and training » quotes the
+ban without what opens it. The PDF's running header, which falls inside
+sub-article (10), is left out of the quote.
+
+| Fact | Where | Verbatim (official) | Status |
+|---|---|---|---|
+| Ineffective measures, then at least fifteen working days to act | art. 31(9) | "Where enforcement measures imposed by the CIP Department, or where designated the competent authority, pursuant to sub-article (6) are ineffective, the essential entity concerned shall have a period not being less than fifteen (15) working days in which to take the necessary action to remedy the deficiencies and, or to comply with the requirements imposed by the CIP Department, or where designated the competent authority." | ✅ |
+| Only once that period has passed | art. 31(10), opening words | "If the requested action is not taken within the stipulated period in sub-article (9), the CIP Department, or where designated the competent authority, shall have the power to:" | ✅ |
+| Only until the entity acts | art. 31(10), first proviso | "Provided that temporary suspensions or prohibitions imposed pursuant to this sub-article shall be applied only until the essential entity concerned takes the necessary action to remedy the deficiencies or comply with the requirements of the CIP Department, or where designated the competent authority for which such enforcement measures were applied:" | ✅ |
+| Sub-article (6) no longer exists | art. 31(6) to (8) | "(6) Deleted by Legal Notice 89 of 2026. (7) Deleted by Legal Notice 89 of 2026. (8) Deleted by Legal Notice 89 of 2026." | ✅ |
+
+What changed the same day: the English page said « In an essential entity, a
+person discharging managerial responsibilities as chief executive or legal
+representative can be temporarily prohibited from exercising managerial
+functions (art. 31(10)(b)) », with no condition. It now says that the
+enforcement measures proved ineffective, that the entity did not act within the
+period then given, at least fifteen working days, that the CIP Department, or
+the competent authority where one is designated, asks the relevant bodies,
+courts or tribunals for the ban, and that the ban lasts until the entity acts.
+
+Open: sub-article (9) still opens on the measures imposed « pursuant to
+sub-article (6) », which L.N. 89 of 2026 deleted. Art. 32(1) names the
+enforcement measures of art. 29(6)(a) to (k), art. 30(6)(a) to (k) and art.
+31(10). Which measures sub-article (9) now refers to was not settled; the page
+says « enforcement measures », as the Order does, and names no sub-article.

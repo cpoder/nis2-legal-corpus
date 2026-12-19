@@ -56,7 +56,7 @@ register shows case INFR(2024)0267 still active at the reasoned-opinion stage
 | The six conditions of significant impact, any one of which is enough | § 8(2) | "Küberintsidendil on oluline mõju, kui on täidetud vähemalt üks järgmistest tingimustest: 1) küberintsidendi mõju on käesoleva seaduse § 7 lõike 1 punkti 1 alusel koostatud süsteemi riskianalüüsis määratud tagajärgede raskusastme kohaselt vähemalt raske; 2) küberintsidendi tõttu ei ole teenuse osutamist võimalik jätkata teenustaseme kokkuleppes või teenuse toimepidevuse nõuetes sätestatud teenuse maksimaalse lubatud katkestuse aja möödumisel; 3) küberintsidendi tõttu on häiritud teise teenuseosutaja teenuse toimepidevus; 4) küberintsidendi lahendamiseks tuleb rakendada käesoleva seaduse § 7 lõike 1 punkti 1 alusel koostatud süsteemi riskianalüüsis või selle olemasolul muus teenuse toimepidevuse või süsteemi turvalisuse taastamist kirjeldavas dokumendis toodud erakorralisi abinõusid; 5) teenuseosutajale, teisele teenuseosutajale või teenuse kasutajatele on küberintsidendi tõttu tekkinud või võib tekkida märkimisväärne kahju; 6) tegemist on Euroopa Parlamendi ja nõukogu direktiivi (EL) 2022/2555 artikli 23 lõike 11 alusel vastu võetud Euroopa Komisjoni rakendusaktis sätestatud olulise intsidendiga." | ✅ |
 | Disruption in another Member State is always significant | § 8(3) | "loetakse küberintsident alati olulise mõjuga küberintsidendiks" | ✅ |
 | Incident report within 72 hours of becoming aware | § 8(4¹) | "edastab Riigi Infosüsteemi Ametile viivitamata, kuid hiljemalt 72 tundi pärast olulise mõjuga küberintsidendist teada saamist intsidenditeate" | ✅ |
-| Trust services: 24 hours | § 8(4²) | "intsidenditeate viivitamata, kuid hiljemalt 24 tundi pärast olulise mõjuga küberintsidendist teada saamist" | ✅ |
+| Trust services: 24 hours for the incident report, for every incident with significant impact: no condition on the provision of their trust services (read in full on 2026-11-17, same consolidated text) | § 8(4²) | "Usaldusteenuse osutaja esitab käesoleva paragrahvi lõikes 4¹ nimetatud intsidenditeate viivitamata, kuid hiljemalt 24 tundi pärast olulise mõjuga küberintsidendist teada saamist." | ✅ |
 | Interim report at RIA's request | § 8(4³) | "Riigi Infosüsteemi Ameti taotlusel esitab teenuseosutaja enne käesoleva paragrahvi lõikes 7 nimetatud lõppraporti esitamist vahearuande olulise mõjuga küberintsidendi lahendamise seisu kohta." | ✅ |
 | Final report within a month of the incident report | § 8(7) | "intsidenditeate esitamisest arvates Riigi Infosüsteemi Ametile lõppraporti" | ✅ |
 | Unresolved then: a new final report a month after resolution | § 8(7) | "teenuseosutaja esitab uue lõppraporti ühe kuu jooksul pärast olulise mõjuga küberintsidendi lahendamist" | ✅ |
@@ -69,7 +69,7 @@ The anchor is awareness in the act's own words and in the directive's
 that day DEFAULT does not use a recorded awareness time
 (`awarenessTimeCounts`), so `INCIDENT_REPORTING_EE`
 (packages/regulatory-data/src/country-configs/incident-reporting.ts) gives
-the two Estonian organisations in production their awareness instant back,
+Estonian organisations their awareness instant back,
 and names RIA rather than the generic pointer to the ENISA directory. No
 channel is named until the regulation of § 8(8) is read. The same day, when
 Estonian became a product locale, every label of the configuration gained an

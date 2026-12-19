@@ -370,3 +370,22 @@ reads every public administration entity as essential. It now gives that class a
 every level, with the sentence that the text does not settle whether a given
 commune meets the criteria. The quick diagnostic already routed every level to the
 central reading for that reason.
+
+## Art. 22(5): the ban opens only after ineffective measures and a missed deadline (read 2026-11-19)
+
+<!-- meta: theme=sanctions; type=law-misread; date=2026-11-19; surfaces=data; guard=apps/web/test/management-ban-keeps-its-conditions.test.ts,packages/regulatory-data/test/nis2-mappings-loader.test.ts -->
+
+Read in the Mémorial A n° 225 of 6 May 2026 (the gazette PDF named at the top
+of this file), page A 225 - 16 and 17, Art. 22(5) whole.
+
+| Fact | Where | Verbatim (official) | Status |
+|---|---|---|---|
+| The condition: measures of paragraph 4 ineffective, a deadline, the deadline missed | Art. 22(5), first and second sentences | "Lorsque les mesures d’exécution adoptées en vertu du paragraphe 4, points 1° à 4° et point 6°, sont inefficaces, les autorités compétentes peuvent fixer un délai dans lequel l’entité essentielle est invitée à prendre les mesures nécessaires pour pallier les insuffisances ou satisfaire aux exigences de ces autorités. Si la mesure demandée n’est pas prise dans le délai imparti, les autorités compétentes ont le pouvoir :" | verified |
+| Only until the entity complies | Art. 22(5), after 2° | "Les suspensions ou interdictions temporaires imposées au titre du présent paragraphe sont uniquement appliquées jusqu’à ce que l’entité concernée prenne les mesures nécessaires pour remédier aux insuffisances ou se conformer aux exigences de l’autorité compétente à l’origine de l’application de ces mesures d’exécution." | verified |
+| Never public administration | Art. 22(5), last sentence | "Les mesures d’exécution prévues au présent paragraphe ne peuvent pas être appliquées aux entités de l’administration publique qui relèvent de la présente loi." | verified |
+
+What changed the same day: the summary of `lu.yaml` for Art. 22 said the
+suspension and the ban « is sought from the président du Tribunal
+d'arrondissement de Luxembourg (Art. 22(5)) », with no condition. Art. 22(5)
+now has its own entry, which quotes the condition and says it. The English
+page already said « if its earlier measures have not worked ».

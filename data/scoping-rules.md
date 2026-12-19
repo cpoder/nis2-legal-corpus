@@ -273,12 +273,24 @@ State administration bodies are essential whatever their size (Zakon o kiberneti
 čl. 12. st. 1.). Local and regional self-government units are important whatever their size,
 depending on an assessment of their importance (čl. 12. st. 3.). The cases assume a positive one.
 
-## 23. A national class of public administration: Poland
+## 23. A national class of public administration and of managed security service providers: Poland
 
 A public entity of Annex 1 is essential at any size (art. 5 ust. 1 pkt 4 lit. d). Annex 1 writes a
 threshold of its own for a municipal office: at least 50 full-time staff on 1 January, inclusive. A
 smaller one is important where it carries out a public task with information systems, as a
 self-government budget unit (art. 5 ust. 2 pkt 8, Annex 2): the cases assume it does.
+
+A provider of managed security services is essential from the small-enterprise size (art. 5 ust. 1
+pkt 3: "co najmniej spełnia wymogi dla małego albo średniego przedsiębiorcy"), where the general
+rule makes an entity of Annex 1 essential above the medium size and important at it. The act
+defines that provider widely: whoever carries out or supports activities related to cybersecurity
+risk management, incident handling, security tests, information-system audits and consulting
+included. A managed service provider that provides none of these follows the general rule. The
+suite reads "small or medium-sized" as "not a micro-enterprise" (10 persons or more, or turnover
+and balance sheet both above EUR 2 million, Regulation (EU) No 651/2014, Annex I, Art. 2(3)):
+that is a reading, since the point cites Article 2(1) of that annex, and the act names
+micro-enterprises where it means them (art. 5 ust. 2 pkt 3). The cases carry the entity's answer
+to the question; the suite does not decide whether a service is a security service.
 
 ## 24. A national class of public administration: Portugal
 
@@ -287,12 +299,20 @@ n.º 3). The decree has a third class, the relevant public entity, in two groups
 class comes from the art. 8.º procedure. This suite has three outcomes: the cases give essential at
 State level and important below, and neither stands for the third class.
 
-## 25. A national class of public administration: Romania
+## 25. A national class of public administration and of managed security service providers: Romania
 
 Central public administration is essential at any size (OUG nr. 155/2024, Art. 5(1)(a), Annex 1,
 sector 10). Neither annex lists another level, so a regional or local body with no other sector is
-out of scope. The Romanian size test stays outside the suite: Legea nr. 346/2004 leaves a gap its
-record says a classifier must flag.
+out of scope.
+
+A provider of managed security services of the medium category is essential (Art. 5(4): "Sunt
+considerate esențiale entitățile din categoria întreprinderilor mijlocii conform art. 8 și care sunt
+furnizori de servicii de securitate gestionate."), where the general rule makes a medium-sized
+entity of Annex I important. A large one is essential as any large enterprise of Annex 1 (Art.
+5(2)); a small one is in no class by its size. Art. 8 measures size with Legea nr. 346/2004, whose
+bands the cases stay inside. That law leaves a gap (fewer than 50 employees, turnover and total
+assets both above EUR 10 million) its record says a classifier must flag: the gap stays outside the
+suite.
 
 ## 26. A national class of public administration: Lithuania
 
@@ -324,9 +344,10 @@ thresholds (§ 1(1)(b), (4)(b)), nor the population of a settlement.
 Domain-name registrars (Art. 2(4)), critical entities under Directive (EU) 2022/2557 (Art. 2(3)),
 the aggregation of partner and linked enterprises (Recommendation Annex Art. 6), Member-State
 extensions to local administration (Art. 2(5)) other than those above, the law of the German
-Länder, the service rows of the Czech decree other than row 1.1, and national sector rules such
-as the Polish MSSP rule (UKSC art. 5 ust. 1 pkt 3) are outside the suite. A classifier that handles any of these goes beyond
-the suite, not against it.
+Länder, the service rows of the Czech decree other than row 1.1, and national rules for one type
+of entity other than those of Poland and Romania on managed security service providers (sections 23
+and 25), are outside the suite. A classifier that handles any of these goes beyond the suite, not
+against it.
 
 ## 29. Conformance cases
 
@@ -459,12 +480,21 @@ the suite, not against it.
 | pl-02 | PL | voivodeship budget unit, 30 staff | essential | Art. 5 ust. 1 pkt 4 lit. d, Annex 1, public entities, point 2. |
 | pl-03 | PL | municipal office, exactly 50 full-time staff | essential | Annex 1, public entities, point 4: a municipal office from 50 full-time staff on 1 January. |
 | pl-04 | PL | municipal office, 49 full-time staff | important | Art. 5 ust. 2 pkt 8 and Annex 2: below the Annex 1 threshold, as a self-government budget unit with a public task on information systems. |
+| pl-05 | PL | managed security service provider, 30 staff, EUR 3M turnover, EUR 1M balance sheet | essential | Art. 5 ust. 1 pkt 3: the provider of managed security services that is at least a small enterprise. |
+| pl-06 | PL | managed security service provider, 120 staff, EUR 20M turnover, EUR 12M balance sheet | essential | Art. 5 ust. 1 pkt 3: essential at medium size too, where the general rule of art. 5 ust. 2 pkt 1 gives important. |
+| pl-07 | PL | managed security service provider, 5 staff, EUR 0.4M turnover, EUR 0.2M balance sheet | out_of_scope | Art. 5 ust. 1 pkt 3 starts at the small enterprise; a micro-enterprise (Regulation (EU) No 651/2014, Annex I, Art. 2(3)) is left to the general rule, read as section 23 says. |
+| pl-08 | PL | managed service provider with no security service, 30 staff, EUR 3M turnover, EUR 1M balance sheet | out_of_scope | Art. 5 ust. 2 pkt 1: an entity of Annex 1 is important from the medium size; pkt 3 of ust. 1 names the security provider only. |
+| pl-09 | PL | managed service provider with no security service, 120 staff, EUR 20M turnover, EUR 12M balance sheet | important | Art. 5 ust. 2 pkt 1: medium-sized entity of Annex 1 that is not a key entity. |
 | pt-01 | PT | service of the State's direct administration, 300 staff | essential | RJC art. 3.º n.º 3 a) and art. 6.º n.º 1 d): the essential class is assumed, which can overstate. |
 | pt-02 | PT | service of an Autonomous Region, 300 staff | important | RJC art. 3.º n.º 3 b): the suite has no third class, so a relevant public entity reads as important. |
 | pt-03 | PT | municipality, 300 staff | important | RJC art. 3.º n.º 3 e): the suite has no third class, so a relevant public entity reads as important. |
 | ro-01 | RO | ministry, 60 staff | essential | OUG nr. 155/2024, Art. 5(1)(a) with Annex 1, sector 10. |
 | ro-02 | RO | county council, 900 staff, no other sector | out_of_scope | OUG nr. 155/2024, Art. 5(1)(a) and Annex 1, sector 10: the central level only. |
 | ro-03 | RO | municipality, 900 staff, no other sector | out_of_scope | OUG nr. 155/2024, Art. 5(1)(a) and Annex 1, sector 10: the central level only. |
+| ro-04 | RO | managed security service provider, 120 staff, EUR 20M turnover, EUR 12M balance sheet | essential | OUG nr. 155/2024, Art. 5(4): a managed security service provider of the medium category is essential, where the general rule gives important. |
+| ro-05 | RO | managed service provider with no security service, 120 staff, EUR 20M turnover, EUR 12M balance sheet | important | OUG nr. 155/2024, Art. 6(1): a medium enterprise of Annex 1 that is not essential is important. |
+| ro-06 | RO | managed security service provider, 30 staff, EUR 3M turnover, EUR 1M balance sheet | out_of_scope | OUG nr. 155/2024, Art. 5(4) starts at the medium category, and a small enterprise is in no class by its size (Art. 5(2) to (4), Art. 6(1)). |
+| ro-07 | RO | managed security service provider, 300 staff, EUR 80M turnover, EUR 60M balance sheet | essential | OUG nr. 155/2024, Art. 5(2): a large enterprise of Annex 1 is essential; Art. 5(4) names the medium category only. |
 | lt-01 | LT | ministry, 60 staff | essential | Art. 11(3)(5) of the Kibernetinio saugumo įstatymas, Annex 1, sector 10. |
 | lt-02 | LT | regional administration entity, 30 staff | essential | Art. 11(3)(5) of the Kibernetinio saugumo įstatymas: no size condition, where the directive leaves the regional level to a risk assessment. |
 | lt-03 | LT | municipal administration, 12 staff | essential | Art. 11(3)(5) of the Kibernetinio saugumo įstatymas: no size condition, where the directive leaves the local level to the member state. |
